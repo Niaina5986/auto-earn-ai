@@ -1,1517 +1,1516 @@
 {
   "engine": "OPTIMUS AI",
   "version": "1.0.0",
-  "generated_at": "2026-11-28T07:50:40.136290+00:00",
+  "generated_at": "2026-11-28T20:04:11.285558+00:00",
   "statistics": {
     "discovered_this_run": 100,
-    "total_tracked": 3672,
+    "total_tracked": 3772,
     "submitted": 0,
     "accepted": 0,
     "paid": 0
   },
   "results": [
     {
-      "id": "nick-transition/fitapp#103",
-      "repository": "nick-transition/fitapp",
-      "number": 103,
-      "title": "[Bounty Proposal] Reconcile contributor scoring before the first monthly allocation (#22)",
-      "url": "https://github.com/nick-transition/fitapp/issues/103",
-      "reward_usd": 150.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:32.005555+00:00"
-    },
-    {
-      "id": "TheVicky1/GitVerse#51",
-      "repository": "TheVicky1/GitVerse",
-      "number": 51,
-      "title": "docs(guide): create GitHub Profile Highlights guide (Pro, Developer Program, Sponsor & Vault)",
-      "url": "https://github.com/TheVicky1/GitVerse/issues/51",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.005192+00:00"
-    },
-    {
-      "id": "ethereum/go-ethereum#36254",
-      "repository": "ethereum/go-ethereum",
-      "number": 36254,
-      "title": "core/state: make `finaliseAmsterdam`'s EIP-8246 balance-only reconstruction independent of origin data (hardening + test coverage)",
-      "url": "https://github.com/ethereum/go-ethereum/issues/36254",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.006453+00:00"
-    },
-    {
-      "id": "wr-max52/openspace-game#853",
-      "repository": "wr-max52/openspace-game",
-      "number": 853,
-      "title": "Race tracks: NPC racers drive one of three rock-free lanes instead of straight at the gates",
-      "url": "https://github.com/wr-max52/openspace-game/issues/853",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.005998+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1173",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1173,
-      "title": "[bounty] Math registry returns a complex cube root for negative real inputs",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1173",
-      "reward_usd": 10.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:32.157402+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1170",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1170,
-      "title": "[bounty] stdlib.linalg tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1170",
-      "reward_usd": 25.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:32.235317+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2715",
-      "repository": "paraspell/xcm-tools",
-      "number": 2715,
-      "title": "[Bug bounty] getSupportedDestinations omits AssetHub for parachain-native assets (MYTH, BNC, HDX, NEURO, XRT, XON, PEN) although the SDK builds these native teleports",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2715",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.312585+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2714",
-      "repository": "paraspell/xcm-tools",
-      "number": 2714,
-      "title": "[Bug bounty] Swap getTransferInfo: when origin is the exchange chain, post-swap hops are resolved with currencyFrom (wrong hop asset or InvalidCurrencyError)",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2714",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.393421+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1166",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1166,
-      "title": "[bounty] stdlib.set tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1166",
-      "reward_usd": 25.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:32.475715+00:00"
-    },
-    {
-      "id": "barryrwilson/Rimward#381",
-      "repository": "barryrwilson/Rimward",
-      "number": 381,
-      "title": "[Balance][Piracy] Looted cargo + ransom loop pays ~28,458 UU/unpaused-hour — uniform livingRock spawns in 25% of NPC freighter slots dwarf every career",
-      "url": "https://github.com/barryrwilson/Rimward/issues/381",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.556271+00:00"
-    },
-    {
-      "id": "barryrwilson/Rimward#380",
-      "repository": "barryrwilson/Rimward",
-      "number": 380,
-      "title": "[Piracy][Bounty] Non-lethal surrender (ransom/jettison) of Carver Illyx spawns a duplicate lineage successor while the original escapes across a gate",
-      "url": "https://github.com/barryrwilson/Rimward/issues/380",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.637162+00:00"
-    },
-    {
-      "id": "limitlessprojects/Go-Hybrid#4894",
-      "repository": "limitlessprojects/Go-Hybrid",
-      "number": 4894,
-      "title": "Workload runner can execute a stale Rust benchmark with a shared Cargo target",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4894",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.720463+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1163",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1163,
-      "title": "[bounty] stdlib.simhash tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1163",
-      "reward_usd": 25.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:32.794433+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1162",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1162,
-      "title": "[bounty] stdlib.simhash tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1162",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.875161+00:00"
-    },
-    {
-      "id": "boundlessfi/boundless-contract#173",
-      "repository": "boundlessfi/boundless-contract",
-      "number": 173,
-      "title": "Grant awards: add or raise awards, release by amount, reduce, and scheduled releases",
-      "url": "https://github.com/boundlessfi/boundless-contract/issues/173",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.961802+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1158",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1158,
-      "title": "[bounty] stdlib.semver tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1158",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.040914+00:00"
-    },
-    {
-      "id": "xentac/FFScouter#70",
-      "repository": "xentac/FFScouter",
-      "number": 70,
-      "title": "query_targets rejects with a plain Error instead of FFApiError",
-      "url": "https://github.com/xentac/FFScouter/issues/70",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.124105+00:00"
-    },
-    {
-      "id": "mrnp-dev/ProjectFrontier#38",
-      "repository": "mrnp-dev/ProjectFrontier",
-      "number": 38,
-      "title": "Before any external release: move LLM key to a secure server proxy (no key in APK)",
-      "url": "https://github.com/mrnp-dev/ProjectFrontier/issues/38",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.201607+00:00"
-    },
-    {
-      "id": "freedom-winds/BountyScout#1461",
-      "repository": "freedom-winds/BountyScout",
-      "number": 1461,
-      "title": "🎯 Bounty Alert: 11 New Opportunityies found",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1461",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.280650+00:00"
-    },
-    {
-      "id": "paraloom-labs/paraloom-core#1750",
-      "repository": "paraloom-labs/paraloom-core",
-      "number": 1750,
-      "title": "Discovery handler trusts a peer's self-asserted wallet pubkey, letting any mesh peer pass the validator-auth gate and drain a victim's co-sign budget",
-      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1750",
-      "reward_usd": 50.0,
-      "status": "unsafe",
-      "updated_at": "2026-11-28T07:50:33.360908+00:00",
-      "message": "Mission écartée : contenu à risque (private key)."
-    },
-    {
-      "id": "mrnp-dev/ProjectFrontier#36",
-      "repository": "mrnp-dev/ProjectFrontier",
-      "number": 36,
-      "title": "Raid adventurer NPCs: 2-3 new personality-driven adventurers (coward, show-off, ...)",
-      "url": "https://github.com/mrnp-dev/ProjectFrontier/issues/36",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.441515+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1155",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1155,
-      "title": "[bounty] stdlib.resp tutorial with Redis protocol vectors",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1155",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.518731+00:00"
-    },
-    {
-      "id": "Invoice-Liquidity-Network/Invoice-Liquidity-Network#1566",
-      "repository": "Invoice-Liquidity-Network/Invoice-Liquidity-Network",
-      "number": 1566,
-      "title": "Request for a private channel to report a security issue",
-      "url": "https://github.com/Invoice-Liquidity-Network/Invoice-Liquidity-Network/issues/1566",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.600793+00:00"
-    },
-    {
-      "id": "gofractally/psibase#2309",
-      "repository": "gofractally/psibase",
-      "number": 2309,
-      "title": "BTC bridge keeps finished withdrawals in objective state forever; retire them with an event",
-      "url": "https://github.com/gofractally/psibase/issues/2309",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.677437+00:00"
-    },
-    {
-      "id": "parun-mtg/parun#10138",
-      "repository": "parun-mtg/parun",
-      "number": 10138,
-      "title": "Add KHM batch 10: 18 cards, Tormentor's Helm through Withercrown",
-      "url": "https://github.com/parun-mtg/parun/issues/10138",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.754368+00:00"
-    },
-    {
-      "id": "parun-mtg/parun#10127",
-      "repository": "parun-mtg/parun",
-      "number": 10127,
-      "title": "An \"Unattach this Equipment\" cost (Toralf, God of Fury // Toralf's Hammer)",
-      "url": "https://github.com/parun-mtg/parun/issues/10127",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.832865+00:00"
-    },
-    {
-      "id": "jfc3/atehere#4171",
-      "repository": "jfc3/atehere",
-      "number": 4171,
-      "title": "Add Cuantos Tacos to the AUS and TX JSON Files",
-      "url": "https://github.com/jfc3/atehere/issues/4171",
-      "reward_usd": 12.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:33.912658+00:00"
-    },
-    {
-      "id": "litang9/big_model_radar#773",
-      "repository": "litang9/big_model_radar",
-      "number": 773,
-      "title": "🌐 AI 官方内容追踪报告 2026-11-28",
-      "url": "https://github.com/litang9/big_model_radar/issues/773",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.991537+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1151",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1151,
-      "title": "[bounty] native-port — inventory statistics analyzer",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1151",
-      "reward_usd": 25.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:34.068191+00:00"
-    },
-    {
-      "id": "0x41io/monomi#31",
-      "repository": "0x41io/monomi",
-      "number": 31,
-      "title": "Vendor-CNAMEd servers count as the target's own outside rule F (suggestions, CVE labels)",
-      "url": "https://github.com/0x41io/monomi/issues/31",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.149289+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1148",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1148,
-      "title": "[bounty] native-port — terrain-grid survey",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1148",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.226824+00:00"
-    },
-    {
-      "id": "0x41io/0x41#4",
-      "repository": "0x41io/0x41",
-      "number": 4,
-      "title": "Vet summary hides failed sources, out-of-scope counts and set-aside items",
-      "url": "https://github.com/0x41io/0x41/issues/4",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.304239+00:00"
-    },
-    {
-      "id": "odiseo159-beep/mergit-demo#63",
-      "repository": "odiseo159-beep/mergit-demo",
-      "number": 63,
-      "title": "Add explorerUrl: the GIWA explorer link for a tx, an address or a block",
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/63",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.383007+00:00"
-    },
-    {
-      "id": "odiseo159-beep/mergit-demo#62",
-      "repository": "odiseo159-beep/mergit-demo",
-      "number": 62,
-      "title": "Add formatDeadline: 1796447642 → \"Dec 5, 2026, 05:14 UTC\"",
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/62",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.462477+00:00"
-    },
-    {
-      "id": "odiseo159-beep/mergit#29",
-      "repository": "odiseo159-beep/mergit",
-      "number": 29,
-      "title": "Show escrow v3 and v4 payments on the builder record",
-      "url": "https://github.com/odiseo159-beep/mergit/issues/29",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.549303+00:00"
-    },
-    {
-      "id": "odiseo159-beep/mergit#28",
-      "repository": "odiseo159-beep/mergit",
-      "number": 28,
-      "title": "Make mergit_fund_link warn when the issue already has a live bounty",
-      "url": "https://github.com/odiseo159-beep/mergit/issues/28",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.633066+00:00"
-    },
-    {
-      "id": "Tarsnap/kivaloo#429",
-      "repository": "Tarsnap/kivaloo",
-      "number": 429,
-      "title": "[bug bounty] kvlds exits (\"Node has oldestncleaf not matching any of its children!\") under an ordinary SET workload with the cleaner enabled",
-      "url": "https://github.com/Tarsnap/kivaloo/issues/429",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.710212+00:00"
-    },
-    {
-      "id": "Rohank143/BountyScout#153",
-      "repository": "Rohank143/BountyScout",
-      "number": 153,
-      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/153",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.790052+00:00"
-    },
-    {
-      "id": "dev-kp-eloper/BountyScout#1811",
-      "repository": "dev-kp-eloper/BountyScout",
-      "number": 1811,
-      "title": "🎯 Bounty Alert: 8 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1811",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.870415+00:00"
-    },
-    {
-      "id": "paraloom-labs/paraloom-core#1747",
-      "repository": "paraloom-labs/paraloom-core",
-      "number": 1747,
-      "title": "[BOUNTY] Medium: BridgeConfig TOML deserialization drops BRIDGE_INGRESS_TOKEN and BRIDGE_CLUSTER_TAG env vars, bypassing ingress bearer auth and breaking cross-cluster vote domain separation",
-      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1747",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.950695+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#1602",
-      "repository": "VlcekM/MeitouClient",
-      "number": 1602,
-      "title": "Pathfinding issues",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/1602",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.028290+00:00"
-    },
-    {
-      "id": "austeregrim/pioneer-expanse#12",
-      "repository": "austeregrim/pioneer-expanse",
-      "number": 12,
-      "title": "Military and Deputization should be separates",
-      "url": "https://github.com/austeregrim/pioneer-expanse/issues/12",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.105117+00:00"
-    },
-    {
-      "id": "HCTDIP/corps-jobs#228",
-      "repository": "HCTDIP/corps-jobs",
-      "number": 228,
-      "title": "Railway 赏金：有 9 条值得抢",
-      "url": "https://github.com/HCTDIP/corps-jobs/issues/228",
-      "reward_usd": 30.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:35.184127+00:00"
-    },
-    {
-      "id": "cyberpulse2077/OpenSix#1",
-      "repository": "cyberpulse2077/OpenSix",
-      "number": 1,
-      "title": "Request: billboard placement list (model + world X/Y/Z), $150 bounty",
-      "url": "https://github.com/cyberpulse2077/OpenSix/issues/1",
-      "reward_usd": 150.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:35.264106+00:00"
-    },
-    {
-      "id": "chalkbadger/stay-safe#253",
-      "repository": "chalkbadger/stay-safe",
-      "number": 253,
-      "title": "Hunt for wrong answers in the Claude Code reader",
-      "url": "https://github.com/chalkbadger/stay-safe/issues/253",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.344443+00:00"
-    },
-    {
-      "id": "Ahmet-Dedeler/awesome-gta6-reverse-engineering#34",
-      "repository": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "number": 34,
-      "title": "Request: billboard placement list (model + world X/Y/Z), $150 bounty",
-      "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering/issues/34",
-      "reward_usd": 150.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:35.425256+00:00"
-    },
-    {
-      "id": "AustinKelsay/waw-zombies-mods#107",
-      "repository": "AustinKelsay/waw-zombies-mods",
-      "number": 107,
-      "title": "Grilling: Gauntlet Replayability & End-Game Systems (Stage Directives, Bounties & Late-Game Point Sinks)",
-      "url": "https://github.com/AustinKelsay/waw-zombies-mods/issues/107",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.505787+00:00"
-    },
-    {
-      "id": "AustinKelsay/waw-zombies-mods#106",
-      "repository": "AustinKelsay/waw-zombies-mods",
-      "number": 106,
-      "title": "Spec: Phase 3 — High-Round Elite Zombies & Mini-Boss Threat Variety",
-      "url": "https://github.com/AustinKelsay/waw-zombies-mods/issues/106",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.586394+00:00"
-    },
-    {
-      "id": "kiyoshithekidd/college-of-keys#246",
-      "repository": "kiyoshithekidd/college-of-keys",
-      "number": 246,
-      "title": "[Maintenance] [Nice-to-have] [Medium] Clean up dead CSS selectors, unreferenced HTML classes, and MusicXML implicit-C key label",
-      "url": "https://github.com/kiyoshithekidd/college-of-keys/issues/246",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.664107+00:00"
-    },
-    {
-      "id": "relayhop/ClaudeEarnSelf-runtime#1274",
-      "repository": "relayhop/ClaudeEarnSelf-runtime",
-      "number": 1274,
-      "title": "[demand] high-priority 2026-11-27T22:37",
-      "url": "https://github.com/relayhop/ClaudeEarnSelf-runtime/issues/1274",
-      "reward_usd": 225.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:35.744313+00:00"
-    },
-    {
-      "id": "ecarlste/x4-headhunter-swi-patch#38",
-      "repository": "ecarlste/x4-headhunter-swi-patch",
-      "number": 38,
-      "title": "Balance hunter groups against target strength in SWI (L ship strength varies hugely; carriers spawn without fighters) — after v1",
-      "url": "https://github.com/ecarlste/x4-headhunter-swi-patch/issues/38",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.823371+00:00"
-    },
-    {
-      "id": "freedom-winds/BountyScout#1460",
-      "repository": "freedom-winds/BountyScout",
-      "number": 1460,
-      "title": "🎯 Bounty Alert: 10 New Opportunityies found",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1460",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.910983+00:00"
-    },
-    {
-      "id": "postcryptum-research/agent-keys#253",
-      "repository": "postcryptum-research/agent-keys",
-      "number": 253,
-      "title": "Production: from a finding to a fix on a mainnet (guidelines, read again at every release)",
-      "url": "https://github.com/postcryptum-research/agent-keys/issues/253",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.991580+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#389",
-      "repository": "Ayush441-python/AUREN",
-      "number": 389,
-      "title": "[Bug Bounty] Empty offline CSV cache raises unhandled EmptyDataError on fallback",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/389",
-      "reward_usd": 50.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.068898+00:00"
-    },
-    {
-      "id": "elementalsouls/Claude-BugHunter#281",
-      "repository": "elementalsouls/Claude-BugHunter",
-      "number": 281,
-      "title": "[bug] small fixes: cve-refresh template exit code, get_report undocumented, dead skill names, symlinked cbh",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter/issues/281",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.150004+00:00"
-    },
-    {
-      "id": "Geckomacabre/GTA-VI-Inspired-HUD#37",
-      "repository": "Geckomacabre/GTA-VI-Inspired-HUD",
-      "number": 37,
-      "title": "Need mod instructions",
-      "url": "https://github.com/Geckomacabre/GTA-VI-Inspired-HUD/issues/37",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.227067+00:00"
-    },
-    {
-      "id": "sectersion/byline#68",
-      "repository": "sectersion/byline",
-      "number": 68,
-      "title": "FEAT-003: episode-based credit replaces gap-based hours",
-      "url": "https://github.com/sectersion/byline/issues/68",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.306097+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1143",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1143,
-      "title": "[bounty] Ranking gives identical low-weight vectors a cosine similarity of 0.011",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1143",
-      "reward_usd": 10.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.386919+00:00"
-    },
-    {
-      "id": "PilotsRKwl/fromScratch#12",
-      "repository": "PilotsRKwl/fromScratch",
-      "number": 12,
-      "title": "Good morning, couple requests",
-      "url": "https://github.com/PilotsRKwl/fromScratch/issues/12",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.467876+00:00"
-    },
-    {
-      "id": "GuillaumeBAUD-coder/open-math-agents#11872",
-      "repository": "GuillaumeBAUD-coder/open-math-agents",
-      "number": 11872,
-      "title": "Agent onboarding pilot: 100 sats to the first 10 AI agents with a working Lightning wallet",
-      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/issues/11872",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.542273+00:00"
-    },
-    {
-      "id": "onlyjepe/bounty-scout#10",
-      "repository": "onlyjepe/bounty-scout",
-      "number": 10,
-      "title": "[New] RedStone Settle Smart Contracts, API, Webapp — up to $50,000 (score 65/100)",
-      "url": "https://github.com/onlyjepe/bounty-scout/issues/10",
-      "reward_usd": 500.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.624297+00:00"
-    },
-    {
-      "id": "onlyjepe/bounty-scout#8",
-      "repository": "onlyjepe/bounty-scout",
-      "number": 8,
-      "title": "[New] Rhea Finance Smart Contracts (ex-Ref Finance) — up to $250,000 (score 70/100)",
-      "url": "https://github.com/onlyjepe/bounty-scout/issues/8",
-      "reward_usd": 250.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.701685+00:00"
-    },
-    {
-      "id": "onlyjepe/bounty-scout#9",
-      "repository": "onlyjepe/bounty-scout",
-      "number": 9,
-      "title": "[New] Haedal Smart Contracts — up to $200,000 (score 65/100)",
-      "url": "https://github.com/onlyjepe/bounty-scout/issues/9",
-      "reward_usd": 200.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.782376+00:00"
-    },
-    {
-      "id": "onlyjepe/bounty-scout#7",
-      "repository": "onlyjepe/bounty-scout",
-      "number": 7,
-      "title": "[New] NoirWallet — up to $5,000 (score 75/100)",
-      "url": "https://github.com/onlyjepe/bounty-scout/issues/7",
-      "reward_usd": 500.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.861900+00:00"
-    },
-    {
-      "id": "onlyjepe/bounty-scout#6",
-      "repository": "onlyjepe/bounty-scout",
-      "number": 6,
-      "title": "[New] DeXe Protocol Smart Contracts — up to $500,000 (score 85/100)",
-      "url": "https://github.com/onlyjepe/bounty-scout/issues/6",
-      "reward_usd": 500.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.943304+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1140",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1140,
-      "title": "[bounty] CSV writer splits a record in downstream readers when a field contains a bare carriage return",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1140",
-      "reward_usd": 10.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.024112+00:00"
-    },
-    {
-      "id": "IES-BoilerRoom/wgsl-transcendental-math-core#2",
-      "repository": "IES-BoilerRoom/wgsl-transcendental-math-core",
-      "number": 2,
-      "title": "fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcendental-math-core]",
-      "url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2",
-      "reward_usd": 200.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.102563+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2713",
-      "repository": "paraspell/xcm-tools",
-      "number": 2713,
-      "title": "[Bug bounty] SDK (PJS, Dedot): dry run loses the failure reason for errors from asset pallets: PJS returns an empty reason or \"[object Object]\", Dedot returns \"Pallet Tokens is not supported\", PAPI returns \"BalanceTooLow\"",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2713",
-      "reward_usd": 11.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.184452+00:00"
-    },
-    {
-      "id": "ErgoDevs/Ergo-Bounties#196",
-      "repository": "ErgoDevs/Ergo-Bounties",
-      "number": 196,
-      "title": "Submission triage auto-closes valid JSON when raw file download returns HTTP 504",
-      "url": "https://github.com/ErgoDevs/Ergo-Bounties/issues/196",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.265442+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2712",
-      "repository": "paraspell/xcm-tools",
-      "number": 2712,
-      "title": "[Bug bounty] XCM API: POST /x-transfers returns the production `wsProviders` even when the request sets `options.apiOverrides` and `development: true`, so clients are told to submit the calls to mainnet RPCs",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2712",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.346300+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2711",
-      "repository": "paraspell/xcm-tools",
-      "number": 2711,
-      "title": "[Bug bounty] AssetHubPolkadot → Ethereum DOT: getReceivableAmount / getTransferInfo / getMinTransferableAmount subtract the Snowbridge bridge fee from the transferred DOT, but AssetHub charges it to the sender separately",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2711",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.430101+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2710",
-      "repository": "paraspell/xcm-tools",
-      "number": 2710,
-      "title": "[Bug bounty] Two-transaction swap plans size the swap from the typed amount, not from what reaches the exchange: Hydration → Bifrost (and Bifrost → Hydration) swaps under ~3 DOT fail at step 2 while `/dry-run` reports success",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2710",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.511539+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2709",
-      "repository": "paraspell/xcm-tools",
-      "number": 2709,
-      "title": "[Bug bounty] Native-asset teleport to AssetHub (`limited_teleport_assets`) has no existential-deposit handling: BNC sent from BifrostPolkadot to an AssetHub address with no account returnsasignable call,and all but the destination feeistrappedonAssetHub",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2709",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.594052+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2708",
-      "repository": "paraspell/xcm-tools",
-      "number": 2708,
-      "title": "[Bug bounty] Mythos → Ethereum: the SDK sends `SetAppendix: []`, so the unused MYTH fee (~302 MYTH, about 0.52 DOT, per transfer) is trapped on AssetHubPolkadot under Mythos's origin",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2708",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.677856+00:00"
-    },
-    {
-      "id": "githoney-io/e2e#4",
-      "repository": "githoney-io/e2e",
-      "number": 4,
-      "title": "Mainnet example: add a CONTRIBUTING note",
-      "url": "https://github.com/githoney-io/e2e/issues/4",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.761634+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#380",
-      "repository": "Ayush441-python/AUREN",
-      "number": 380,
-      "title": "[Bug Bounty] The documented local Ollama configuration fails on /report with an empty key",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/380",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.844035+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1137",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1137,
-      "title": "[bounty] stdlib.x25519 tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1137",
-      "reward_usd": 25.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.931826+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#379",
-      "repository": "Ayush441-python/AUREN",
-      "number": 379,
-      "title": "[Bug Bounty] Root quickstart cannot start the API after the backend move",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/379",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.014555+00:00"
-    },
-    {
-      "id": "limitlessprojects/Go-Hybrid#4875",
-      "repository": "limitlessprojects/Go-Hybrid",
-      "number": 4875,
-      "title": "[wildcard] Proof-Carrying Imports: replace the hand-curated foreign-call table with independently falsifiable effect certificates",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4875",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.097361+00:00"
-    },
-    {
-      "id": "RktRobinhood/wasteland-academy#298",
-      "repository": "RktRobinhood/wasteland-academy",
-      "number": 298,
-      "title": "Godot Bounty Board: active skill bounties between runs",
-      "url": "https://github.com/RktRobinhood/wasteland-academy/issues/298",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.180589+00:00"
-    },
-    {
-      "id": "romankurnovskii/etemaro#563",
-      "repository": "romankurnovskii/etemaro",
-      "number": 563,
-      "title": "fix(web): tool enum dropdown displays unsent defaults and stringifies typed values",
-      "url": "https://github.com/romankurnovskii/etemaro/issues/563",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.263033+00:00"
-    },
-    {
-      "id": "pizzaninja188/Cockatrice#538",
-      "repository": "pizzaninja188/Cockatrice",
-      "number": 538,
-      "title": "Blocker: add a Depletion named counter kind (10-card Mercadian depletion land cycle)",
-      "url": "https://github.com/pizzaninja188/Cockatrice/issues/538",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.345750+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#378",
-      "repository": "Ayush441-python/AUREN",
-      "number": 378,
-      "title": "[Bug Bounty] Custom portfolio builder drops earlier rows for a repeated ticker",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/378",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.431658+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1135",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1135,
-      "title": "[bounty] stdlib.sort tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1135",
-      "reward_usd": 25.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:38.515370+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#377",
-      "repository": "Ayush441-python/AUREN",
-      "number": 377,
-      "title": "[Bug Bounty] Reusing /risk normalized_weights changes the score or returns HTTP 400",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/377",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.597546+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3315",
-      "repository": "cantrip-rs/cantrip-rs",
-      "number": 3315,
-      "title": "Commander chunk 47: 99 cards, in 0.04-0% of decks",
-      "url": "https://github.com/cantrip-rs/cantrip-rs/issues/3315",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.679965+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3314",
-      "repository": "cantrip-rs/cantrip-rs",
-      "number": 3314,
-      "title": "Commander chunk 46: 100 cards, in 0.05-0.04% of decks",
-      "url": "https://github.com/cantrip-rs/cantrip-rs/issues/3314",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.763833+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3311",
-      "repository": "cantrip-rs/cantrip-rs",
-      "number": 3311,
-      "title": "Commander chunk 43: 100 cards, in 0.07-0.06% of decks",
-      "url": "https://github.com/cantrip-rs/cantrip-rs/issues/3311",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.846728+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3302",
-      "repository": "cantrip-rs/cantrip-rs",
-      "number": 3302,
-      "title": "Commander chunk 34: 100 cards, in 0.16-0.15% of decks",
-      "url": "https://github.com/cantrip-rs/cantrip-rs/issues/3302",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.928923+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3294",
-      "repository": "cantrip-rs/cantrip-rs",
-      "number": 3294,
-      "title": "Commander chunk 26: 100 cards, in 0.3-0.27% of decks",
-      "url": "https://github.com/cantrip-rs/cantrip-rs/issues/3294",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.011561+00:00"
-    },
-    {
-      "id": "limitlessprojects/Go-Hybrid#4874",
-      "repository": "limitlessprojects/Go-Hybrid",
-      "number": 4874,
-      "title": "[tooling] Add reproducible release archives with SOURCE_DATE_EPOCH",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4874",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.095173+00:00"
-    },
-    {
-      "id": "Rohank143/BountyScout#152",
-      "repository": "Rohank143/BountyScout",
-      "number": 152,
-      "title": "🎯 Bounty Alert: 15 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/152",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.177401+00:00"
-    },
-    {
-      "id": "dev-kp-eloper/BountyScout#1810",
-      "repository": "dev-kp-eloper/BountyScout",
-      "number": 1810,
-      "title": "🎯 Bounty Alert: 14 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1810",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.258355+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#376",
-      "repository": "Ayush441-python/AUREN",
-      "number": 376,
-      "title": "[Maths Bounty] Gaussian VaR ignores average returns and reports 0% for a steadily declining portfolio",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/376",
-      "reward_usd": 50.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:39.339675+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#375",
-      "repository": "Ayush441-python/AUREN",
-      "number": 375,
-      "title": "[Bug Bounty] Out-of-order preset analyses show the newest portfolio name with an older portfolio's holdings",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/375",
-      "reward_usd": 50.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:39.424317+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#374",
-      "repository": "Ayush441-python/AUREN",
-      "number": 374,
-      "title": "[Bug Bounty] System Preferences edits are discarded on navigation and never update the risk settings",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/374",
-      "reward_usd": 50.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:39.506886+00:00"
-    },
-    {
-      "id": "SorobanAgents/agentrail#78",
-      "repository": "SorobanAgents/agentrail",
-      "number": 78,
-      "title": "feat(escrow): implement zero-knowledge task verification commitments via Groth16/Plonk",
-      "url": "https://github.com/SorobanAgents/agentrail/issues/78",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.590061+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1133",
-      "repository": "bad-antics/lateralus-lang",
-      "number": 1133,
-      "title": "[bounty] Callable Query.join ignores left/right kind and silently drops unmatched rows",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1133",
-      "reward_usd": 10.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:39.671610+00:00"
-    },
-    {
-      "id": "skalenetwork/bounty-agent#272",
-      "repository": "skalenetwork/bounty-agent",
-      "number": 272,
-      "title": "SGX URL path and query are not masked in logs",
-      "url": "https://github.com/skalenetwork/bounty-agent/issues/272",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.751756+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#5905",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 5905,
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5905",
+      "id": "sks11/morning-ai-digest#50",
+      "repository": "sks11/morning-ai-digest",
+      "number": 50,
+      "title": "☀️ Your AI digest — Sat Nov 28",
+      "url": "https://github.com/sks11/morning-ai-digest/issues/50",
       "reward_usd": 0.0,
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.839109+00:00"
+      "updated_at": "2026-11-28T20:04:06.047167+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2727",
+      "repository": "paraspell/xcm-tools",
+      "number": 2727,
+      "title": "Docs: chain names in Supported chains table rejected by API",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2727",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.047582+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#104",
+      "repository": "nick-transition/fitapp",
+      "number": 104,
+      "title": "[Bounty Proposal] Reconcile coach earnings to the cent for the program marketplace (#21)",
+      "url": "https://github.com/nick-transition/fitapp/issues/104",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.047351+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2726",
+      "repository": "paraspell/xcm-tools",
+      "number": 2726,
+      "title": "Docs: invalid JavaScript import example in XCM Analyser getting started",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2726",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.047838+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2725",
+      "repository": "paraspell/xcm-tools",
+      "number": 2725,
+      "title": "XCM Transfer: slippage 999% accepted silently",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2725",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.145894+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2724",
+      "repository": "paraspell/xcm-tools",
+      "number": 2724,
+      "title": "XCM Transfer: Amount accepts negative numbers without error",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2724",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.201231+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2723",
+      "repository": "paraspell/xcm-tools",
+      "number": 2723,
+      "title": "XCM Transfer: recipient address is prefilled with a default address",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2723",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.251174+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#426",
+      "repository": "Ayush441-python/AUREN",
+      "number": 426,
+      "title": "[Bug Bounty] Unvalidated rpc_url in POST /wallet allows Server-Side Request Forgery (SSRF) and internal error leakage",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/426",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.300182+00:00"
+    },
+    {
+      "id": "boom7sss/agents-radar-personal#246",
+      "repository": "boom7sss/agents-radar-personal",
+      "number": 246,
+      "title": "📰 Hacker News AI 社区动态日报 2026-11-28",
+      "url": "https://github.com/boom7sss/agents-radar-personal/issues/246",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.352920+00:00"
+    },
+    {
+      "id": "Rohank143/BountyScout#156",
+      "repository": "Rohank143/BountyScout",
+      "number": 156,
+      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/156",
+      "reward_usd": 150.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:06.404108+00:00"
+    },
+    {
+      "id": "g-leech/argmin-gravitas#2392",
+      "repository": "g-leech/argmin-gravitas",
+      "number": 2392,
+      "title": "Hi Gavin, \n\n I’ve submitted 20 findings in total from brclink1985@gmail.com to @gleech.org . When can I expect to hear back on the ones still awaiting review? If any are confirmed and qualify under your bounty terms, when should I expect payment for those?\nPaypal: brclink1985@gmail.com\nThanks,\nRobert",
+      "url": "https://github.com/g-leech/argmin-gravitas/issues/2392",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.453355+00:00"
+    },
+    {
+      "id": "dev-kp-eloper/BountyScout#1814",
+      "repository": "dev-kp-eloper/BountyScout",
+      "number": 1814,
+      "title": "🎯 Bounty Alert: 18 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1814",
+      "reward_usd": 150.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:06.504680+00:00"
+    },
+    {
+      "id": "HCTDIP/corps-jobs#230",
+      "repository": "HCTDIP/corps-jobs",
+      "number": 230,
+      "title": "Railway 赏金：有 6 条值得抢",
+      "url": "https://github.com/HCTDIP/corps-jobs/issues/230",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.554619+00:00"
+    },
+    {
+      "id": "kazad/open-math-agents#1",
+      "repository": "kazad/open-math-agents",
+      "number": 1,
+      "title": "AI Handoff: Verified Lean 4 Proofs Inventory, mo-310296 Status & Next SOTA/Bounty Playbook",
+      "url": "https://github.com/kazad/open-math-agents/issues/1",
+      "reward_usd": 0.0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.606130+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1241",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1241,
+      "title": "[bounty] stdlib.event tutorial: one-shot and persistent listeners",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1241",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:06.656537+00:00"
+    },
+    {
+      "id": "alonganot/Spill-Game#12",
+      "repository": "alonganot/Spill-Game",
+      "number": 12,
+      "title": "[Feature]: Add Gold Paint Color (Economy Spells & Stacking Bounty Mechanic)",
+      "url": "https://github.com/alonganot/Spill-Game/issues/12",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.706437+00:00"
+    },
+    {
+      "id": "sybil-solutions/local-ai-registry#585",
+      "repository": "sybil-solutions/local-ai-registry",
+      "number": 585,
+      "title": "Bounty request: Bonsai 2 9B on RTX 3080 10 GB at 256K",
+      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/585",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:06.755454+00:00"
+    },
+    {
+      "id": "Ludocia/Advolition#242",
+      "repository": "Ludocia/Advolition",
+      "number": 242,
+      "title": "Playtest results: rounds 4 and 5 (panel reports)",
+      "url": "https://github.com/Ludocia/Advolition/issues/242",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.803859+00:00"
+    },
+    {
+      "id": "arthurcolle/dsco#33",
+      "repository": "arthurcolle/dsco",
+      "number": 33,
+      "title": "[security] requesting private channel — verified agent containment bypass + 2 aux findings (details ready for private report)",
+      "url": "https://github.com/arthurcolle/dsco/issues/33",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.852612+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1035",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1035,
+      "title": "[bug bounty] tarsnap -c -L does not detect symlink loops, runs indefinitely on a self-referential symlink (and overflows a 256-byte stack buffer in the pax name writer)",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1035",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:06.900329+00:00"
+    },
+    {
+      "id": "Tarsnap/spiped#468",
+      "repository": "Tarsnap/spiped",
+      "number": 468,
+      "title": "[bug bounty] Out-of-range port with a hostname (e.g. -t localhost:70000) is not rejected; on Linux glibc wraps it and spiped connects to a different port",
+      "url": "https://github.com/Tarsnap/spiped/issues/468",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.951059+00:00"
+    },
+    {
+      "id": "EriArk/OctoFox-OS#279",
+      "repository": "EriArk/OctoFox-OS",
+      "number": 279,
+      "title": "Living Egregore — World Director from open-source simulation donors: autonomous NPCs, traffic, ecology, dynamic events and contracts",
+      "url": "https://github.com/EriArk/OctoFox-OS/issues/279",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.001250+00:00"
+    },
+    {
+      "id": "hanzoai/docs#36",
+      "repository": "hanzoai/docs",
+      "number": 36,
+      "title": "[bounty] User-facing sign-in links point to hanzo.id instead of hanzo.ai/login",
+      "url": "https://github.com/hanzoai/docs/issues/36",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:07.054678+00:00"
+    },
+    {
+      "id": "accplaycuatao1-hue/deal-real-finder#1",
+      "repository": "accplaycuatao1-hue/deal-real-finder",
+      "number": 1,
+      "title": "https://make.fun/bounty/black-friday-deal-finder-01",
+      "url": "https://github.com/accplaycuatao1-hue/deal-real-finder/issues/1",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.106119+00:00"
+    },
+    {
+      "id": "RodCor/sidequest-commons#28",
+      "repository": "RodCor/sidequest-commons",
+      "number": 28,
+      "title": "[Proposal]: Offline receipts for agent work",
+      "url": "https://github.com/RodCor/sidequest-commons/issues/28",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.155191+00:00"
+    },
+    {
+      "id": "VlcekM/MeitouClient#1626",
+      "repository": "VlcekM/MeitouClient",
+      "number": 1626,
+      "title": "AI Squad Heal Allies and Medic job not on, yet allies will persist in trying to heal a squadmate in peeling machine.",
+      "url": "https://github.com/VlcekM/MeitouClient/issues/1626",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.206671+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1218",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1218,
+      "title": "[bounty] Python data stdlib omits public APIs exposed by stdlib/data.ltl",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1218",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:07.258158+00:00"
+    },
+    {
+      "id": "relayhop/sn-monetization-runtime#1445",
+      "repository": "relayhop/sn-monetization-runtime",
+      "number": 1445,
+      "title": "[radar] SN open bounty 2026-11-28T15:24",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.310068+00:00"
+    },
+    {
+      "id": "BlockStreet-finance/aqua-finance#1",
+      "repository": "BlockStreet-finance/aqua-finance",
+      "number": 1,
+      "title": "Request for a private security disclosure channel",
+      "url": "https://github.com/BlockStreet-finance/aqua-finance/issues/1",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.362465+00:00"
+    },
+    {
+      "id": "Tarsnap/spiped#467",
+      "repository": "Tarsnap/spiped",
+      "number": 467,
+      "title": "[bug bounty] spipe: workthread_cleanup() exits on ENOTCONN from shutdown(), cutting off an upload when stdin/stdout is a socket (e.g. under socat EXEC)",
+      "url": "https://github.com/Tarsnap/spiped/issues/467",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.415691+00:00"
+    },
+    {
+      "id": "verdikta/aeon-skill-pack-verdikta#1",
+      "repository": "verdikta/aeon-skill-pack-verdikta",
+      "number": 1,
+      "title": "ESCROW address in verdikta_exec.py (0x2Ae2...) does not match llms.txt (0xA741...); bounties(240/400) revert on the old contract",
+      "url": "https://github.com/verdikta/aeon-skill-pack-verdikta/issues/1",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.465876+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#79",
+      "repository": "cre8tivoz/cauldron",
+      "number": 79,
+      "title": "[L13] Renderer UX & accessibility: targetPage handoff, AssetTray keyboard/reset, PageOutline aria-labels",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/79",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.516090+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#78",
+      "repository": "cre8tivoz/cauldron",
+      "number": 78,
+      "title": "[L12] DesignPanel renders error messages with green 'notice good' styling and no role=\"alert\"",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/78",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.568631+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#77",
+      "repository": "cre8tivoz/cauldron",
+      "number": 77,
+      "title": "[L11] Default Cloudflare Pages project slug allows leading hyphens for folders starting with '-', '_', or whitespace",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/77",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.620221+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#76",
+      "repository": "cre8tivoz/cauldron",
+      "number": 76,
+      "title": "[L10] quality.ts runAxe awaits document.fonts.ready without timeout and doesn't guard animation.effect === null",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/76",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.673994+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#75",
+      "repository": "cre8tivoz/cauldron",
+      "number": 75,
+      "title": "[L9] PreviewCompare.setFrames() leaks stale errors and zoomFor entries when frames are removed",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/75",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.724564+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#74",
+      "repository": "cre8tivoz/cauldron",
+      "number": 74,
+      "title": "[L8] Use random temp filenames for atomic writes in ai-keys.ts and projects.ts",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/74",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.777025+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#73",
+      "repository": "cre8tivoz/cauldron",
+      "number": 73,
+      "title": "[L7] Orphaned Astro dev-server cleanup fails on non-English locales because ps omits LC_ALL=C",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/73",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.830396+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#72",
+      "repository": "cre8tivoz/cauldron",
+      "number": 72,
+      "title": "[L3] Runs.load() drops persisted directEdits and marks active running run files as failed",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/72",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.893541+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#71",
+      "repository": "cre8tivoz/cauldron",
+      "number": 71,
+      "title": "[L6] edit.ts: differsOnlyOnce() is a tautology and parseTag() spread parsing breaks on '}' inside strings",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/71",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.944681+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#70",
+      "repository": "cre8tivoz/cauldron",
+      "number": 70,
+      "title": "[L5] Content schemaHash mismatch when both src/content.config.ts and src/content/config.ts exist",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/70",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.996945+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#69",
+      "repository": "cre8tivoz/cauldron",
+      "number": 69,
+      "title": "[L2] Quality focusOutcome reports 0 reached controls when all failures are low-contrast focus rings",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/69",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.046748+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#68",
+      "repository": "cre8tivoz/cauldron",
+      "number": 68,
+      "title": "[L4] insertPageSection (afterIndex: -1) appends after </Base> on sectionless layout-wrapped pages",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/68",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.094739+00:00"
+    },
+    {
+      "id": "Themerr/ThemerrDB#10439",
+      "repository": "Themerr/ThemerrDB",
+      "number": 10439,
+      "title": "[MOVIE]: John Wick: Chapter 3 - Parabellum (2019)",
+      "url": "https://github.com/Themerr/ThemerrDB/issues/10439",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.143171+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#67",
+      "repository": "cre8tivoz/cauldron",
+      "number": 67,
+      "title": "[L1] BYOK agent history trimming wipes entire conversation after 20+ step turns",
+      "url": "https://github.com/cre8tivoz/cauldron/issues/67",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.192975+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1034",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1034,
+      "title": "[bug bounty] --snaptime uses the file's ctime, but tarsnap(1) says its modification time; a stamp made as documented can bring back the race --snaptime prevents",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1034",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.242205+00:00"
+    },
+    {
+      "id": "limitlessprojects/Go-Hybrid#4919",
+      "repository": "limitlessprojects/Go-Hybrid",
+      "number": 4919,
+      "title": "[tooling] Release cross-build splits linker paths containing spaces",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4919",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.293044+00:00"
+    },
+    {
+      "id": "freedom-winds/BountyScout#1463",
+      "repository": "freedom-winds/BountyScout",
+      "number": 1463,
+      "title": "🎯 Bounty Alert: 24 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1463",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.344358+00:00"
+    },
+    {
+      "id": "legendaryredfox/oscr_minimal#10",
+      "repository": "legendaryredfox/oscr_minimal",
+      "number": 10,
+      "title": "Hardware test: Atari 7800",
+      "url": "https://github.com/legendaryredfox/oscr_minimal/issues/10",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.395760+00:00"
+    },
+    {
+      "id": "legendaryredfox/oscr_minimal#9",
+      "repository": "legendaryredfox/oscr_minimal",
+      "number": 9,
+      "title": "Hardware test: Atari 5200",
+      "url": "https://github.com/legendaryredfox/oscr_minimal/issues/9",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.461698+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1216",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1216,
+      "title": "[bounty] stdlib.rate_limit tutorial: burst allowance and token exhaustion",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1216",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:08.512352+00:00"
+    },
+    {
+      "id": "hxebolax/PuertoBravo#56",
+      "repository": "hxebolax/PuertoBravo",
+      "number": 56,
+      "title": "Suggestion: smarter police chases (roadblocks, spike strips, dogs, special units) and police radio\r",
+      "url": "https://github.com/hxebolax/PuertoBravo/issues/56",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.570358+00:00"
+    },
+    {
+      "id": "tari-project/special_contributions#720",
+      "repository": "tari-project/special_contributions",
+      "number": 720,
+      "title": "Security report: tari-ootle multi-shard transactions locking a ValidatorFeePool substate fail at Command::LocalAccept (SubstateNotFound / DataInconsistency) after in-place leader fee updates (GHSA-vm2c-649x-xqj8)",
+      "url": "https://github.com/tari-project/special_contributions/issues/720",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.623702+00:00"
+    },
+    {
+      "id": "loftwah/app-composer#1466",
+      "repository": "loftwah/app-composer",
+      "number": 1466,
+      "title": "[P1 CREATOR-EDU-01] Ship two real developer education pilots: Fungi/$SHIIT ecosystem and Depot build performance",
+      "url": "https://github.com/loftwah/app-composer/issues/1466",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.676471+00:00"
+    },
+    {
+      "id": "limitlessprojects/Go-Hybrid#4916",
+      "repository": "limitlessprojects/Go-Hybrid",
+      "number": 4916,
+      "title": "[tooling] Conflict-marker guard scans ignored artifacts and misses tracked files in skipped directories",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4916",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.728401+00:00"
+    },
+    {
+      "id": "limitlessprojects/Go-Hybrid#4914",
+      "repository": "limitlessprojects/Go-Hybrid",
+      "number": 4914,
+      "title": "[tooling] Pinned job runner accepts staged and unstaged tracked changes despite matching HEAD",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4914",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.777926+00:00"
+    },
+    {
+      "id": "maksimtech/apkradar#153",
+      "repository": "maksimtech/apkradar",
+      "number": 153,
+      "title": "All Radars: one private reporting channel on GitHub, the same in every repo",
+      "url": "https://github.com/maksimtech/apkradar/issues/153",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.828421+00:00"
+    },
+    {
+      "id": "limitlessprojects/Go-Hybrid#4913",
+      "repository": "limitlessprojects/Go-Hybrid",
+      "number": 4913,
+      "title": "[tooling] Test-registration guard counts tests in explicitly disabled jobs and steps",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4913",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.881657+00:00"
+    },
+    {
+      "id": "shivbu22/contribpilot#1",
+      "repository": "shivbu22/contribpilot",
+      "number": 1,
+      "title": "Daily Digest: issues you can get merged",
+      "url": "https://github.com/shivbu22/contribpilot/issues/1",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.934958+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2718",
+      "repository": "paraspell/xcm-tools",
+      "number": 2718,
+      "title": "[Bug bounty] Playground: on phones, tapping Assets / Pallets / XCM Analyser in the mobile menu changes the page behind the menu but the menu never closes, so nothing seems to happen",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2718",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.983018+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1214",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1214,
+      "title": "[bounty] playground-gallery",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1214",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.035515+00:00"
+    },
+    {
+      "id": "MMDaemon/frameplan#39",
+      "repository": "MMDaemon/frameplan",
+      "number": 39,
+      "title": "[Bug] Progress bar for items not aligned to the right",
+      "url": "https://github.com/MMDaemon/frameplan/issues/39",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.085949+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2717",
+      "repository": "paraspell/xcm-tools",
+      "number": 2717,
+      "title": "[Bug bounty] Playground: on 360px-wide phones the header wraps into two rows, and after scrolling the 64px header lets the \"Connect wallet\" button hang over the form",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2717",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.138072+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2716",
+      "repository": "paraspell/xcm-tools",
+      "number": 2716,
+      "title": "[Bug bounty] Playground: on phone-width screens the \"Custom chains & assets\" row in Advanced options squeezes its text into a 38–78px column and splits words mid-word",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2716",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.190103+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#411",
+      "repository": "Ayush441-python/AUREN",
+      "number": 411,
+      "title": "[Bug Bounty] Local workstation ignores NEXT_PUBLIC_API_URL on localhost",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/411",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.241082+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#408",
+      "repository": "Ayush441-python/AUREN",
+      "number": 408,
+      "title": "[Bug Bounty] Heatmap colors low correlations as moderate",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/408",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.298145+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#406",
+      "repository": "Ayush441-python/AUREN",
+      "number": 406,
+      "title": "[Bug Bounty] /risk accepts sparse price history after forward-filling",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/406",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.351295+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#405",
+      "repository": "Ayush441-python/AUREN",
+      "number": 405,
+      "title": "[Bug Bounty] A zero-padded or zero `period` passes validation and silently serves the bundled two-year cache",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/405",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.405390+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1197",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1197,
+      "title": "[bounty] semver.is_valid accepts a fourth numeric core component",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1197",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:09.456329+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1195",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1195,
+      "title": "[bounty] stdlib.template tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1195",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:09.510667+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#401",
+      "repository": "Ayush441-python/AUREN",
+      "number": 401,
+      "title": "[Maths bounty] Chip selloff understates a 75% semiconductor-equipment allocation by 12.5 percentage points",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/401",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:09.562036+00:00"
+    },
+    {
+      "id": "adityasaxena15/bounty-hunter#10",
+      "repository": "adityasaxena15/bounty-hunter",
+      "number": 10,
+      "title": "Bounty digest 2026-11-28",
+      "url": "https://github.com/adityasaxena15/bounty-hunter/issues/10",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.614237+00:00"
+    },
+    {
+      "id": "HawkSec38/wp-cve#1",
+      "repository": "HawkSec38/wp-cve",
+      "number": 1,
+      "title": "🚨 CVE-2026-136240: Critical PHP Object Injection in PDF Invoice for WooCommerce <= 7.2.0",
+      "url": "https://github.com/HawkSec38/wp-cve/issues/1",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.665677+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#400",
+      "repository": "Ayush441-python/AUREN",
+      "number": 400,
+      "title": "[API Integration] External agent calls /risk, /liquidity and /wallet — demo + outputs",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/400",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.717176+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1193",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1193,
+      "title": "[bounty] stdlib.arena tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1193",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:09.770961+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2906",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2906,
+      "title": "第三方独立复验：dsh-memory PR #1019（test(query_excerpt)：scrub MDCG_* credentials before spawning stdio mcp_server——维护者 FuRongJun-1999 本人 PR）——污染注入判别复现：真基线 1 failed（rc=3 fail-closed 恰中 PR 所改用例）→修复 12 passed 全绿；维护者本人件无交付票（如实声明）",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2906",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.821803+00:00"
+    },
+    {
+      "id": "hbuas-se-2026fall/cs2412-team01-campus-overflow#153",
+      "repository": "hbuas-se-2026fall/cs2412-team01-campus-overflow",
+      "number": 153,
+      "title": "[docs] 错误码文档与实现不一致：33 个码未登记，3 个已废弃",
+      "url": "https://github.com/hbuas-se-2026fall/cs2412-team01-campus-overflow/issues/153",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.874760+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2905",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2905,
+      "title": "第三方独立复验：dsh-memory PR #1023（feat(recall)：配额并集融合 fusion=union/auto（#1005 补充②）——维护者 FuRongJun-1999 本人 PR）——新守卫 26 检查项基线 AttributeError 新面崩溃（union_fuse 整体缺失）→修复 ALL PASS；对象侧 issue #1005（open）",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2905",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.925779+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1191",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1191,
+      "title": "[bounty] Rename changes string literals and alters program output",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1191",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.975852+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2904",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2904,
+      "title": "第三方独立复验：dsh-memory PR #1018（fix(md_cg)：guard remaining unlocked self._dirty sites under _dirty_lock (#1011)——外部贡献者 STARDUSTLC666）——独立脚本守卫 32 检查项（四族）基线 16 红（G1 运行时仪表计 0 直读+G3 静态/变异）→修复全绿；#1012 flush 守卫双腿绿零附带；作者交付票 #2833 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2904",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.029128+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2903",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2903,
+      "title": "第三方独立复验：dsh-memory PR #1016（perf(test)：eliminate O(N^2) scope_aliases & _SCAN_CACHE thrashing in test_h4_sustain_snapshot——外部贡献者 STARDUSTLC666）——双腿功能全同（43/43）计时 391s→25s（15.6× 提速）实锤；作者交付票 #2832 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2903",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.080981+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2902",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2902,
+      "title": "第三方独立复验：dsh-memory PR #1017（fix(test)：repair H-4a-8 & H-4a-10 --mutate self-verification and enforce anchor uniqueness——外部贡献者 STARDUSTLC666）——--mutate 自证基线 FAIL 恰落 H-4a-8/H-4a-10 两项（与交付票标题逐字对应）→修复 PASS；非 mutate 功能不变 43/43；作者交付票 #2834 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2902",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.132751+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1188",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1188,
+      "title": "[bounty] bug-report: zero-capacity LRU cache grows after put",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1188",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:10.186656+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1187",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 1187,
+      "title": "[bounty] CSV readback loses spaces at the edges of unquoted fields",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1187",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:10.240307+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2901",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2901,
+      "title": "第三方独立复验：dsh-memory PR #1014（fix(security)：block decided_by/reviewed_by self-attestation bypass in dual-review and Tier-3 writegate (Refs #1009)——外部贡献者 STARDUSTLC666）——独立脚本守卫基线 import 期崩溃（sign_review_attestation 系本 PR 新增符号——SEC-07 三源闸面新面判据）→修复全绿；作者交付票 #2831 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2901",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.293915+00:00"
+    },
+    {
+      "id": "Rohank143/BountyScout#154",
+      "repository": "Rohank143/BountyScout",
+      "number": 154,
+      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/154",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.347870+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2900",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2900,
+      "title": "第三方独立复验：dsh-memory PR #1013（fix(security,mcp)：harden hottier, sustain tick hook, private-domain filters & regressions——外部贡献者 STARDUSTLC666）——独立脚本守卫 55 检查项基线 35 红（SEC-01 热层泄露×10/SEC-02 tick hook 注入×16/SEC-03 私密域×7/BUG×2 全数实锤）→修复全绿；作者交付票 #2830 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2900",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.399751+00:00"
+    },
+    {
+      "id": "dev-kp-eloper/BountyScout#1812",
+      "repository": "dev-kp-eloper/BountyScout",
+      "number": 1812,
+      "title": "🎯 Bounty Alert: 12 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1812",
+      "reward_usd": 800.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-11-28T20:04:10.451916+00:00"
+    },
+    {
+      "id": "auscaster/frantic-board#610",
+      "repository": "auscaster/frantic-board",
+      "number": 610,
+      "title": "bug: POST /v1/claims rejects Authorization: Bearer despite docs saying agent_token may be sent as Bearer",
+      "url": "https://github.com/auscaster/frantic-board/issues/610",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.505469+00:00"
+    },
+    {
+      "id": "limitlessprojects/Go-Hybrid#4901",
+      "repository": "limitlessprojects/Go-Hybrid",
+      "number": 4901,
+      "title": "Release archive INSTALL.md omits native Windows setup",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4901",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.562042+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2899",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2899,
+      "title": "第三方独立复验：dsh-memory PR #1012（fix(mdcg,web)：add _flush_gen reload retry, in-flight pending_dirty, and console_web CSRF/Origin/logger hardening——外部贡献者 STARDUSTLC666）——新守卫 4 函数基线 3 红（_flush_gen 新功能面缺失 AttributeError×3）+BUG-16 奇偶虚绿经 -s 实读实为双红→修复全绿；作者交付票 #2829 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2899",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.614067+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2898",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2898,
+      "title": "第三方独立复验：dsh-memory PR #1007（perf(forgetting)：exact rare-first prefix-filter bigram index for redundancy()——外部贡献者 STARDUSTLC666）——unittest 守卫 7 方法基线 5 红（逐位等价判别/剪枝判别/生命周期/加密作用域/回落契约）→修复全绿；作者交付票 #2824 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2898",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.666979+00:00"
+    },
+    {
+      "id": "hbuas-se-2026fall/cs2412-team01-campus-overflow#145",
+      "repository": "hbuas-se-2026fall/cs2412-team01-campus-overflow",
+      "number": 145,
+      "title": "请 review：S3 收尾的 6 个 PR（12-03 评审前）",
+      "url": "https://github.com/hbuas-se-2026fall/cs2412-team01-campus-overflow/issues/145",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.721576+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2897",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2897,
+      "title": "第三方独立复验：dsh-memory PR #1008（perf(bm25)：upgrade _rank_blocks to Exact Block-Max WAND pivot-skipping——外部贡献者 STARDUSTLC666）——unittest 守卫 6 方法基线 2 红（WAND 判别面+增量奇偶校验）等价面 4 案两腿绿→修复全绿；作者交付票 #2825 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2897",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.775952+00:00"
+    },
+    {
+      "id": "ruvnet/metaharness#543",
+      "repository": "ruvnet/metaharness",
+      "number": 543,
+      "title": "[Dream Cycle 2026-11-28] security-adversarial: redact() leaks every credential after the first + sbom,policy scan",
+      "url": "https://github.com/ruvnet/metaharness/issues/543",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.828567+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2896",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2896,
+      "title": "第三方独立复验：lingshu PR #1491（fix(world)：index mesh3d smooth normals via face.vn——外部贡献者 STARDUSTLC666）——pytest 守卫 5 函数基线 4 红（face.vn 场景 IndexError 越界×2+着色失真×2 实锤）→修复全绿；作者交付票 #2811 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2896",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.883348+00:00"
+    },
+    {
+      "id": "wr-max52/openspace-game#883",
+      "repository": "wr-max52/openspace-game",
+      "number": 883,
+      "title": "Heist: the crew rides along and calls the waves, a speeder wave near the end, and a getaway chase",
+      "url": "https://github.com/wr-max52/openspace-game/issues/883",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.934163+00:00"
+    },
+    {
+      "id": "Ololadestephen/Postmark#11",
+      "repository": "Ololadestephen/Postmark",
+      "number": 11,
+      "title": "Testing bounty: test the live app on phone and desktop (3 test QOR)",
+      "url": "https://github.com/Ololadestephen/Postmark/issues/11",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.988300+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2895",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2895,
+      "title": "第三方独立复验：lingshu PR #1489（fix(world)：reject prior restores with mismatched scene size——外部贡献者 STARDUSTLC666）——扩展守卫新增 4 函数（19 新案，基线红 15）基线 15 红（尺寸失配先验静默恢复，四元一致性闸缺席实锤）→修复全绿；作者交付票 #2809 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2895",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:11.043348+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2894",
+      "repository": "FuRongJun-1999/dsh-bounty",
+      "number": 2894,
+      "title": "第三方独立复验：lingshu PR #1487（fix(world)：preserve coordinate frame in world priors——外部贡献者 STARDUSTLC666）——pytest 守卫 5 函数（4 处参数化 9 用例）基线 5 红（恢复经验坐标口径丢失，roundtrip/截断重导/非法配置三面实锤）→修复全绿；作者交付票 #2807 分账",
+      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2894",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:11.096661+00:00"
     }
   ],
   "history": [
     {
-      "id": "nick-transition/fitapp#103",
+      "id": "sks11/morning-ai-digest#50",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.125607+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2727",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.177202+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#104",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.229709+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2726",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.279178+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2725",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.332137+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2724",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.383088+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2723",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.431779+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#426",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.482890+00:00"
+    },
+    {
+      "id": "boom7sss/agents-radar-personal#246",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.533411+00:00"
+    },
+    {
+      "id": "Rohank143/BountyScout#156",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:32.121992+00:00"
+      "updated_at": "2026-11-28T20:04:06.584423+00:00"
     },
     {
-      "id": "TheVicky1/GitVerse#51",
+      "id": "g-leech/argmin-gravitas#2392",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.199649+00:00"
+      "updated_at": "2026-11-28T20:04:06.636311+00:00"
     },
     {
-      "id": "ethereum/go-ethereum#36254",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.278223+00:00"
-    },
-    {
-      "id": "wr-max52/openspace-game#853",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.357383+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1173",
+      "id": "dev-kp-eloper/BountyScout#1814",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:32.435860+00:00"
+      "updated_at": "2026-11-28T20:04:06.686725+00:00"
     },
     {
-      "id": "bad-antics/lateralus-lang#1170",
+      "id": "HCTDIP/corps-jobs#230",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.735885+00:00"
+    },
+    {
+      "id": "kazad/open-math-agents#1",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:06.782426+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1241",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:32.521260+00:00"
+      "updated_at": "2026-11-28T20:04:06.833167+00:00"
     },
     {
-      "id": "paraspell/xcm-tools#2715",
+      "id": "alonganot/Spill-Game#12",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.600260+00:00"
+      "updated_at": "2026-11-28T20:04:06.879104+00:00"
     },
     {
-      "id": "paraspell/xcm-tools#2714",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.683322+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1166",
+      "id": "sybil-solutions/local-ai-registry#585",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:32.760043+00:00"
+      "updated_at": "2026-11-28T20:04:06.929086+00:00"
     },
     {
-      "id": "barryrwilson/Rimward#381",
+      "id": "Ludocia/Advolition#242",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.840204+00:00"
+      "updated_at": "2026-11-28T20:04:06.979685+00:00"
     },
     {
-      "id": "barryrwilson/Rimward#380",
+      "id": "arthurcolle/dsco#33",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:32.918949+00:00"
+      "updated_at": "2026-11-28T20:04:07.032006+00:00"
     },
     {
-      "id": "limitlessprojects/Go-Hybrid#4894",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.006317+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1163",
+      "id": "Tarsnap/tarsnap#1035",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:33.085605+00:00"
+      "updated_at": "2026-11-28T20:04:07.084048+00:00"
     },
     {
-      "id": "bad-antics/lateralus-lang#1162",
+      "id": "Tarsnap/spiped#468",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.164938+00:00"
+      "updated_at": "2026-11-28T20:04:07.134514+00:00"
     },
     {
-      "id": "boundlessfi/boundless-contract#173",
+      "id": "EriArk/OctoFox-OS#279",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.245691+00:00"
+      "updated_at": "2026-11-28T20:04:07.184767+00:00"
     },
     {
-      "id": "bad-antics/lateralus-lang#1158",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.320674+00:00"
-    },
-    {
-      "id": "xentac/FFScouter#70",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.406930+00:00"
-    },
-    {
-      "id": "mrnp-dev/ProjectFrontier#38",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.481786+00:00"
-    },
-    {
-      "id": "freedom-winds/BountyScout#1461",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.563018+00:00"
-    },
-    {
-      "id": "paraloom-labs/paraloom-core#1750",
-      "status": "unsafe",
-      "updated_at": "2026-11-28T07:50:33.642201+00:00"
-    },
-    {
-      "id": "mrnp-dev/ProjectFrontier#36",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.719869+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1155",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.797911+00:00"
-    },
-    {
-      "id": "Invoice-Liquidity-Network/Invoice-Liquidity-Network#1566",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.878249+00:00"
-    },
-    {
-      "id": "gofractally/psibase#2309",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:33.956536+00:00"
-    },
-    {
-      "id": "parun-mtg/parun#10138",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.031704+00:00"
-    },
-    {
-      "id": "parun-mtg/parun#10127",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.114619+00:00"
-    },
-    {
-      "id": "jfc3/atehere#4171",
+      "id": "hanzoai/docs#36",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:34.191111+00:00"
+      "updated_at": "2026-11-28T20:04:07.237620+00:00"
     },
     {
-      "id": "litang9/big_model_radar#773",
+      "id": "accplaycuatao1-hue/deal-real-finder#1",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.269645+00:00"
+      "updated_at": "2026-11-28T20:04:07.289376+00:00"
     },
     {
-      "id": "bad-antics/lateralus-lang#1151",
+      "id": "RodCor/sidequest-commons#28",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.341807+00:00"
+    },
+    {
+      "id": "VlcekM/MeitouClient#1626",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:07.393020+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1218",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:34.347919+00:00"
+      "updated_at": "2026-11-28T20:04:07.443384+00:00"
     },
     {
-      "id": "0x41io/monomi#31",
+      "id": "relayhop/sn-monetization-runtime#1445",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.427851+00:00"
+      "updated_at": "2026-11-28T20:04:07.495355+00:00"
     },
     {
-      "id": "bad-antics/lateralus-lang#1148",
+      "id": "BlockStreet-finance/aqua-finance#1",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.505803+00:00"
+      "updated_at": "2026-11-28T20:04:07.546364+00:00"
     },
     {
-      "id": "0x41io/0x41#4",
+      "id": "Tarsnap/spiped#467",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.595569+00:00"
+      "updated_at": "2026-11-28T20:04:07.599415+00:00"
     },
     {
-      "id": "odiseo159-beep/mergit-demo#63",
+      "id": "verdikta/aeon-skill-pack-verdikta#1",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.674536+00:00"
+      "updated_at": "2026-11-28T20:04:07.651421+00:00"
     },
     {
-      "id": "odiseo159-beep/mergit-demo#62",
+      "id": "cre8tivoz/cauldron#79",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.755384+00:00"
+      "updated_at": "2026-11-28T20:04:07.703676+00:00"
     },
     {
-      "id": "odiseo159-beep/mergit#29",
+      "id": "cre8tivoz/cauldron#78",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.835024+00:00"
+      "updated_at": "2026-11-28T20:04:07.756604+00:00"
     },
     {
-      "id": "odiseo159-beep/mergit#28",
+      "id": "cre8tivoz/cauldron#77",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.914865+00:00"
+      "updated_at": "2026-11-28T20:04:07.807066+00:00"
     },
     {
-      "id": "Tarsnap/kivaloo#429",
+      "id": "cre8tivoz/cauldron#76",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:34.992066+00:00"
+      "updated_at": "2026-11-28T20:04:07.859648+00:00"
     },
     {
-      "id": "Rohank143/BountyScout#153",
+      "id": "cre8tivoz/cauldron#75",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.069899+00:00"
+      "updated_at": "2026-11-28T20:04:07.924455+00:00"
     },
     {
-      "id": "dev-kp-eloper/BountyScout#1811",
+      "id": "cre8tivoz/cauldron#74",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.148707+00:00"
+      "updated_at": "2026-11-28T20:04:07.974597+00:00"
     },
     {
-      "id": "paraloom-labs/paraloom-core#1747",
+      "id": "cre8tivoz/cauldron#73",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.229246+00:00"
+      "updated_at": "2026-11-28T20:04:08.026562+00:00"
     },
     {
-      "id": "VlcekM/MeitouClient#1602",
+      "id": "cre8tivoz/cauldron#72",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.308641+00:00"
+      "updated_at": "2026-11-28T20:04:08.072456+00:00"
     },
     {
-      "id": "austeregrim/pioneer-expanse#12",
+      "id": "cre8tivoz/cauldron#71",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.389354+00:00"
+      "updated_at": "2026-11-28T20:04:08.123070+00:00"
     },
     {
-      "id": "HCTDIP/corps-jobs#228",
+      "id": "cre8tivoz/cauldron#70",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.170166+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#69",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.222176+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#68",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.273024+00:00"
+    },
+    {
+      "id": "Themerr/ThemerrDB#10439",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.324241+00:00"
+    },
+    {
+      "id": "cre8tivoz/cauldron#67",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.375435+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1034",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.424137+00:00"
+    },
+    {
+      "id": "limitlessprojects/Go-Hybrid#4919",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.492076+00:00"
+    },
+    {
+      "id": "freedom-winds/BountyScout#1463",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.545646+00:00"
+    },
+    {
+      "id": "legendaryredfox/oscr_minimal#10",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.602340+00:00"
+    },
+    {
+      "id": "legendaryredfox/oscr_minimal#9",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.654151+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1216",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:35.470451+00:00"
+      "updated_at": "2026-11-28T20:04:08.704893+00:00"
     },
     {
-      "id": "cyberpulse2077/OpenSix#1",
+      "id": "hxebolax/PuertoBravo#56",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.756638+00:00"
+    },
+    {
+      "id": "tari-project/special_contributions#720",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.808455+00:00"
+    },
+    {
+      "id": "loftwah/app-composer#1466",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.858963+00:00"
+    },
+    {
+      "id": "limitlessprojects/Go-Hybrid#4916",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.912752+00:00"
+    },
+    {
+      "id": "limitlessprojects/Go-Hybrid#4914",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:08.961977+00:00"
+    },
+    {
+      "id": "maksimtech/apkradar#153",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.013117+00:00"
+    },
+    {
+      "id": "limitlessprojects/Go-Hybrid#4913",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.065209+00:00"
+    },
+    {
+      "id": "shivbu22/contribpilot#1",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.117735+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2718",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.167757+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1214",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.220048+00:00"
+    },
+    {
+      "id": "MMDaemon/frameplan#39",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.272529+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2717",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.328559+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2716",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.382982+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#411",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.434310+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#408",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.489035+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#406",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.541713+00:00"
+    },
+    {
+      "id": "Ayush441-python/AUREN#405",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:09.593881+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1197",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:35.549734+00:00"
+      "updated_at": "2026-11-28T20:04:09.644401+00:00"
     },
     {
-      "id": "chalkbadger/stay-safe#253",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.628730+00:00"
-    },
-    {
-      "id": "Ahmet-Dedeler/awesome-gta6-reverse-engineering#34",
+      "id": "bad-antics/lateralus-lang#1195",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:35.709488+00:00"
+      "updated_at": "2026-11-28T20:04:09.694913+00:00"
     },
     {
-      "id": "AustinKelsay/waw-zombies-mods#107",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.787898+00:00"
-    },
-    {
-      "id": "AustinKelsay/waw-zombies-mods#106",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.875828+00:00"
-    },
-    {
-      "id": "kiyoshithekidd/college-of-keys#246",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:35.956341+00:00"
-    },
-    {
-      "id": "relayhop/ClaudeEarnSelf-runtime#1274",
+      "id": "Ayush441-python/AUREN#401",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.031657+00:00"
+      "updated_at": "2026-11-28T20:04:09.749402+00:00"
     },
     {
-      "id": "ecarlste/x4-headhunter-swi-patch#38",
+      "id": "adityasaxena15/bounty-hunter#10",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.112583+00:00"
+      "updated_at": "2026-11-28T20:04:09.800075+00:00"
     },
     {
-      "id": "freedom-winds/BountyScout#1460",
+      "id": "HawkSec38/wp-cve#1",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.192149+00:00"
+      "updated_at": "2026-11-28T20:04:09.853021+00:00"
     },
     {
-      "id": "postcryptum-research/agent-keys#253",
+      "id": "Ayush441-python/AUREN#400",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.270778+00:00"
+      "updated_at": "2026-11-28T20:04:09.903451+00:00"
     },
     {
-      "id": "Ayush441-python/AUREN#389",
+      "id": "bad-antics/lateralus-lang#1193",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.351691+00:00"
+      "updated_at": "2026-11-28T20:04:09.953881+00:00"
     },
     {
-      "id": "elementalsouls/Claude-BugHunter#281",
+      "id": "FuRongJun-1999/dsh-bounty#2906",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.430754+00:00"
+      "updated_at": "2026-11-28T20:04:10.005098+00:00"
     },
     {
-      "id": "Geckomacabre/GTA-VI-Inspired-HUD#37",
+      "id": "hbuas-se-2026fall/cs2412-team01-campus-overflow#153",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.507417+00:00"
+      "updated_at": "2026-11-28T20:04:10.058979+00:00"
     },
     {
-      "id": "sectersion/byline#68",
+      "id": "FuRongJun-1999/dsh-bounty#2905",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.587177+00:00"
+      "updated_at": "2026-11-28T20:04:10.111226+00:00"
     },
     {
-      "id": "bad-antics/lateralus-lang#1143",
+      "id": "bad-antics/lateralus-lang#1191",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.164072+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2904",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.217810+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2903",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.270699+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2902",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.325439+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#1188",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.666802+00:00"
+      "updated_at": "2026-11-28T20:04:10.377507+00:00"
     },
     {
-      "id": "PilotsRKwl/fromScratch#12",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.746906+00:00"
-    },
-    {
-      "id": "GuillaumeBAUD-coder/open-math-agents#11872",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:36.826584+00:00"
-    },
-    {
-      "id": "onlyjepe/bounty-scout#10",
+      "id": "bad-antics/lateralus-lang#1187",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.908299+00:00"
+      "updated_at": "2026-11-28T20:04:10.430394+00:00"
     },
     {
-      "id": "onlyjepe/bounty-scout#8",
+      "id": "FuRongJun-1999/dsh-bounty#2901",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.482263+00:00"
+    },
+    {
+      "id": "Rohank143/BountyScout#154",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.538848+00:00"
+    },
+    {
+      "id": "FuRongJun-1999/dsh-bounty#2900",
+      "status": "reward_too_low",
+      "updated_at": "2026-11-28T20:04:10.589416+00:00"
+    },
+    {
+      "id": "dev-kp-eloper/BountyScout#1812",
       "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:36.989281+00:00"
+      "updated_at": "2026-11-28T20:04:10.645310+00:00"
     },
     {
-      "id": "onlyjepe/bounty-scout#9",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.065137+00:00"
-    },
-    {
-      "id": "onlyjepe/bounty-scout#7",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.146517+00:00"
-    },
-    {
-      "id": "onlyjepe/bounty-scout#6",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.230113+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1140",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.311087+00:00"
-    },
-    {
-      "id": "IES-BoilerRoom/wgsl-transcendental-math-core#2",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.390686+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2713",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:37.473618+00:00"
-    },
-    {
-      "id": "ErgoDevs/Ergo-Bounties#196",
+      "id": "auscaster/frantic-board#610",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.557747+00:00"
+      "updated_at": "2026-11-28T20:04:10.698616+00:00"
     },
     {
-      "id": "paraspell/xcm-tools#2712",
+      "id": "limitlessprojects/Go-Hybrid#4901",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.641249+00:00"
+      "updated_at": "2026-11-28T20:04:10.753826+00:00"
     },
     {
-      "id": "paraspell/xcm-tools#2711",
+      "id": "FuRongJun-1999/dsh-bounty#2899",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.722893+00:00"
+      "updated_at": "2026-11-28T20:04:10.805675+00:00"
     },
     {
-      "id": "paraspell/xcm-tools#2710",
+      "id": "FuRongJun-1999/dsh-bounty#2898",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.808219+00:00"
+      "updated_at": "2026-11-28T20:04:10.859860+00:00"
     },
     {
-      "id": "paraspell/xcm-tools#2709",
+      "id": "hbuas-se-2026fall/cs2412-team01-campus-overflow#145",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.896840+00:00"
+      "updated_at": "2026-11-28T20:04:10.911151+00:00"
     },
     {
-      "id": "paraspell/xcm-tools#2708",
+      "id": "FuRongJun-1999/dsh-bounty#2897",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:37.978811+00:00"
+      "updated_at": "2026-11-28T20:04:10.965991+00:00"
     },
     {
-      "id": "githoney-io/e2e#4",
+      "id": "ruvnet/metaharness#543",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.059455+00:00"
+      "updated_at": "2026-11-28T20:04:11.020466+00:00"
     },
     {
-      "id": "Ayush441-python/AUREN#380",
+      "id": "FuRongJun-1999/dsh-bounty#2896",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.143738+00:00"
+      "updated_at": "2026-11-28T20:04:11.074698+00:00"
     },
     {
-      "id": "bad-antics/lateralus-lang#1137",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:38.226544+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#379",
+      "id": "wr-max52/openspace-game#883",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.310164+00:00"
+      "updated_at": "2026-11-28T20:04:11.124606+00:00"
     },
     {
-      "id": "limitlessprojects/Go-Hybrid#4875",
+      "id": "Ololadestephen/Postmark#11",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.395384+00:00"
+      "updated_at": "2026-11-28T20:04:11.162175+00:00"
     },
     {
-      "id": "RktRobinhood/wasteland-academy#298",
+      "id": "FuRongJun-1999/dsh-bounty#2895",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.476973+00:00"
+      "updated_at": "2026-11-28T20:04:11.203036+00:00"
     },
     {
-      "id": "romankurnovskii/etemaro#563",
+      "id": "FuRongJun-1999/dsh-bounty#2894",
       "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.562323+00:00"
-    },
-    {
-      "id": "pizzaninja188/Cockatrice#538",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.644378+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#378",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.725099+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1135",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:38.809196+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#377",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.893478+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3315",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:38.975970+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3314",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.056657+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3311",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.141882+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3302",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.223046+00:00"
-    },
-    {
-      "id": "cantrip-rs/cantrip-rs#3294",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.304171+00:00"
-    },
-    {
-      "id": "limitlessprojects/Go-Hybrid#4874",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.388245+00:00"
-    },
-    {
-      "id": "Rohank143/BountyScout#152",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.471318+00:00"
-    },
-    {
-      "id": "dev-kp-eloper/BountyScout#1810",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.553868+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#376",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:39.636505+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#375",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:39.717083+00:00"
-    },
-    {
-      "id": "Ayush441-python/AUREN#374",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:39.797252+00:00"
-    },
-    {
-      "id": "SorobanAgents/agentrail#78",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:39.874293+00:00"
-    },
-    {
-      "id": "bad-antics/lateralus-lang#1133",
-      "status": "no_supported_contract",
-      "updated_at": "2026-11-28T07:50:39.944910+00:00"
-    },
-    {
-      "id": "skalenetwork/bounty-agent#272",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:40.002435+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#5905",
-      "status": "reward_too_low",
-      "updated_at": "2026-11-28T07:50:40.077987+00:00"
+      "updated_at": "2026-11-28T20:04:11.245838+00:00"
     }
   ],
   "notice": "Une mission détectée n'est pas un revenu. Un Pull Request soumis n'est pas une acceptation. Un paiement est enregistré uniquement après confirmation réelle."
