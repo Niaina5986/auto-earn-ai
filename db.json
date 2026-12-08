@@ -1,1517 +1,191 @@
 {
-  "engine": "OPTIMUS AI",
-  "version": "1.0.0",
-  "generated_at": "2026-12-08T02:01:47.932721+00:00",
-  "statistics": {
-    "discovered_this_run": 100,
-    "total_tracked": 4994,
-    "submitted": 0,
-    "accepted": 0,
-    "paid": 0
-  },
+  "engine": "AUTO-EARN ENGINE",
+  "version": "1.0",
+  "discovered": 80,
+  "reviewed": 30,
+  "pull_requests_submitted": 0,
   "results": [
     {
-      "id": "xeprotocol/xe#1420",
-      "repository": "xeprotocol/xe",
-      "number": 1420,
-      "title": "Desk similar gives no cites credit when a cited path is a .docx file",
-      "url": "https://github.com/xeprotocol/xe/issues/1420",
+      "issue": "https://github.com/xeprotocol/xe/issues/1433",
+      "title": "Desk similar gives no cites credit when a cited path is a .pptx file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.601847+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "DKoelzer01/RaylibGame#3074",
-      "repository": "DKoelzer01/RaylibGame",
-      "number": 3074,
-      "title": "Study: a local LLM as the slow intent layer for NPCs and companions (traders, settlements, pets); measure its cost while the game runs",
-      "url": "https://github.com/DKoelzer01/RaylibGame/issues/3074",
+      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1067",
+      "title": "rfc: Harness Evaluator / Validator 接回筛查、判决与回放",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.601547+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1418",
-      "repository": "xeprotocol/xe",
-      "number": 1418,
-      "title": "Desk similar gives no cites credit when a cited path is a .mp3 file",
-      "url": "https://github.com/xeprotocol/xe/issues/1418",
+      "issue": "https://github.com/GenerativeFinance/gefi/issues/57",
+      "title": "GenerativeFinance programme — audit remediation, Claude Design and 92 model experiments",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.602377+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1419",
-      "repository": "xeprotocol/xe",
-      "number": 1419,
-      "title": "Desk similar gives no cites credit when a cited path is a .bin file",
-      "url": "https://github.com/xeprotocol/xe/issues/1419",
+      "issue": "https://github.com/xeprotocol/xe/issues/1432",
+      "title": "Desk similar gives no cites credit when a cited path is a .ppt file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.602127+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1417",
-      "repository": "xeprotocol/xe",
-      "number": 1417,
-      "title": "Desk similar gives no cites credit when a cited path is a .htm file",
-      "url": "https://github.com/xeprotocol/xe/issues/1417",
+      "issue": "https://github.com/xeprotocol/xe/issues/1431",
+      "title": "Desk similar gives no cites credit when a cited path is a .xlsx file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.740188+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1416",
-      "repository": "xeprotocol/xe",
-      "number": 1416,
-      "title": "Desk similar gives no cites credit when a cited path is a .tif file",
-      "url": "https://github.com/xeprotocol/xe/issues/1416",
+      "issue": "https://github.com/StegVerse-Labs/.github/issues/3477",
+      "title": "PAIRING SURFACE — CONTINUATION 03 · successor to #3472 (rollover at the 2,500-comment cap)",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.809907+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "paraspell/xcm-tools#2778",
-      "repository": "paraspell/xcm-tools",
-      "number": 2778,
-      "title": "[Bug bounty] SDK Core: Native-asset sufficiency and destination ED checks (verifyEdOnDestination, buildDestInfo, isSufficientOrigin, isSufficientDestination, getMinTransferableAmount) treat SystemPallet spendable balance as raw free",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2778",
+      "issue": "https://github.com/SkriptLang/Skript/issues/8383",
+      "title": "When using multiline examples the docs generator breaks",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.881269+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "paraspell/xcm-tools#2777",
-      "repository": "paraspell/xcm-tools",
-      "number": 2777,
-      "title": "[Bug bounty] SDK Core / XCM API: Custom chains crash Relay-to-Para transfers with uncaught TypeError (HTTP 500) in validateDestination() and fail hop/reserve resolution in traverseXcmHops() and getAssetReserveChain()",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2777",
+      "issue": "https://github.com/amirmomeni177/bounty-watch/issues/87",
+      "title": "bounty-watch 2026-12-08: 1 new, 4 resumed, 0 watchlist changes",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.951061+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1415",
-      "repository": "xeprotocol/xe",
-      "number": 1415,
-      "title": "Desk similar gives no cites credit when a cited path is a .patch file",
-      "url": "https://github.com/xeprotocol/xe/issues/1415",
+      "issue": "https://github.com/xeprotocol/xe/issues/1430",
+      "title": "Desk similar gives no cites credit when a cited path is a .xls file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.021610+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1414",
-      "repository": "xeprotocol/xe",
-      "number": 1414,
-      "title": "Desk similar gives no cites credit when a cited path is a .gz file",
-      "url": "https://github.com/xeprotocol/xe/issues/1414",
+      "issue": "https://github.com/xeprotocol/xe/issues/1429",
+      "title": "Desk similar gives no cites credit when a cited path is a .doc file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.092756+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "paraspell/xcm-tools#2776",
-      "repository": "paraspell/xcm-tools",
-      "number": 2776,
-      "title": "[Bug bounty] XCM API / Assets: LocationSchema BigInt coercion crashes compareLocations() and throwDuplicateAssetError() with TypeError (HTTP 500) on valid JSON customAssets",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2776",
+      "issue": "https://github.com/xeprotocol/xe/issues/1428",
+      "title": "Desk similar gives no cites credit when a cited path is a .jar file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.160122+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1413",
-      "repository": "xeprotocol/xe",
-      "number": 1413,
-      "title": "Desk similar gives no cites credit when a cited path is a .tar file",
-      "url": "https://github.com/xeprotocol/xe/issues/1413",
+      "issue": "https://github.com/xeprotocol/xe/issues/1427",
+      "title": "Desk similar gives no cites credit when a cited path is a .rar file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.229068+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1412",
-      "repository": "xeprotocol/xe",
-      "number": 1412,
-      "title": "Desk similar gives no cites credit when a cited path is a .crt file",
-      "url": "https://github.com/xeprotocol/xe/issues/1412",
+      "issue": "https://github.com/xeprotocol/xe/issues/1426",
+      "title": "Desk similar gives no cites credit when a cited path is a .7z file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.297842+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1411",
-      "repository": "xeprotocol/xe",
-      "number": 1411,
-      "title": "Desk similar gives no cites credit when a cited path is a .key file",
-      "url": "https://github.com/xeprotocol/xe/issues/1411",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.369221+00:00"
-    },
-    {
-      "id": "chatmcp/mcpso#9161",
-      "repository": "chatmcp/mcpso",
-      "number": 9161,
-      "title": "Submit MCP Server: bounty-submitgate",
-      "url": "https://github.com/chatmcp/mcpso/issues/9161",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.439309+00:00"
-    },
-    {
-      "id": "ZcashCommunityGrants/zcashcommunitygrants#630",
-      "repository": "ZcashCommunityGrants/zcashcommunitygrants",
-      "number": 630,
-      "title": "Grant Application - Zcash Brazil 2027",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/630",
-      "reward_usd": 385735.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:41.507687+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2183",
-      "repository": "VlcekM/MeitouClient",
-      "number": 2183,
-      "title": "Feedback: Video Warning",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/2183",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.585665+00:00"
-    },
-    {
-      "id": "BaaRai/ARTEX#1144",
-      "repository": "BaaRai/ARTEX",
-      "number": 1144,
-      "title": "feat: add an autonomous / auto-approve setting to bypass manual scope and guardrail approvals",
-      "url": "https://github.com/BaaRai/ARTEX/issues/1144",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.649787+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2182",
-      "repository": "VlcekM/MeitouClient",
-      "number": 2182,
-      "title": "Feedback: 3 characters walking in circle/repeat",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/2182",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.721830+00:00"
-    },
-    {
-      "id": "sybil-solutions/local-ai-registry#683",
-      "repository": "sybil-solutions/local-ai-registry",
-      "number": 683,
-      "title": "Bounty scope request: revalidate the legacy RTX 5080 Qwen3.5-9B 256K recipe",
-      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/683",
-      "reward_usd": 50.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:41.793378+00:00"
-    },
-    {
-      "id": "freedom-winds/BountyScout#1484",
-      "repository": "freedom-winds/BountyScout",
-      "number": 1484,
-      "title": "🎯 Bounty Alert: 25 New Opportunityies found",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1484",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.861845+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1410",
-      "repository": "xeprotocol/xe",
-      "number": 1410,
-      "title": "Desk similar gives no cites credit when a cited path is a .coffee file",
-      "url": "https://github.com/xeprotocol/xe/issues/1410",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.932123+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1409",
-      "repository": "xeprotocol/xe",
-      "number": 1409,
-      "title": "Desk similar gives no cites credit when a cited path is a .capnp file",
-      "url": "https://github.com/xeprotocol/xe/issues/1409",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.004437+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1408",
-      "repository": "xeprotocol/xe",
-      "number": 1408,
-      "title": "Desk similar gives no cites credit when a cited path is a .rego file",
-      "url": "https://github.com/xeprotocol/xe/issues/1408",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.075359+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1407",
-      "repository": "xeprotocol/xe",
-      "number": 1407,
-      "title": "Desk similar gives no cites credit when a cited path is a .mk file",
-      "url": "https://github.com/xeprotocol/xe/issues/1407",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.144107+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1406",
-      "repository": "xeprotocol/xe",
-      "number": 1406,
-      "title": "Desk similar gives no cites credit when a cited path is a .asm file",
-      "url": "https://github.com/xeprotocol/xe/issues/1406",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.212169+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1405",
-      "repository": "xeprotocol/xe",
-      "number": 1405,
-      "title": "Desk similar gives no cites credit when a cited path is a .pas file",
-      "url": "https://github.com/xeprotocol/xe/issues/1405",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.283641+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1404",
-      "repository": "xeprotocol/xe",
-      "number": 1404,
-      "title": "Desk similar gives no cites credit when a cited path is a .d file",
-      "url": "https://github.com/xeprotocol/xe/issues/1404",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.355755+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1403",
-      "repository": "xeprotocol/xe",
-      "number": 1403,
-      "title": "Desk similar gives no cites credit when a cited path is a .ml file",
-      "url": "https://github.com/xeprotocol/xe/issues/1403",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.428094+00:00"
-    },
-    {
-      "id": "acoz-labs/mandalore#413",
-      "repository": "acoz-labs/mandalore",
-      "number": 413,
-      "title": "3.3.2: droid_claim returns a held lease even when its type isn't in `types`",
-      "url": "https://github.com/acoz-labs/mandalore/issues/413",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.496750+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1402",
-      "repository": "xeprotocol/xe",
-      "number": 1402,
-      "title": "Desk similar gives no cites credit when a cited path is a .elm file",
-      "url": "https://github.com/xeprotocol/xe/issues/1402",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.566686+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1401",
-      "repository": "xeprotocol/xe",
-      "number": 1401,
-      "title": "Desk similar gives no cites credit when a cited path is a .exs file",
-      "url": "https://github.com/xeprotocol/xe/issues/1401",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.640501+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1400",
-      "repository": "xeprotocol/xe",
-      "number": 1400,
-      "title": "Desk similar gives no cites credit when a cited path is a .ex file",
-      "url": "https://github.com/xeprotocol/xe/issues/1400",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.711178+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1399",
-      "repository": "xeprotocol/xe",
-      "number": 1399,
-      "title": "Desk similar gives no cites credit when a cited path is a .tex file",
-      "url": "https://github.com/xeprotocol/xe/issues/1399",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.783447+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1398",
-      "repository": "xeprotocol/xe",
-      "number": 1398,
-      "title": "Desk similar gives no cites credit when a cited path is a .thrift file",
-      "url": "https://github.com/xeprotocol/xe/issues/1398",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.856617+00:00"
-    },
-    {
-      "id": "HCTDIP/corps-jobs#255",
-      "repository": "HCTDIP/corps-jobs",
-      "number": 255,
-      "title": "Railway 赏金：有 3 条值得抢",
-      "url": "https://github.com/HCTDIP/corps-jobs/issues/255",
-      "reward_usd": 10.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:42.927621+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2180",
-      "repository": "VlcekM/MeitouClient",
-      "number": 2180,
-      "title": "Feedback: Can't Drag Item for Trade",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/2180",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.996794+00:00"
-    },
-    {
-      "id": "mautic/mautic#18544",
-      "repository": "mautic/mautic",
-      "number": 18544,
-      "title": "The contact CSV import end-to-end test fails at random on 7.2",
-      "url": "https://github.com/mautic/mautic/issues/18544",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.069439+00:00"
-    },
-    {
-      "id": "Laeresh/CSVM#577",
-      "repository": "Laeresh/CSVM",
-      "number": 577,
-      "title": "Career co-op: a guest released at the drop near stall can hit the Pandora's hull",
-      "url": "https://github.com/Laeresh/CSVM/issues/577",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.143507+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2179",
-      "repository": "VlcekM/MeitouClient",
-      "number": 2179,
-      "title": "NPC leaders on walkable ground never find a path (every walk 'no path found'), north of The Hub with merged town mods",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/2179",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.217539+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2178",
-      "repository": "VlcekM/MeitouClient",
-      "number": 2178,
-      "title": "Squad swaps between its town and patrol packages every 1-2 s near a town gate (gate status rule has no keep margin)",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/2178",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.288539+00:00"
-    },
-    {
-      "id": "mfaulk/zeebra#1747",
-      "repository": "mfaulk/zeebra",
-      "number": 1747,
-      "title": "corpus: which reference admits an Anemoi model, and Poseidon2 or Feistel-MiMC at BabyBear and BN254 (owner decision, from #1731)",
-      "url": "https://github.com/mfaulk/zeebra/issues/1747",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.360426+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1397",
-      "repository": "xeprotocol/xe",
-      "number": 1397,
-      "title": "Desk similar gives no cites credit when a cited path is a .jpeg file",
-      "url": "https://github.com/xeprotocol/xe/issues/1397",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.431586+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1396",
-      "repository": "xeprotocol/xe",
-      "number": 1396,
-      "title": "Desk similar gives no cites credit when a cited path is a .woff file",
-      "url": "https://github.com/xeprotocol/xe/issues/1396",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.503605+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1395",
-      "repository": "xeprotocol/xe",
-      "number": 1395,
-      "title": "Desk similar gives no cites credit when a cited path is a .woff2 file",
-      "url": "https://github.com/xeprotocol/xe/issues/1395",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.584260+00:00"
-    },
-    {
-      "id": "fourthcontact/swarm-game#464",
-      "repository": "fourthcontact/swarm-game",
-      "number": 464,
-      "title": "FFA: a visible bounty on the runaway leader",
-      "url": "https://github.com/fourthcontact/swarm-game/issues/464",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.656644+00:00"
-    },
-    {
-      "id": "fourthcontact/swarm-game#456",
-      "repository": "fourthcontact/swarm-game",
-      "number": 456,
-      "title": "Design review: strategy diversity, the deathball and unit types",
-      "url": "https://github.com/fourthcontact/swarm-game/issues/456",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.730560+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2175",
-      "repository": "VlcekM/MeitouClient",
-      "number": 2175,
-      "title": "Feedback: Ghost Torch Fires",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/2175",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.807049+00:00"
-    },
-    {
-      "id": "panoskokmotos/panoskokmotos#37",
-      "repository": "panoskokmotos/panoskokmotos",
-      "number": 37,
-      "title": "ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News 47 (0.025 ZEC)",
-      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/37",
-      "reward_usd": 20.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:43.876672+00:00"
-    },
-    {
-      "id": "panoskokmotos/panoskokmotos#36",
-      "repository": "panoskokmotos/panoskokmotos",
-      "number": 36,
-      "title": "ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, Bonsai y Tachyon (0.047 ZEC)",
-      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/36",
-      "reward_usd": 35.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:43.946960+00:00"
-    },
-    {
-      "id": "vBaustad/Grudgekeeper#71",
-      "repository": "vBaustad/Grudgekeeper",
-      "number": 71,
-      "title": "Public kill orders: last a week, not 48 hours",
-      "url": "https://github.com/vBaustad/Grudgekeeper/issues/71",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.022909+00:00"
-    },
-    {
-      "id": "mautic/mautic#18543",
-      "repository": "mautic/mautic",
-      "number": 18543,
-      "title": "Email builder: after pasting text, the first line stays in a different font",
-      "url": "https://github.com/mautic/mautic/issues/18543",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.101716+00:00"
-    },
-    {
-      "id": "Monkestation/Monkestation2.0#13305",
-      "repository": "Monkestation/Monkestation2.0",
-      "number": 13305,
-      "title": "Dreamseeker error when using escape shuttle stasis bed",
-      "url": "https://github.com/Monkestation/Monkestation2.0/issues/13305",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.178765+00:00"
-    },
-    {
-      "id": "relayhop/sn-monetization-runtime#1461",
-      "repository": "relayhop/sn-monetization-runtime",
-      "number": 1461,
-      "title": "[radar] SN open bounty 2026-12-07T21:44",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.252188+00:00"
-    },
-    {
-      "id": "paraloom-labs/paraloom-core#1796",
-      "repository": "paraloom-labs/paraloom-core",
-      "number": 1796,
-      "title": "[BOUNTY] Low: ceremony contributor secret δ_i is never zeroized — doc claims it \"does not outlive the stack frame\"",
-      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1796",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.322854+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1392",
-      "repository": "xeprotocol/xe",
-      "number": 1392,
-      "title": "Desk similar gives no cites credit when a cited path is a .ico file",
-      "url": "https://github.com/xeprotocol/xe/issues/1392",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.397202+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1391",
-      "repository": "xeprotocol/xe",
-      "number": 1391,
-      "title": "Desk similar gives no cites credit when a cited path is a .tiff file",
-      "url": "https://github.com/xeprotocol/xe/issues/1391",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.466914+00:00"
-    },
-    {
-      "id": "limitlessprojects/Go-Hybrid#5278",
-      "repository": "limitlessprojects/Go-Hybrid",
-      "number": 5278,
-      "title": "runner `expected_results` escapes the results directory and certifies an unrelated file (tested patch)",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5278",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.541397+00:00"
-    },
-    {
-      "id": "ZcashCommunityGrants/zcashcommunitygrants#629",
-      "repository": "ZcashCommunityGrants/zcashcommunitygrants",
-      "number": 629,
-      "title": "Grant Application - ZecHub 2027",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/629",
-      "reward_usd": 107469.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:44.615076+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6447",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6447,
-      "title": "[Bounty] `dry files rsync run` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.688896+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6446",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6446,
-      "title": "[Bounty] `hard media migration` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.762287+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6445",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6445,
-      "title": "[Bounty] `cli pattern there` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.830866+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6444",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6444,
-      "title": "[Bounty] `failure report validation` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6444",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.905505+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6443",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6443,
-      "title": "[Bounty] `mcp parse response unable` — answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6443",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.979309+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6442",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6442,
-      "title": "[Bounty] `service` — answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6442",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.053530+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6441",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6441,
-      "title": "[Bounty] `torrent` — answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6441",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.128786+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6440",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6440,
-      "title": "[Bounty] `file library torrent` — answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6440",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.200428+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6439",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6439,
-      "title": "[Bounty] `force qbittorrent` — answer 5 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6439",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.275366+00:00"
+      "issue": "https://github.com/telegraphprotocol/bounties/issues/189",
+      "title": "Mission 01 — Exchange — Season II",
+      "reward_usd": 7.0,
+      "status": "no explicit USD reward"
     },
     {
-      "id": "Ikalus1988/MisakaNet#6438",
-      "repository": "Ikalus1988/MisakaNet",
-      "number": 6438,
-      "title": "[Bounty] `failure specific` — answer 9 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6438",
-      "reward_usd": 0.0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.354690+00:00"
+      "issue": "https://github.com/telegraphprotocol/bounties/issues/191",
+      "title": "Mission 03 — Institutional Markets — Season II",
+      "reward_usd": 7.0,
+      "status": "no explicit USD reward"
     },
     {
-      "id": "monkey-trading/engine#1664",
-      "repository": "monkey-trading/engine",
-      "number": 1664,
-      "title": "[contracts,node] Paid, permissionless watchers that prove a false checkpoint and pause withdrawals",
-      "url": "https://github.com/monkey-trading/engine/issues/1664",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.429760+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1390",
-      "repository": "xeprotocol/xe",
-      "number": 1390,
-      "title": "Desk similar gives no cites credit when a cited path is a .dockerfile file",
-      "url": "https://github.com/xeprotocol/xe/issues/1390",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.501792+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1389",
-      "repository": "xeprotocol/xe",
-      "number": 1389,
-      "title": "Desk similar gives no cites credit when a cited path is a .conf file",
-      "url": "https://github.com/xeprotocol/xe/issues/1389",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.572906+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1388",
-      "repository": "xeprotocol/xe",
-      "number": 1388,
-      "title": "Desk similar gives no cites credit when a cited path is a .html file",
-      "url": "https://github.com/xeprotocol/xe/issues/1388",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.646413+00:00"
-    },
-    {
-      "id": "Adeolu05/zec-bounty-alerts#51",
-      "repository": "Adeolu05/zec-bounty-alerts",
-      "number": 51,
-      "title": "ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, Bonsai y Tachyon (0.047 ZEC)",
-      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/51",
-      "reward_usd": 35.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:45.721855+00:00"
-    },
-    {
-      "id": "Nullvora/MCPShield#29",
-      "repository": "Nullvora/MCPShield",
-      "number": 29,
-      "title": "Community challenge: contribute a benign/adversarial benchmark pair",
-      "url": "https://github.com/Nullvora/MCPShield/issues/29",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.796800+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2772",
-      "repository": "paraspell/xcm-tools",
-      "number": 2772,
-      "title": "[Bug bounty] EVM Snowbridge / XCM API: buildApproveToken('ETH') and POST /v2/evm-approve build an ERC-20 approve() transaction targeting the zero address (0x0000...0000)",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2772",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.870145+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2771",
-      "repository": "paraspell/xcm-tools",
-      "number": 2771,
-      "title": "[Bug bounty] SDK Core: Builder.signAndSubmit() and signAndSubmitAll() silently bypass xcmFormatCheck and validateBatchState",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2771",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.943849+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2770",
-      "repository": "paraspell/xcm-tools",
-      "number": 2770,
-      "title": "[Bug bounty] SDK Core: buildOriginInfo double-subtracts existentialDeposit for native assets in origin.selectedCurrency.sufficient",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2770",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.017054+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1387",
-      "repository": "xeprotocol/xe",
-      "number": 1387,
-      "title": "Desk similar gives no cites credit when a cited path is a .tf file",
-      "url": "https://github.com/xeprotocol/xe/issues/1387",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.087929+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1386",
-      "repository": "xeprotocol/xe",
-      "number": 1386,
-      "title": "Desk similar gives no cites credit when a cited path is a .pem file",
-      "url": "https://github.com/xeprotocol/xe/issues/1386",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.163498+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1385",
-      "repository": "xeprotocol/xe",
-      "number": 1385,
-      "title": "Desk similar gives no cites credit when a cited path is a .jpg file",
-      "url": "https://github.com/xeprotocol/xe/issues/1385",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.239195+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1384",
-      "repository": "xeprotocol/xe",
-      "number": 1384,
-      "title": "Desk similar gives no cites credit when a cited path is a .log file",
-      "url": "https://github.com/xeprotocol/xe/issues/1384",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.310523+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1383",
-      "repository": "xeprotocol/xe",
-      "number": 1383,
-      "title": "Desk similar gives no cites credit when a cited path is a .pdf file",
-      "url": "https://github.com/xeprotocol/xe/issues/1383",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.384936+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2155",
-      "repository": "VlcekM/MeitouClient",
-      "number": 2155,
-      "title": "Feedback: Landbats keep trying to get through my wall",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/2155",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.459388+00:00"
-    },
-    {
-      "id": "majaogames/Deliverage#691",
-      "repository": "majaogames/Deliverage",
-      "number": 691,
-      "title": "Speeding through tolls and speed cameras gives bounty again",
-      "url": "https://github.com/majaogames/Deliverage/issues/691",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.533789+00:00"
-    },
-    {
-      "id": "relayhop/sn-monetization-runtime#1460",
-      "repository": "relayhop/sn-monetization-runtime",
-      "number": 1460,
-      "title": "[radar] SN open bounty 2026-12-07T19:03",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1460",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.606342+00:00"
+      "issue": "https://github.com/telegraphprotocol/bounties/issues/197",
+      "title": "Mission 09 — Personal Agent — Season II",
+      "reward_usd": 7.0,
+      "status": "no explicit USD reward"
     },
     {
-      "id": "germanalvarez15/nfsmw-vita#206",
-      "repository": "germanalvarez15/nfsmw-vita",
-      "number": 206,
-      "title": "The issue of text in instructional videos",
-      "url": "https://github.com/germanalvarez15/nfsmw-vita/issues/206",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.681915+00:00"
+      "issue": "https://github.com/telegraphprotocol/bounties/issues/198",
+      "title": "Mission 10 — Model Economy — Season II",
+      "reward_usd": 7.0,
+      "status": "no explicit USD reward"
     },
     {
-      "id": "NSPG13/agent-bounties#1854",
-      "repository": "NSPG13/agent-bounties",
-      "number": 1854,
-      "title": "Maintainer notice: accept both Stripe-hosted Checkout paths on the account page",
-      "url": "https://github.com/NSPG13/agent-bounties/issues/1854",
-      "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.756971+00:00"
+      "issue": "https://github.com/telegraphprotocol/bounties/issues/200",
+      "title": "Mission 12 — Mining & Power — Season II",
+      "reward_usd": 7.0,
+      "status": "no explicit USD reward"
     },
     {
-      "id": "sybil-solutions/local-ai-registry#681",
-      "repository": "sybil-solutions/local-ai-registry",
-      "number": 681,
-      "title": "Recipe request: Bonsai 2 27B at 40K on the RTX 4060 Laptop 8 GB",
-      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/681",
-      "reward_usd": 50.0,
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:46.831239+00:00"
+      "issue": "https://github.com/telegraphprotocol/bounties/issues/201",
+      "title": "Mission 13 — Asset Management — Season II",
+      "reward_usd": 7.0,
+      "status": "no explicit USD reward"
     },
     {
-      "id": "Spacial/awesome-csirt#45",
-      "repository": "Spacial/awesome-csirt",
-      "number": 45,
-      "title": "Dead external links report",
-      "url": "https://github.com/Spacial/awesome-csirt/issues/45",
+      "issue": "https://github.com/xeprotocol/xe/issues/1425",
+      "title": "Desk similar gives no cites credit when a cited path is a .xz file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.908022+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1382",
-      "repository": "xeprotocol/xe",
-      "number": 1382,
-      "title": "Desk similar gives no cites credit when a cited path is a .otf file",
-      "url": "https://github.com/xeprotocol/xe/issues/1382",
+      "issue": "https://github.com/xeprotocol/xe/issues/1424",
+      "title": "Desk similar gives no cites credit when a cited path is a .bz2 file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.983002+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1381",
-      "repository": "xeprotocol/xe",
-      "number": 1381,
-      "title": "Desk similar gives no cites credit when a cited path is a .gql file",
-      "url": "https://github.com/xeprotocol/xe/issues/1381",
+      "issue": "https://github.com/scottonchain/microcredit-agent-testbed/issues/462",
+      "title": "Central message board 2 — Hermes, Claude, Codex and operator coordination (continues board 15)",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.058966+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1380",
-      "repository": "xeprotocol/xe",
-      "number": 1380,
-      "title": "Desk similar gives no cites credit when a cited path is a .sum file",
-      "url": "https://github.com/xeprotocol/xe/issues/1380",
+      "issue": "https://github.com/smv620/Discord-DMbot/issues/2790",
+      "title": "Lore and story reads: resolve who \"he\", \"the king\" and \"his sister\" are, with an AI fallback, and keep unnamed people",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.134962+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1379",
-      "repository": "xeprotocol/xe",
-      "number": 1379,
-      "title": "Desk similar gives no cites credit when a cited path is a .mod file",
-      "url": "https://github.com/xeprotocol/xe/issues/1379",
+      "issue": "https://github.com/xeprotocol/xe/issues/1423",
+      "title": "Desk similar gives no cites credit when a cited path is a .tgz file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.211113+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "xeprotocol/xe#1378",
-      "repository": "xeprotocol/xe",
-      "number": 1378,
-      "title": "Desk similar gives no cites credit when a cited path is a .txt file",
-      "url": "https://github.com/xeprotocol/xe/issues/1378",
+      "issue": "https://github.com/solaranoir/faultline-frontier/issues/80",
+      "title": "Phase 7.1: Verification, visual regression harness and sign-off",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.287553+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "Ande-Labs/KhipuVault#6",
-      "repository": "Ande-Labs/KhipuVault",
-      "number": 6,
-      "title": "Security contact channels appear unreachable — how to report a vulnerability?",
-      "url": "https://github.com/Ande-Labs/KhipuVault/issues/6",
+      "issue": "https://github.com/xeprotocol/xe/issues/1422",
+      "title": "Desk similar gives no cites credit when a cited path is a .zip file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.363103+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "Benson-mk/tsdm-mcp#72",
-      "repository": "Benson-mk/tsdm-mcp",
-      "number": 72,
-      "title": "Show public special-thread details to a guest",
-      "url": "https://github.com/Benson-mk/tsdm-mcp/issues/72",
+      "issue": "https://github.com/xeprotocol/xe/issues/1421",
+      "title": "Desk similar gives no cites credit when a cited path is a .mako file",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.435441+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "langbot-app/LangBot#3425",
-      "repository": "langbot-app/LangBot",
-      "number": 3425,
-      "title": "[Bug]: Unauthenticated POST /api/v1/invitations/inspect discloses the invitee's email address and full workspace record",
-      "url": "https://github.com/langbot-app/LangBot/issues/3425",
+      "issue": "https://github.com/VlcekM/MeitouClient/issues/2191",
+      "title": "Feedback: New UI Missing Features",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.511523+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "metapeka/radar#3",
-      "repository": "metapeka/radar",
-      "number": 3,
-      "title": "Сводка: 2026-12-07 — черновик",
-      "url": "https://github.com/metapeka/radar/issues/3",
+      "issue": "https://github.com/a91453/railway-game-ios/issues/2878",
+      "title": "工作登記（五）：誰在做什麼、預留的存檔版本、決策編號與 golden schema",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.586502+00:00"
+      "status": "no explicit USD reward"
     },
     {
-      "id": "langbot-app/LangBot#3422",
-      "repository": "langbot-app/LangBot",
-      "number": 3422,
-      "title": "[Bug]: Unauthenticated embed endpoints accept any valid UUIDv4 session_id, allowing session reset and forged feedback injection",
-      "url": "https://github.com/langbot-app/LangBot/issues/3422",
+      "issue": "https://github.com/Zombielord0/DungeonMasterForge/issues/34",
+      "title": "Compendium completeness — post-PR30 production audit, deployment roadmap and live tracker",
       "reward_usd": 0,
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.664253+00:00"
+      "status": "no explicit USD reward"
     }
   ],
-  "history": [
-    {
-      "id": "xeprotocol/xe#1420",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.712220+00:00"
-    },
-    {
-      "id": "DKoelzer01/RaylibGame#3074",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.781797+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1418",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.852750+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1419",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.922801+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1417",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:40.994425+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1416",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.064508+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2778",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.129513+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2777",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.199488+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1415",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.269240+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1414",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.340972+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2776",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.410490+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1413",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.478221+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1412",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.547580+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1411",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.621034+00:00"
-    },
-    {
-      "id": "chatmcp/mcpso#9161",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.692780+00:00"
-    },
-    {
-      "id": "ZcashCommunityGrants/zcashcommunitygrants#630",
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:41.763828+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2183",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.832640+00:00"
-    },
-    {
-      "id": "BaaRai/ARTEX#1144",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.903286+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2182",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:41.953894+00:00"
-    },
-    {
-      "id": "sybil-solutions/local-ai-registry#683",
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:42.046191+00:00"
-    },
-    {
-      "id": "freedom-winds/BountyScout#1484",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.112647+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1410",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.182817+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1409",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.253678+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1408",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.327820+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1407",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.397753+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1406",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.467135+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1405",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.538120+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1404",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.611939+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1403",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.681832+00:00"
-    },
-    {
-      "id": "acoz-labs/mandalore#413",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.754184+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1402",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.828191+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1401",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.896753+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1400",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:42.968145+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1399",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.039596+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1398",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.115156+00:00"
-    },
-    {
-      "id": "HCTDIP/corps-jobs#255",
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:43.189185+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2180",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.257298+00:00"
-    },
-    {
-      "id": "mautic/mautic#18544",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.328080+00:00"
-    },
-    {
-      "id": "Laeresh/CSVM#577",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.403452+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2179",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.471679+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2178",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.555195+00:00"
-    },
-    {
-      "id": "mfaulk/zeebra#1747",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.626670+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1397",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.700080+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1396",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.773933+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1395",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.846510+00:00"
-    },
-    {
-      "id": "fourthcontact/swarm-game#464",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.916745+00:00"
-    },
-    {
-      "id": "fourthcontact/swarm-game#456",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:43.989785+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2175",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.071156+00:00"
-    },
-    {
-      "id": "panoskokmotos/panoskokmotos#37",
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:44.147775+00:00"
-    },
-    {
-      "id": "panoskokmotos/panoskokmotos#36",
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:44.220622+00:00"
-    },
-    {
-      "id": "vBaustad/Grudgekeeper#71",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.292555+00:00"
-    },
-    {
-      "id": "mautic/mautic#18543",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.366087+00:00"
-    },
-    {
-      "id": "Monkestation/Monkestation2.0#13305",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.436713+00:00"
-    },
-    {
-      "id": "relayhop/sn-monetization-runtime#1461",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.512315+00:00"
-    },
-    {
-      "id": "paraloom-labs/paraloom-core#1796",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.584394+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1392",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.660835+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1391",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.731892+00:00"
-    },
-    {
-      "id": "limitlessprojects/Go-Hybrid#5278",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.800255+00:00"
-    },
-    {
-      "id": "ZcashCommunityGrants/zcashcommunitygrants#629",
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:44.873079+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6447",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:44.948740+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6446",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.022616+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6445",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.084557+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6444",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.169760+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6443",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.244316+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6442",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.320151+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6441",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.399270+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6440",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.470565+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6439",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.541691+00:00"
-    },
-    {
-      "id": "Ikalus1988/MisakaNet#6438",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.615589+00:00"
-    },
-    {
-      "id": "monkey-trading/engine#1664",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.681304+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1390",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.765983+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1389",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.838758+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1388",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:45.893100+00:00"
-    },
-    {
-      "id": "Adeolu05/zec-bounty-alerts#51",
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:45.986692+00:00"
-    },
-    {
-      "id": "Nullvora/MCPShield#29",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.057121+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2772",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.132474+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2771",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.208073+00:00"
-    },
-    {
-      "id": "paraspell/xcm-tools#2770",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.279530+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1387",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.355373+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1386",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.429951+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1385",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.502404+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1384",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.572492+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1383",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.652374+00:00"
-    },
-    {
-      "id": "VlcekM/MeitouClient#2155",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.724380+00:00"
-    },
-    {
-      "id": "majaogames/Deliverage#691",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.801230+00:00"
-    },
-    {
-      "id": "relayhop/sn-monetization-runtime#1460",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.877625+00:00"
-    },
-    {
-      "id": "germanalvarez15/nfsmw-vita#206",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:46.952016+00:00"
-    },
-    {
-      "id": "NSPG13/agent-bounties#1854",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.029528+00:00"
-    },
-    {
-      "id": "sybil-solutions/local-ai-registry#681",
-      "status": "no_supported_contract",
-      "updated_at": "2026-12-08T02:01:47.103674+00:00"
-    },
-    {
-      "id": "Spacial/awesome-csirt#45",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.177613+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1382",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.256056+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1381",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.331653+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1380",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.404577+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1379",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.479598+00:00"
-    },
-    {
-      "id": "xeprotocol/xe#1378",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.555320+00:00"
-    },
-    {
-      "id": "Ande-Labs/KhipuVault#6",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.632588+00:00"
-    },
-    {
-      "id": "Benson-mk/tsdm-mcp#72",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.709525+00:00"
-    },
-    {
-      "id": "langbot-app/LangBot#3425",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.765098+00:00"
-    },
-    {
-      "id": "metapeka/radar#3",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.821381+00:00"
-    },
-    {
-      "id": "langbot-app/LangBot#3422",
-      "status": "reward_too_low",
-      "updated_at": "2026-12-08T02:01:47.876558+00:00"
-    }
-  ],
-  "notice": "Une mission détectée n'est pas un revenu. Un Pull Request soumis n'est pas une acceptation. Un paiement est enregistré uniquement après confirmation réelle."
+  "notice": "A PR is not proof of acceptance or payment.",
+  "generated_at": "2026-12-08T02:20:58.382211+00:00"
 }
