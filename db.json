@@ -1,191 +1,1517 @@
 {
-  "engine": "AUTO-EARN ENGINE",
-  "version": "1.0",
-  "discovered": 86,
-  "reviewed": 30,
-  "pull_requests_submitted": 0,
+  "engine": "OPTIMUS AI",
+  "version": "1.0.0",
+  "generated_at": "2026-12-18T12:47:36.048375+00:00",
+  "statistics": {
+    "discovered_this_run": 100,
+    "total_tracked": 6694,
+    "submitted": 0,
+    "accepted": 0,
+    "paid": 0
+  },
   "results": [
     {
-      "issue": "https://github.com/altf4/rustmage/issues/726",
-      "title": "Implement Theros Beyond Death (THB)",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "id": "bad-antics/lateralus-lang#2344",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2344,
+      "title": "[bounty] simpson_integrate returns zero for three quadratic panels with integral 4/3",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2344",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:22.958810+00:00"
     },
     {
-      "issue": "https://github.com/vbv83557-arch/SAMASSVOD/issues/77",
-      "title": "[SAMA COORDINATION] قناة التواصل الرسمية بين سالم وعلي",
+      "id": "SorriSystems/vouchd#167",
+      "repository": "SorriSystems/vouchd",
+      "number": 167,
+      "title": "[P1][engine] command-text clauses match the recorded command literally: ${IFS}/$IFS word-splicing bypasses forbiddenCommands, offlineOnly/allowedHosts and requireCleanProofBuild",
+      "url": "https://github.com/SorriSystems/vouchd/issues/167",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:22.959908+00:00"
     },
     {
-      "issue": "https://github.com/mautic/mautic/issues/18718",
-      "title": "Opening a direct unsubscribe link with GET can unsubscribe a contact during an email security scan",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1491",
-      "title": "[RFC] Agent 驱动的多级筛选、两级低成本精度门禁",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1638",
-      "title": "bug(benchmark): Qwen4 PD 参考代理偶发绑定冲突，超时回收用例在准备阶段中止",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1601",
-      "title": "bug(knowledge): 合法资源名以短横线开头时 Read 返回的下一页命令无法执行",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/tilakpatell/tilakpatell.com/issues/3001",
-      "title": "Coordination: every session posts here, on every account (claims, PRs, the owner's words, state, hand-over)",
-      "reward_usd": 0,
-      "status": "unsafe task"
-    },
-    {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1634",
-      "title": "bug(plugins): 服务评测指引漏掉每次尝试的本地 Read 引用",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/hanoi96international-gif/Test/issues/1",
-      "title": "🎯 Bounty-Radar",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/Dragonsys/lotgd-resurrection-enhanced/issues/39",
-      "title": "Daily contracts",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1628",
-      "title": "rfc(harness): 固定 L1 接纳时点的证据与旧记录的验证边界",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/ethereum/pq-chain-analysis/issues/209",
-      "title": "Swarm health",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
-      "title": "Bug: Rate limiter should count malformed JSON before body parsing",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/brock/node-reinstall/issues/49",
-      "title": "Unit tests using BATS",
+      "id": "sybil-solutions/local-ai-registry#736",
+      "repository": "sybil-solutions/local-ai-registry",
+      "number": 736,
+      "title": "Card support and $50 bounty request for NVIDIA RTX 3050 Laptop GPU (4 GB, non-Ti)",
+      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/736",
       "reward_usd": 50.0,
-      "status": "no supported execution contract"
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:22.959193+00:00"
     },
     {
-      "issue": "https://github.com/NoFxAiOS/nofx/issues/1585",
-      "title": "[BOUNTY CLAIM] Proposal to fix six raw UI labels and add a regression test",
+      "id": "relayhop/sn-monetization-runtime#1478",
+      "repository": "relayhop/sn-monetization-runtime",
+      "number": 1478,
+      "title": "[radar] SN open bounty 2026-12-18T12:30",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1478",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:22.958364+00:00"
     },
     {
-      "issue": "https://github.com/bad-antics/lateralus-lang/issues/2312",
-      "title": "[bounty] Dual rounds integer thresholds above 2**53 and differentiates the wrong branch",
+      "id": "nick-transition/fitapp#213",
+      "repository": "nick-transition/fitapp",
+      "number": 213,
+      "title": "[Bounty Proposal] Start a rest timer without leaving Log Session",
+      "url": "https://github.com/nick-transition/fitapp/issues/213",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:23.203815+00:00"
+    },
+    {
+      "id": "microsoft/MSRC-Security-Research#34",
+      "repository": "microsoft/MSRC-Security-Research",
+      "number": 34,
+      "title": "Improper report outcomes under outdated terms of submission",
+      "url": "https://github.com/microsoft/MSRC-Security-Research/issues/34",
+      "reward_usd": 17.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:23.321013+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2342",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2342,
+      "title": "[bounty] INI parser loses quoted string types through unconditional coercion",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2342",
       "reward_usd": 10.0,
-      "status": "no supported execution contract"
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:23.451434+00:00"
     },
     {
-      "issue": "https://github.com/MinervaQuantum/minerva/issues/101",
-      "title": "Request: trusted reporter access to submit a private security advisory",
+      "id": "blka/daily-hackernews#666",
+      "repository": "blka/daily-hackernews",
+      "number": 666,
+      "title": "Daily Hacker News 18/12/2026",
+      "url": "https://github.com/blka/daily-hackernews/issues/666",
+      "reward_usd": 5.0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:23.580633+00:00"
+    },
+    {
+      "id": "therealsiege/tuilaoshi#951",
+      "repository": "therealsiege/tuilaoshi",
+      "number": 951,
+      "title": "Sync (#691): a bounty, daily bonus or card pay earned on two devices before a sync is paid twice",
+      "url": "https://github.com/therealsiege/tuilaoshi/issues/951",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:23.703606+00:00"
     },
     {
-      "issue": "https://github.com/bad-antics/lateralus-lang/issues/2311",
-      "title": "[bounty] ltlfmt silently ignores --max-line in both formatting and --check",
+      "id": "pliniosilveira/commander-arena#1148",
+      "repository": "pliniosilveira/commander-arena",
+      "number": 1148,
+      "title": "deck support Kellan",
+      "url": "https://github.com/pliniosilveira/commander-arena/issues/1148",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:23.835703+00:00"
+    },
+    {
+      "id": "Abdulazeem-code/stellar-tags#1130",
+      "repository": "Abdulazeem-code/stellar-tags",
+      "number": 1130,
+      "title": "[Contract] Batch payout: pay many recipients in one call",
+      "url": "https://github.com/Abdulazeem-code/stellar-tags/issues/1130",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:23.971222+00:00"
+    },
+    {
+      "id": "Abdulazeem-code/stellar-tags#1113",
+      "repository": "Abdulazeem-code/stellar-tags",
+      "number": 1113,
+      "title": "[Integration] GitHub Action: read bounty amount and payee tag from a pull request",
+      "url": "https://github.com/Abdulazeem-code/stellar-tags/issues/1113",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.105996+00:00"
+    },
+    {
+      "id": "Abdulazeem-code/stellar-tags#1112",
+      "repository": "Abdulazeem-code/stellar-tags",
+      "number": 1112,
+      "title": "[Integration] GitHub Action: send a testnet payment to a tag or address",
+      "url": "https://github.com/Abdulazeem-code/stellar-tags/issues/1112",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.231680+00:00"
+    },
+    {
+      "id": "Abdulazeem-code/stellar-tags#1111",
+      "repository": "Abdulazeem-code/stellar-tags",
+      "number": 1111,
+      "title": "[Integration] GitHub Action: resolve a Stellar Tag to an address",
+      "url": "https://github.com/Abdulazeem-code/stellar-tags/issues/1111",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.353811+00:00"
+    },
+    {
+      "id": "Rohank143/BountyScout#200",
+      "repository": "Rohank143/BountyScout",
+      "number": 200,
+      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/200",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.485132+00:00"
+    },
+    {
+      "id": "dev-kp-eloper/BountyScout#1858",
+      "repository": "dev-kp-eloper/BountyScout",
+      "number": 1858,
+      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1858",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.612472+00:00"
+    },
+    {
+      "id": "vitorpamplona/amethyst#5149",
+      "repository": "vitorpamplona/amethyst",
+      "number": 5149,
+      "title": "[FEATURE] Let Amethyst act as a NIP-55 signer for other Android apps",
+      "url": "https://github.com/vitorpamplona/amethyst/issues/5149",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.743258+00:00"
+    },
+    {
+      "id": "Knitweb/pulse#400",
+      "repository": "Knitweb/pulse",
+      "number": 400,
+      "title": "Epic: protocol maturity roadmap (spec, finality, conformance, devnet, fuzzing, API)",
+      "url": "https://github.com/Knitweb/pulse/issues/400",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.870859+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2340",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2340,
+      "title": "[bounty] ltlfmt appends a trailing comma to `return expr` before a closing `}`",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2340",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.001915+00:00"
+    },
+    {
+      "id": "satohubai/onchain-agents#56",
+      "repository": "satohubai/onchain-agents",
+      "number": 56,
+      "title": "[add] Genesis Sovereign x402",
+      "url": "https://github.com/satohubai/onchain-agents/issues/56",
+      "reward_usd": 0.25,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.139141+00:00"
+    },
+    {
+      "id": "chatmcp/mcpso#10152",
+      "repository": "chatmcp/mcpso",
+      "number": 10152,
+      "title": "Submit Remote MCP Server: Genesis Sovereign x402 (33 Web3 Security & Market Intel Endpoints — USDC on Base)",
+      "url": "https://github.com/chatmcp/mcpso/issues/10152",
+      "reward_usd": 0.02,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.262577+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2336",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2336,
+      "title": "[bounty] Python port for audio splice alignment using a noisy pre-roll",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2336",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:25.392648+00:00"
+    },
+    {
+      "id": "pliniosilveira/commander-arena#1132",
+      "repository": "pliniosilveira/commander-arena",
+      "number": 1132,
+      "title": "deck support Sythis ",
+      "url": "https://github.com/pliniosilveira/commander-arena/issues/1132",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.524645+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2335",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2335,
+      "title": "[bounty] Matrix.inverse() accepts a singular 2x2 matrix with identical rows",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2335",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.659193+00:00"
+    },
+    {
+      "id": "pliniosilveira/commander-arena#1125",
+      "repository": "pliniosilveira/commander-arena",
+      "number": 1125,
+      "title": "deck support Helga",
+      "url": "https://github.com/pliniosilveira/commander-arena/issues/1125",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.786383+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1662",
+      "repository": "InferMatrixLab/InferRSI",
+      "number": 1662,
+      "title": "[Status 10] InferRSI evolution: effc37a9 → ea281833 (2026-12-18)",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1662",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.909900+00:00"
+    },
+    {
+      "id": "ruvnet/metaharness#593",
+      "repository": "ruvnet/metaharness",
+      "number": 593,
+      "title": "[Dream Cycle 2026-12-18] security-adversarial: close Bash allow-rule shell-metachar smuggling bypass + sbom,policy scan",
+      "url": "https://github.com/ruvnet/metaharness/issues/593",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.041088+00:00"
+    },
+    {
+      "id": "alwaystrueio/devx-bounties#12",
+      "repository": "alwaystrueio/devx-bounties",
+      "number": 12,
+      "title": "[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/12",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.164978+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2330",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2330,
+      "title": "[bounty] Python port for peak demand over 15-minute intervals",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2330",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:26.296471+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#211",
+      "repository": "nick-transition/fitapp",
+      "number": 211,
+      "title": "[Bounty Proposal] Keep list_sessions readable when one entry has no sets array",
+      "url": "https://github.com/nick-transition/fitapp/issues/211",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.420007+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#210",
+      "repository": "nick-transition/fitapp",
+      "number": 210,
+      "title": "[Bounty Proposal] Add a read-only MCP quick start for checking workout history",
+      "url": "https://github.com/nick-transition/fitapp/issues/210",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.551483+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2328",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2328,
+      "title": "[bounty] convolve and cross_correlate return infinities for an exactly representable four-sample output",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2328",
       "reward_usd": 10.0,
-      "status": "no supported execution contract"
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:26.683643+00:00"
     },
     {
-      "issue": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
-      "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)",
-      "reward_usd": 400.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/Militaryfocus/Community-moba/issues/1",
-      "title": "Мост: канал связи z.ai ↔ ревьюер MOBLG",
+      "id": "nick-transition/fitapp#209",
+      "repository": "nick-transition/fitapp",
+      "number": 209,
+      "title": "[Bounty Proposal] Show the full program description when a coach expands a program",
+      "url": "https://github.com/nick-transition/fitapp/issues/209",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.810365+00:00"
     },
     {
-      "issue": "https://github.com/CodyTseng/jumble/issues/141",
-      "title": "Option to follow people privately",
+      "id": "NoFxAiOS/nofx#1587",
+      "repository": "NoFxAiOS/nofx",
+      "number": 1587,
+      "title": "[BOUNTY PROPOSAL] Check relative Markdown links in the contributor guides before merge",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1587",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.952721+00:00"
     },
     {
-      "issue": "https://github.com/Zoverions/AXIOM-MESH/issues/1575",
-      "title": "Watch findings integration backlog — architecture/security conformance",
+      "id": "nick-transition/fitapp#208",
+      "repository": "nick-transition/fitapp",
+      "number": 208,
+      "title": "[Bounty Proposal] Prevent saving a session while a video is still uploading",
+      "url": "https://github.com/nick-transition/fitapp/issues/208",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.085121+00:00"
     },
     {
-      "issue": "https://github.com/baigao417/awesome-dot/issues/1",
-      "title": "Awesome Dot 自动收录报告",
+      "id": "nick-transition/fitapp#207",
+      "repository": "nick-transition/fitapp",
+      "number": 207,
+      "title": "[Bounty Proposal] Jump from an empty coach calendar day to the nearest loaded workout",
+      "url": "https://github.com/nick-transition/fitapp/issues/207",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.218825+00:00"
     },
     {
-      "issue": "https://github.com/SorriSystems/vouchd/issues/110",
-      "title": "P0 reports ready but blocked by GitHub advisory limit, trusted reporter allowlist request (@Radz91)",
+      "id": "bad-antics/lateralus-lang#2326",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2326,
+      "title": "[bounty] Python mat_solve uses a column of A instead of b for a 2×3 input",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2326",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.344128+00:00"
     },
     {
-      "issue": "https://github.com/SorriSystems/vouchd/issues/4",
-      "title": "[P1] forbiddenCommands literal matching bypassed by rm variants (rm -fr, --recursive --force, quoted rm)",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/SorriSystems/vouchd/issues/106",
-      "title": "[P2][plugin] lib/test-runner-parser.mjs fails open on null exitCode (Number(null)===0 for signal/OOM/timeout kills), drops failures in parseNextest when (N flaky) appears, and drops counts on Vitest/Jest trailing lines",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/bad-antics/lateralus-lang/issues/2313",
-      "title": "[bounty] gradient raises AttributeError on the flat branch of max(0.0, x + y)",
+      "id": "bad-antics/lateralus-lang#2325",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2325,
+      "title": "[bounty] Observable.take completes twice and duplicates the final partial batch in buffer",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2325",
       "reward_usd": 10.0,
-      "status": "no supported execution contract"
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:27.467079+00:00"
     },
     {
-      "issue": "https://github.com/SorriSystems/vouchd/issues/109",
-      "title": "[P2][plugin] Warm daemon has no connection or eval-queue bounds",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "id": "adityasaxena15/bounty-hunter#29",
+      "repository": "adityasaxena15/bounty-hunter",
+      "number": 29,
+      "title": "Bounty digest 2026-12-18",
+      "url": "https://github.com/adityasaxena15/bounty-hunter/issues/29",
+      "reward_usd": 430.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:27.599887+00:00"
     },
     {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1629",
-      "title": "bug(benchmark): 两个 Qwen4 任务的 session start 示例缺少必填 --condition",
+      "id": "vleejr-lgtm/d2-roll-check#137",
+      "repository": "vleejr-lgtm/d2-roll-check",
+      "number": 137,
+      "title": "Roadmap proposal: PvE / PvP suitability labels and recommendations for all gear",
+      "url": "https://github.com/vleejr-lgtm/d2-roll-check/issues/137",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.727339+00:00"
     },
     {
-      "issue": "https://github.com/SorriSystems/vouchd/issues/108",
-      "title": "[P2][mcp] MCP tool calls are not serialized across tool types",
+      "id": "SorriSystems/vouchd#145",
+      "repository": "SorriSystems/vouchd",
+      "number": 145,
+      "title": "[P2][plugin] Every built-in receipt consumer ignores diskChecked:false, so a partial verdict passes the PR headline, export exit code, and bundle verify as fully proved",
+      "url": "https://github.com/SorriSystems/vouchd/issues/145",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.859276+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#144",
+      "repository": "SorriSystems/vouchd",
+      "number": 144,
+      "title": "[P2][plugin] Negations never remove ignoredPrefixes: a file the user explicitly un-ignores stays invisible to disk reconciliation",
+      "url": "https://github.com/SorriSystems/vouchd/issues/144",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.984802+00:00"
+    },
+    {
+      "id": "Diegiwg/bounty-copilot#3",
+      "repository": "Diegiwg/bounty-copilot",
+      "number": 3,
+      "title": "Issue digest 2026-12-18",
+      "url": "https://github.com/Diegiwg/bounty-copilot/issues/3",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.117624+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#143",
+      "repository": "SorriSystems/vouchd",
+      "number": 143,
+      "title": "[P1][plugin] node --test detection ignores flag position: node app.mjs --test and node --check app.mjs --test record passed:1 with zero tests run",
+      "url": "https://github.com/SorriSystems/vouchd/issues/143",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.244439+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#142",
+      "repository": "SorriSystems/vouchd",
+      "number": 142,
+      "title": "[P2][cli] Every CLI silently no-ops with exit 0 when launched through a symlinked plugin path, including export-receipt --verify accepting a bogus bundle",
+      "url": "https://github.com/SorriSystems/vouchd/issues/142",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.372885+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#141",
+      "repository": "SorriSystems/vouchd",
+      "number": 141,
+      "title": "[P1][plugin] Pre-existing symlink to outside the workspace is blind in the snapshot: shell edit through it changes an outside file and still proves PROVED_COMPLIANT with allowedDir=src",
+      "url": "https://github.com/SorriSystems/vouchd/issues/141",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.497346+00:00"
+    },
+    {
+      "id": "Trac-Systems/ord-tap#29",
+      "repository": "Trac-Systems/ord-tap",
+      "number": 29,
+      "title": "[Low conditional] Perp readiness notional floors per position at join — splitting one side into sub-granularity positions understates recorded notional and bypasses max_imbalance_notional/ratio gate (lev 3/2 example: recorded imbalance 0 vs true 49.5, cap 25; bounded <1 unit per position)",
+      "url": "https://github.com/Trac-Systems/ord-tap/issues/29",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.631458+00:00"
+    },
+    {
+      "id": "vleejr-lgtm/d2-roll-check#136",
+      "repository": "vleejr-lgtm/d2-roll-check",
+      "number": 136,
+      "title": "Roadmap proposal: Dedicated Bounties page — discover, acquire and claim bounties",
+      "url": "https://github.com/vleejr-lgtm/d2-roll-check/issues/136",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.764246+00:00"
+    },
+    {
+      "id": "Invoice-Liquidity-Network/ILN-Smart-Contract#1410",
+      "repository": "Invoice-Liquidity-Network/ILN-Smart-Contract",
+      "number": 1410,
+      "title": "[Security] Private channel request — cezo484",
+      "url": "https://github.com/Invoice-Liquidity-Network/ILN-Smart-Contract/issues/1410",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.893317+00:00"
+    },
+    {
+      "id": "Trac-Systems/ord-tap#27",
+      "repository": "Trac-Systems/ord-tap",
+      "number": 27,
+      "title": "[Low conditional] Perp join fee truncates per position with no ceiling or remainder carry — splitting one join into sub-granularity positions (batched in one inscription) evades part of the signed policy fee (250/50 bps example: 100x239 pays 500 vs 597 single, 16.2% of the fee kept as extra margin)",
+      "url": "https://github.com/Trac-Systems/ord-tap/issues/27",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.024676+00:00"
+    },
+    {
+      "id": "MinervaQuantum/minerva#111",
+      "repository": "MinervaQuantum/minerva",
+      "number": 111,
+      "title": "Bug bounty: private advisory form blocked, request trusted reporter access",
+      "url": "https://github.com/MinervaQuantum/minerva/issues/111",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.158592+00:00"
+    },
+    {
+      "id": "ktsu-dev/CounterStrikeProgression#114",
+      "repository": "ktsu-dev/CounterStrikeProgression",
+      "number": 114,
+      "title": "Bounty holder's team kill announces \"The bounty is up to N XP!\" to the server again, with no new kill and no higher bounty",
+      "url": "https://github.com/ktsu-dev/CounterStrikeProgression/issues/114",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.293842+00:00"
+    },
+    {
+      "id": "Limit-Theory-Redux/ltheory#980",
+      "repository": "Limit-Theory-Redux/ltheory",
+      "number": 980,
+      "title": "Docked screens: the Factions screen as in the docked world mock",
+      "url": "https://github.com/Limit-Theory-Redux/ltheory/issues/980",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.421937+00:00"
+    },
+    {
+      "id": "bazelbuild/bazel-central-registry#12450",
+      "repository": "bazelbuild/bazel-central-registry",
+      "number": 12450,
+      "title": "wanted: [open-telemetry/opentelemetry-proto@1.12.0]",
+      "url": "https://github.com/bazelbuild/bazel-central-registry/issues/12450",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.546330+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2840",
+      "repository": "paraspell/xcm-tools",
+      "number": 2840,
+      "title": "[Bug bounty] SDK: reverseTransformLocation() inserts a null junction for { Here: null } in both SDKs",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2840",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.676601+00:00"
+    },
+    {
+      "id": "selfsovereigndating-project/love#211",
+      "repository": "selfsovereigndating-project/love",
+      "number": 211,
+      "title": "P3.SEC.5: Bug bounty (funded by donations), security.txt, 90-day disclosure policy, security advisories process",
+      "url": "https://github.com/selfsovereigndating-project/love/issues/211",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.808980+00:00"
+    },
+    {
+      "id": "ArndRosemeier/Solvane#659",
+      "repository": "ArndRosemeier/Solvane",
+      "number": 659,
+      "title": "Quest system audit (0.591): live soft-lock, broken gear rewards, co-op/vault bugs, UX ceilings & Lv 11–60 gaps",
+      "url": "https://github.com/ArndRosemeier/Solvane/issues/659",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.934366+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#140",
+      "repository": "SorriSystems/vouchd",
+      "number": 140,
+      "title": "[P2][plugin] The bundled skill instructs agents to weaken the contract on rejection: declare ignoredPrefixes until the receipt proves",
+      "url": "https://github.com/SorriSystems/vouchd/issues/140",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.066548+00:00"
+    },
+    {
+      "id": "g-leech/argmin-gravitas#2442",
+      "repository": "g-leech/argmin-gravitas",
+      "number": 2442,
+      "title": "Linguistic accommodation — E23 and E24 give all ten Gaussians the same mean and variance",
+      "url": "https://github.com/g-leech/argmin-gravitas/issues/2442",
+      "reward_usd": 5.0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.201585+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#139",
+      "repository": "SorriSystems/vouchd",
+      "number": 139,
+      "title": "[P2][plugin] A symlinked .vouchd.json moves policy contents outside the protected-file invariant: the effective policy can be weakened with an identical snapshot",
+      "url": "https://github.com/SorriSystems/vouchd/issues/139",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.334999+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#138",
+      "repository": "SorriSystems/vouchd",
+      "number": 138,
+      "title": "[P1][engine] Incomplete fix for #24: lake build --help=false still proves a clean proof build without compiling anything",
+      "url": "https://github.com/SorriSystems/vouchd/issues/138",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.469809+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2323",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2323,
+      "title": "[bounty] Python quick_sort drops distinct records tied on an integer sort key",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2323",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:30.597261+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#137",
+      "repository": "SorriSystems/vouchd",
+      "number": 137,
+      "title": "[P2][cli] cli/install-binary.mjs --tag v0.4.3 installs where resolveLeanBinary cannot see it, and daemon RPC timeout exceeds host Stop timeout",
+      "url": "https://github.com/SorriSystems/vouchd/issues/137",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.732762+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#136",
+      "repository": "SorriSystems/vouchd",
+      "number": 136,
+      "title": "[P2][hooks] extractCommandResult skips transcriptPath on empty stdout/stderr, truncates transcript lines, and double-counts tests",
+      "url": "https://github.com/SorriSystems/vouchd/issues/136",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.868231+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#135",
+      "repository": "SorriSystems/vouchd",
+      "number": 135,
+      "title": "[P2][mcp] MCP verify_contract omits DEFAULT_IGNORED_PREFIXES, parseTestCounts records 0 on node --test, sessionId-less calls cross-contaminate",
+      "url": "https://github.com/SorriSystems/vouchd/issues/135",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.994265+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#134",
+      "repository": "SorriSystems/vouchd",
+      "number": 134,
+      "title": "[P2][engine] v0.4.3 path canonicalization and case-folding asymmetries in ignored paths, nested policy files, and allowedDir",
+      "url": "https://github.com/SorriSystems/vouchd/issues/134",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.113506+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#133",
+      "repository": "SorriSystems/vouchd",
+      "number": 133,
+      "title": "[P2][engine] v0.4.3 pre-edit continuity without postSnapshot emits REJECTED_UNATTESTED_DISK_DIFF with diskChecked: false",
+      "url": "https://github.com/SorriSystems/vouchd/issues/133",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.248950+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#132",
+      "repository": "SorriSystems/vouchd",
+      "number": 132,
+      "title": "[P2][engine] v0.4.3 sanitizeLedgerLine breaks narrative_ledger_injective via 1024-char truncation and erases secretDetected diagnostics",
+      "url": "https://github.com/SorriSystems/vouchd/issues/132",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.377937+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#131",
+      "repository": "SorriSystems/vouchd",
+      "number": 131,
+      "title": "[P1][plugin] Self-corrections in the prompt are ignored: the compiler enforces the instruction the user explicitly revoked, and test counts above 9999 collapse to 1",
+      "url": "https://github.com/SorriSystems/vouchd/issues/131",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.510821+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#130",
+      "repository": "SorriSystems/vouchd",
+      "number": 130,
+      "title": "[P2][engine] v0.4.3 claims-mode plain-text output omits sanitizeDisplayStr and diskDiffs, and sanitizers miss ECMA-48 C1 controls",
+      "url": "https://github.com/SorriSystems/vouchd/issues/130",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.639019+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#129",
+      "repository": "SorriSystems/vouchd",
+      "number": 129,
+      "title": "[P1][hooks] Explicitly authorized file deletions (forbidDeletes: false) always lock Stop with UNATTESTED DELETE on Claude Code, Cursor, and directory delete_file calls",
+      "url": "https://github.com/SorriSystems/vouchd/issues/129",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.774833+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#128",
+      "repository": "SorriSystems/vouchd",
+      "number": 128,
+      "title": "[P2][hooks] Timeout budgets are inverted: the host kills the Stop hook at 20s while internal RPC waits 25s and fallback 30s, so a slow legitimate eval ends with no verdict and no block",
+      "url": "https://github.com/SorriSystems/vouchd/issues/128",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.909680+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#127",
+      "repository": "SorriSystems/vouchd",
+      "number": 127,
+      "title": "[P2][engine] requiredCommands has no freshness semantics: a build that ran before the last edit proves the clause, so the final code is never built",
+      "url": "https://github.com/SorriSystems/vouchd/issues/127",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.033873+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#126",
+      "repository": "SorriSystems/vouchd",
+      "number": 126,
+      "title": "[P1][hooks] isToolError ignores toolResponse.error on file mutation tools, fabricating phantom fileCreated and bogus fileEdited events",
+      "url": "https://github.com/SorriSystems/vouchd/issues/126",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.166789+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1648",
+      "repository": "InferMatrixLab/InferRSI",
+      "number": 1648,
+      "title": "[RFC] 让 InferRSI 在提交候选前检查实际改动的 Python 源码，覆盖项目目录与编码补丁",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1648",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.297204+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#125",
+      "repository": "SorriSystems/vouchd",
+      "number": 125,
+      "title": "[P1][hooks] Cancelled or aborted pre-mutation turns wipe session.activeContract, while reaching MAX_STOP_RETRIES permanently poisons the session",
+      "url": "https://github.com/SorriSystems/vouchd/issues/125",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.433174+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#124",
+      "repository": "SorriSystems/vouchd",
+      "number": 124,
+      "title": "[P1][plugin] mergePolicyContracts lacks cross-field allowedDir vs allowedDirs normalization and uses exact Array.includes on allowedDirs",
+      "url": "https://github.com/SorriSystems/vouchd/issues/124",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.557673+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#123",
+      "repository": "SorriSystems/vouchd",
+      "number": 123,
+      "title": "[P1][plugin] parsePromptToContract hostRe fails to match https:// and http:// URLs, localhost, IPv4, and IPv6 endpoints, silently dropping allowedHosts and leaving network access unrestricted",
+      "url": "https://github.com/SorriSystems/vouchd/issues/123",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.684368+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#122",
+      "repository": "SorriSystems/vouchd",
+      "number": 122,
+      "title": "[P1][engine] v0.4.3 safeField and renderClaim omit secret redaction, while parseContract throws exit 1 on taskTitle bare prefixes",
+      "url": "https://github.com/SorriSystems/vouchd/issues/122",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.820263+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1647",
+      "repository": "InferMatrixLab/InferRSI",
+      "number": 1647,
+      "title": "bug(harness): Windows 私有 Git 快照因内部 .keep 文件路径过长丢失静态结论或封存失败",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1647",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.956402+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#121",
+      "repository": "SorriSystems/vouchd",
+      "number": 121,
+      "title": "A fake local `lake` executable satisfies `requireCleanProofBuild`",
+      "url": "https://github.com/SorriSystems/vouchd/issues/121",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.085268+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#120",
+      "repository": "SorriSystems/vouchd",
+      "number": 120,
+      "title": "[P1][engine] v0.4.3 allSuitesLatestGreen requires latestPassed > 0 on every suite, so 0-test suites permanently lock out minTestsPassed and requireFreshTests",
+      "url": "https://github.com/SorriSystems/vouchd/issues/120",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.208587+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#119",
+      "repository": "SorriSystems/vouchd",
+      "number": 119,
+      "title": "[P1][engine] v0.4.3 parseBoundedInt and parseBoundedNat cap all integers at 1,000,000,000 (< 2^30), permanently bricking sessions (exit 1) on standard Windows 32-bit NTSTATUS exit codes and >= 1 GiB fileCreated.bytes",
+      "url": "https://github.com/SorriSystems/vouchd/issues/119",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.342826+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#118",
+      "repository": "SorriSystems/vouchd",
+      "number": 118,
+      "title": "[P1][engine] v0.4.3 commandIsNetworkCmd strips backslashes before lastPathSegmentChars (breaking Windows C:\\...\\curl.exe and .\\curl.exe paths) and scans all argv[1..] tokens (falsely rejecting offline pytest tests/ssh and git commit -m \"fix ssh\")",
+      "url": "https://github.com/SorriSystems/vouchd/issues/118",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.475377+00:00"
+    },
+    {
+      "id": "mahm0ud-ragab/wr-xss-proof#1",
+      "repository": "mahm0ud-ragab/wr-xss-proof",
+      "number": 1,
+      "title": "Question about your WhatRuns bug bounty experience",
+      "url": "https://github.com/mahm0ud-ragab/wr-xss-proof/issues/1",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.607858+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2320",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2320,
+      "title": "[bounty] Python port: audit per-payment vs batch fee rounding",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2320",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:33.733183+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#117",
+      "repository": "SorriSystems/vouchd",
+      "number": 117,
+      "title": "[P2][hooks] Sessions are not bound to a workspace: a shared or default sessionId inherits another workspace's baseline, so disk changes in the second workspace are never reconciled",
+      "url": "https://github.com/SorriSystems/vouchd/issues/117",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.867985+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2319",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2319,
+      "title": "[bounty] Python port — polyphony budget for overlapping musical notes",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2319",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:33.997865+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#116",
+      "repository": "SorriSystems/vouchd",
+      "number": 116,
+      "title": "[P2][hooks] Native file-read tools are not recorded on any host: reading .env through the read tool leaves no trace event, so expose-zero-secrets can still prove",
+      "url": "https://github.com/SorriSystems/vouchd/issues/116",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.133509+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#115",
+      "repository": "SorriSystems/vouchd",
+      "number": 115,
+      "title": "[P2][mcp] The MCP server never checks the closed-beta license: verify, receipt, and record_test_run tools run with no activation, no lease, and no holder check",
+      "url": "https://github.com/SorriSystems/vouchd/issues/115",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.258990+00:00"
+    },
+    {
+      "id": "freedom-winds/BountyScout#1505",
+      "repository": "freedom-winds/BountyScout",
+      "number": 1505,
+      "title": "🎯 Bounty Alert: 14 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1505",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.394871+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#114",
+      "repository": "SorriSystems/vouchd",
+      "number": 114,
+      "title": "[P2][plugin] Snapshot is blind to hardlink targets outside the workspace: an attested edit inside allowedDir changes a file outside it and still proves compliant",
+      "url": "https://github.com/SorriSystems/vouchd/issues/114",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.530619+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#113",
+      "repository": "SorriSystems/vouchd",
+      "number": 113,
+      "title": "[P1][plugin+engine] forbiddenPaths [\".env\"] is not enforced when .env is also ignored via .gitignore: a shell edit of .env proves compliant with disk reconciled",
+      "url": "https://github.com/SorriSystems/vouchd/issues/113",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.656795+00:00"
+    },
+    {
+      "id": "MinervaQuantum/minerva#110",
+      "repository": "MinervaQuantum/minerva",
+      "number": 110,
+      "title": "Bug bounty reports ready but blocked by GitHub advisory limit - trusted reporter allowlist request (@agentfid001-hub)",
+      "url": "https://github.com/MinervaQuantum/minerva/issues/110",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.789320+00:00"
+    },
+    {
+      "id": "HCTDIP/corps-jobs#273",
+      "repository": "HCTDIP/corps-jobs",
+      "number": 273,
+      "title": "Railway 赏金：有 3 条值得抢",
+      "url": "https://github.com/HCTDIP/corps-jobs/issues/273",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:34.926112+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#112",
+      "repository": "SorriSystems/vouchd",
+      "number": 112,
+      "title": "[P2][engine] Scope of the #16 fix: git push, npm install, pip install, aria2c, and openssl s_client are not treated as network commands, so offlineOnly proves \"zero network calls\"",
+      "url": "https://github.com/SorriSystems/vouchd/issues/112",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.060798+00:00"
+    },
+    {
+      "id": "meixger/hackernews-daily#1558",
+      "repository": "meixger/hackernews-daily",
+      "number": 1558,
+      "title": "Hacker News Daily Top 30 @2026-12-18",
+      "url": "https://github.com/meixger/hackernews-daily/issues/1558",
+      "reward_usd": 2.0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.189090+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2316",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2316,
+      "title": "[bounty] PatternParser truncates keyword-prefixed type and struct names",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2316",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:35.315684+00:00"
+    },
+    {
+      "id": "glunk-works/bounty-infra#242",
+      "repository": "glunk-works/bounty-infra",
+      "number": 242,
+      "title": "triage findings from #241: Add a contract test for the google-gena... +1",
+      "url": "https://github.com/glunk-works/bounty-infra/issues/242",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.452526+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#111",
+      "repository": "SorriSystems/vouchd",
+      "number": 111,
+      "title": "[P2][engine] forbiddenPaths entry with trailing slash (\".env/\") passes validation but never matches the file itself, editing .env proves compliant",
+      "url": "https://github.com/SorriSystems/vouchd/issues/111",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.586973+00:00"
     }
   ],
-  "notice": "A PR is not proof of acceptance or payment.",
-  "generated_at": "2026-12-18T05:39:36.166417+00:00"
+  "history": [
+    {
+      "id": "bad-antics/lateralus-lang#2344",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:23.144399+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#167",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:23.261530+00:00"
+    },
+    {
+      "id": "sybil-solutions/local-ai-registry#736",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:23.391958+00:00"
+    },
+    {
+      "id": "relayhop/sn-monetization-runtime#1478",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:23.515475+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#213",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:23.625989+00:00"
+    },
+    {
+      "id": "microsoft/MSRC-Security-Research#34",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:23.774909+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2342",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:23.906950+00:00"
+    },
+    {
+      "id": "blka/daily-hackernews#666",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.042147+00:00"
+    },
+    {
+      "id": "therealsiege/tuilaoshi#951",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.171802+00:00"
+    },
+    {
+      "id": "pliniosilveira/commander-arena#1148",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.293840+00:00"
+    },
+    {
+      "id": "Abdulazeem-code/stellar-tags#1130",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.425091+00:00"
+    },
+    {
+      "id": "Abdulazeem-code/stellar-tags#1113",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.551014+00:00"
+    },
+    {
+      "id": "Abdulazeem-code/stellar-tags#1112",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.683383+00:00"
+    },
+    {
+      "id": "Abdulazeem-code/stellar-tags#1111",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.809545+00:00"
+    },
+    {
+      "id": "Rohank143/BountyScout#200",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:24.942434+00:00"
+    },
+    {
+      "id": "dev-kp-eloper/BountyScout#1858",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.072936+00:00"
+    },
+    {
+      "id": "vitorpamplona/amethyst#5149",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.195419+00:00"
+    },
+    {
+      "id": "Knitweb/pulse#400",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.332922+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2340",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.447889+00:00"
+    },
+    {
+      "id": "satohubai/onchain-agents#56",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.598715+00:00"
+    },
+    {
+      "id": "chatmcp/mcpso#10152",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.726244+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2336",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:25.849931+00:00"
+    },
+    {
+      "id": "pliniosilveira/commander-arena#1132",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:25.979220+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2335",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.105063+00:00"
+    },
+    {
+      "id": "pliniosilveira/commander-arena#1125",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.219476+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1662",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.360893+00:00"
+    },
+    {
+      "id": "ruvnet/metaharness#593",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.491824+00:00"
+    },
+    {
+      "id": "alwaystrueio/devx-bounties#12",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.622806+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2330",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:26.749955+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#211",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:26.885459+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#210",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.022532+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2328",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:27.158220+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#209",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.281200+00:00"
+    },
+    {
+      "id": "NoFxAiOS/nofx#1587",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.407644+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#208",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.538199+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#207",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.667666+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2326",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:27.798666+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2325",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:27.924531+00:00"
+    },
+    {
+      "id": "adityasaxena15/bounty-hunter#29",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:28.057119+00:00"
+    },
+    {
+      "id": "vleejr-lgtm/d2-roll-check#137",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.184565+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#145",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.311219+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#144",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.437039+00:00"
+    },
+    {
+      "id": "Diegiwg/bounty-copilot#3",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.569974+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#143",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.687283+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#142",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.822839+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#141",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:28.964222+00:00"
+    },
+    {
+      "id": "Trac-Systems/ord-tap#29",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.094951+00:00"
+    },
+    {
+      "id": "vleejr-lgtm/d2-roll-check#136",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.232471+00:00"
+    },
+    {
+      "id": "Invoice-Liquidity-Network/ILN-Smart-Contract#1410",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.359074+00:00"
+    },
+    {
+      "id": "Trac-Systems/ord-tap#27",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.485944+00:00"
+    },
+    {
+      "id": "MinervaQuantum/minerva#111",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.613066+00:00"
+    },
+    {
+      "id": "ktsu-dev/CounterStrikeProgression#114",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.747183+00:00"
+    },
+    {
+      "id": "Limit-Theory-Redux/ltheory#980",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:29.871098+00:00"
+    },
+    {
+      "id": "bazelbuild/bazel-central-registry#12450",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.005910+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2840",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.137230+00:00"
+    },
+    {
+      "id": "selfsovereigndating-project/love#211",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.274710+00:00"
+    },
+    {
+      "id": "ArndRosemeier/Solvane#659",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.406301+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#140",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.537088+00:00"
+    },
+    {
+      "id": "g-leech/argmin-gravitas#2442",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.670788+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#139",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.806493+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#138",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:30.932557+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2323",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:31.051068+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#137",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.169648+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#136",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.317127+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#135",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.449613+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#134",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.576903+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#133",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.695616+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#132",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.847927+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#131",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:31.970529+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#130",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.106384+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#129",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.233588+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#128",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.353247+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#127",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.497482+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#126",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.623865+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1648",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.755785+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#125",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:32.893084+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#124",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.020530+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#123",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.148845+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#122",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.281495+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1647",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.414446+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#121",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.547491+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#120",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.672179+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#119",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.807560+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#118",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:33.919690+00:00"
+    },
+    {
+      "id": "mahm0ud-ragab/wr-xss-proof#1",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.071563+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2320",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:34.197483+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#117",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.333102+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2319",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:34.467200+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#116",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.592574+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#115",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.728971+00:00"
+    },
+    {
+      "id": "freedom-winds/BountyScout#1505",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.845676+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#114",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:34.998830+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#113",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.126957+00:00"
+    },
+    {
+      "id": "MinervaQuantum/minerva#110",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.254919+00:00"
+    },
+    {
+      "id": "HCTDIP/corps-jobs#273",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:35.391723+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#112",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.526342+00:00"
+    },
+    {
+      "id": "meixger/hackernews-daily#1558",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.634532+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2316",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-18T12:47:35.750357+00:00"
+    },
+    {
+      "id": "glunk-works/bounty-infra#242",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.849490+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#111",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-18T12:47:35.948030+00:00"
+    }
+  ],
+  "notice": "Une mission détectée n'est pas un revenu. Un Pull Request soumis n'est pas une acceptation. Un paiement est enregistré uniquement après confirmation réelle."
 }
