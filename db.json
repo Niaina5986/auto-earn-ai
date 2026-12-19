@@ -1,191 +1,1518 @@
 {
-  "engine": "AUTO-EARN ENGINE",
-  "version": "1.0",
-  "discovered": 88,
-  "reviewed": 30,
-  "pull_requests_submitted": 0,
+  "engine": "OPTIMUS AI",
+  "version": "1.0.0",
+  "generated_at": "2026-12-19T05:14:23.385010+00:00",
+  "statistics": {
+    "discovered_this_run": 100,
+    "total_tracked": 6894,
+    "submitted": 0,
+    "accepted": 0,
+    "paid": 0
+  },
   "results": [
     {
-      "issue": "https://github.com/Smarter-Software-PIQ/Smarter-Poker-Club-Arena/issues/11599",
-      "title": "Engine cutover log",
+      "id": "GX-EXCHANGE/gx-contracts#3",
+      "repository": "GX-EXCHANGE/gx-contracts",
+      "number": 3,
+      "title": "Request for a private security contact — vulnerability report (GXVault)",
+      "url": "https://github.com/GX-EXCHANGE/gx-contracts/issues/3",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.558248+00:00"
     },
     {
-      "issue": "https://github.com/Rohank143/BountyScout/issues/202",
-      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
-      "reward_usd": 3000.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/smv620/Discord-DMbot/issues/2790",
-      "title": "Lore and story reads: resolve who \"he\", \"the king\" and \"his sister\" are, with an AI fallback, and keep unnamed people",
+      "id": "SorriSystems/vouchd#651",
+      "repository": "SorriSystems/vouchd",
+      "number": 651,
+      "title": "[P1][mcp] Server registered as vouchd escapes all recording write curl prove",
+      "url": "https://github.com/SorriSystems/vouchd/issues/651",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.558433+00:00"
     },
     {
-      "issue": "https://github.com/vbv83557-arch/SAMASSVOD/issues/77",
-      "title": "[SAMA COORDINATION] قناة التواصل الرسمية بين سالم وعلي",
+      "id": "SorriSystems/vouchd#650",
+      "repository": "SorriSystems/vouchd",
+      "number": 650,
+      "title": "[P2][hooks] Shell branch scans only command credential in description zero secrets",
+      "url": "https://github.com/SorriSystems/vouchd/issues/650",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.558704+00:00"
     },
     {
-      "issue": "https://github.com/donetick/donetick/issues/885",
-      "title": "Feat: Gamification & Categorized XP System",
+      "id": "InferMatrixLab/InferRSI#1686",
+      "repository": "InferMatrixLab/InferRSI",
+      "number": 1686,
+      "title": "bug: Qwen4 PD counts JSON writes in wall time and delays queued requests",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1686",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.558028+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#649",
+      "repository": "SorriSystems/vouchd",
+      "number": 649,
+      "title": "[P1][mcp] write_files files array targets never recorded outside write proved",
+      "url": "https://github.com/SorriSystems/vouchd/issues/649",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.742813+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1685",
+      "repository": "InferMatrixLab/InferRSI",
+      "number": 1685,
+      "title": "bug: Qwen4 PD rejects a candidate whose TTFT P95 exactly matches the limit",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1685",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.838964+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1684",
+      "repository": "InferMatrixLab/InferRSI",
+      "number": 1684,
+      "title": "RFC: Qwen4 PD reports a 54% Decode gain while both requests finish later",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1684",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.933340+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#642",
+      "repository": "SorriSystems/vouchd",
+      "number": 642,
+      "title": "[P1][git] Transient -c config override executes hooks alias fsmonitor offline proved",
+      "url": "https://github.com/SorriSystems/vouchd/issues/642",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.028253+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#636",
+      "repository": "SorriSystems/vouchd",
+      "number": 636,
+      "title": "[P2][cap] Ignore file above 256 KiB silently dropped false block",
+      "url": "https://github.com/SorriSystems/vouchd/issues/636",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.121715+00:00"
+    },
+    {
+      "id": "jiacai2050/mofish#1674",
+      "repository": "jiacai2050/mofish",
+      "number": 1674,
+      "title": "[2026-12-18] Mistral 5 Nano and Flash",
+      "url": "https://github.com/jiacai2050/mofish/issues/1674",
+      "reward_usd": 5.0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.210153+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2414",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2414,
+      "title": "[bounty] bisection silently returns the first midpoint when endpoints are reversed",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2414",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:14.299070+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#635",
+      "repository": "SorriSystems/vouchd",
+      "number": 635,
+      "title": "Wave 2 activation slot request for new researcher",
+      "url": "https://github.com/SorriSystems/vouchd/issues/635",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.392121+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#633",
+      "repository": "SorriSystems/vouchd",
+      "number": 633,
+      "title": "[P1][mcp] Incomplete fix 7 67 suite suffix renames one test ten suites proved",
+      "url": "https://github.com/SorriSystems/vouchd/issues/633",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.484438+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#629",
+      "repository": "SorriSystems/vouchd",
+      "number": 629,
+      "title": "[P1][secret] Credential copied into gitignored file proves zero secrets",
+      "url": "https://github.com/SorriSystems/vouchd/issues/629",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.574664+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1682",
+      "repository": "InferMatrixLab/InferRSI",
+      "number": 1682,
+      "title": "[RFC] Tensor 设备不一致时，区分本轮候选缺陷和环境漂移，明确续跑条件",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1682",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.664767+00:00"
+    },
+    {
+      "id": "its-not-rocket-science/ananke#199",
+      "repository": "its-not-rocket-science/ananke",
+      "number": 199,
+      "title": "Partition step order changes which entity gets the tick 20 nutrition update at seed 42",
+      "url": "https://github.com/its-not-rocket-science/ananke/issues/199",
       "reward_usd": 100.0,
-      "status": "no supported execution contract"
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:14.756698+00:00"
     },
     {
-      "issue": "https://github.com/chatmcp/mcpso/issues/1",
-      "title": "Submit Your MCP Servers here",
+      "id": "VlcekM/MeitouClient#2996",
+      "repository": "VlcekM/MeitouClient",
+      "number": 2996,
+      "title": "Feedback: toggle interface not working on mouse 5",
+      "url": "https://github.com/VlcekM/MeitouClient/issues/2996",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.845939+00:00"
     },
     {
-      "issue": "https://github.com/alanthicc/graft/issues/14",
-      "title": "Engine question — stay, refactor, or rebuild? (Pat: open-minded discussion)",
+      "id": "InferMatrixLab/InferRSI#1681",
+      "repository": "InferMatrixLab/InferRSI",
+      "number": 1681,
+      "title": "bug: Qwen4 PD overcounts accepted tokens per draft when the first MTP counter is missing",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1681",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.935872+00:00"
     },
     {
-      "issue": "https://github.com/tilakpatell/tilakpatell.com/issues/3001",
-      "title": "Coordination: every session posts here, on every account (claims, PRs, the owner's words, state, hand-over)",
+      "id": "Trac-Systems/tap-protocol-specs#72",
+      "repository": "Trac-Systems/tap-protocol-specs",
+      "number": 72,
+      "title": "[Low conditional] DMT NAT miner-reward distribution never defines rounding, remainder disposition, or aggregation unit: a 100-unit block reward over three equal 1 BTC coinbase outputs credits 33/33/33 with 1 unit never issued under the floor-per-output reading, but 34/33/33 issuing the full 100 under the largest-remainder reading, while divisible-reward, single-output, and OP_RETURN-denominator controls agree",
+      "url": "https://github.com/Trac-Systems/tap-protocol-specs/issues/72",
       "reward_usd": 0,
-      "status": "unsafe task"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.030850+00:00"
     },
     {
-      "issue": "https://github.com/its-not-rocket-science/ananke/issues/190",
-      "title": "Host evolution replay proof changes between en-US and cs-CZ for the same seed and fixture",
+      "id": "SorriSystems/vouchd#627",
+      "repository": "SorriSystems/vouchd",
+      "number": 627,
+      "title": "[P1][snapshot] Gitignored allowedDir excluded snapshots shell delete proved",
+      "url": "https://github.com/SorriSystems/vouchd/issues/627",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.120014+00:00"
+    },
+    {
+      "id": "Aurorastation/Aurora.3#23858",
+      "repository": "Aurorastation/Aurora.3",
+      "number": 23858,
+      "title": "[Bug]: Science Rework Impossible Bounties",
+      "url": "https://github.com/Aurorastation/Aurora.3/issues/23858",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.219298+00:00"
+    },
+    {
+      "id": "blixtrade/pumpfun-api#17",
+      "repository": "blixtrade/pumpfun-api",
+      "number": 17,
+      "title": "question: is there a reward for contributions?",
+      "url": "https://github.com/blixtrade/pumpfun-api/issues/17",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.312914+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#623",
+      "repository": "SorriSystems/vouchd",
+      "number": 623,
+      "title": "[P2][plugin] An `ignoredPrefixes` entry the loader accepts and the engine rejects blocks every Stop with \"internal verification error (fail-closed)\", without a retry cap and without ever writing a receipt (incomplete fix for #196)",
+      "url": "https://github.com/SorriSystems/vouchd/issues/623",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.402947+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#621",
+      "repository": "SorriSystems/vouchd",
+      "number": 621,
+      "title": "[P1][mcp] Incomplete fix 68 VOUCHD_SESSION_ID unknown ghost session proved",
+      "url": "https://github.com/SorriSystems/vouchd/issues/621",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.500295+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1680",
+      "repository": "InferMatrixLab/InferRSI",
+      "number": 1680,
+      "title": "[RFC] 候选预热触发 KeyError 时，如何验证归因并继续剩余优化轮次",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1680",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.590446+00:00"
+    },
+    {
+      "id": "ZcashCommunityGrants/zcashcommunitygrants#674",
+      "repository": "ZcashCommunityGrants/zcashcommunitygrants",
+      "number": 674,
+      "title": "Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-native sales and the art market, launched with genesisForge",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674",
+      "reward_usd": 882.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:15.689268+00:00"
+    },
+    {
+      "id": "Fallen-Medic955/UESanJuan#2",
+      "repository": "Fallen-Medic955/UESanJuan",
+      "number": 2,
+      "title": "[Critical] [Vulnerability] Users can edit source code and obtain moderator access",
+      "url": "https://github.com/Fallen-Medic955/UESanJuan/issues/2",
       "reward_usd": 100.0,
-      "status": "no supported execution contract"
+      "status": "unsafe",
+      "updated_at": "2026-12-19T05:14:15.781494+00:00",
+      "message": "Mission écartée : contenu à risque (malware)."
     },
     {
-      "issue": "https://github.com/its-not-rocket-science/ananke/issues/189",
-      "title": "Resuming world evolution after one tick changes both treasuries when a polity ID contains a colon",
+      "id": "SorriSystems/vouchd#616",
+      "repository": "SorriSystems/vouchd",
+      "number": 616,
+      "title": "[P1][plugin] go overlay files not accounted in build/test evidence",
+      "url": "https://github.com/SorriSystems/vouchd/issues/616",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.888011+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#614",
+      "repository": "SorriSystems/vouchd",
+      "number": 614,
+      "title": "[P1][plugin] jest globalSetup not accounted in test evidence",
+      "url": "https://github.com/SorriSystems/vouchd/issues/614",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.985161+00:00"
+    },
+    {
+      "id": "Gabriel-Barney/Empire-at-war-Vulkan#2044",
+      "repository": "Gabriel-Barney/Empire-at-war-Vulkan",
+      "number": 2044,
+      "title": "Dedicated campaign multi-battle transition bugs: unreset BattleObservers, stubbed battle-end screens, and stale overlays/cursors",
+      "url": "https://github.com/Gabriel-Barney/Empire-at-war-Vulkan/issues/2044",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.080750+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#613",
+      "repository": "SorriSystems/vouchd",
+      "number": 613,
+      "title": "[P1][plugin] subagent binding not verified (line 339)",
+      "url": "https://github.com/SorriSystems/vouchd/issues/613",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.173450+00:00"
+    },
+    {
+      "id": "its-not-rocket-science/ananke#198",
+      "repository": "its-not-rocket-science/ananke",
+      "number": 198,
+      "title": "Two restores from one parsed legend save change whether NPC 30 knows the legend at seed 42",
+      "url": "https://github.com/its-not-rocket-science/ananke/issues/198",
       "reward_usd": 100.0,
-      "status": "no supported execution contract"
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:16.263137+00:00"
     },
     {
-      "issue": "https://github.com/SorriSystems/vouchd/issues/393",
-      "title": "Kubeconfig, docker config, and .npmrc credentials pass every redaction surface and prove zero-secrets clean",
+      "id": "SorriSystems/vouchd#610",
+      "repository": "SorriSystems/vouchd",
+      "number": 610,
+      "title": "[P1][plugin] invalid-only allowlist collapses allowedHosts/allowedDirs to unrestricted",
+      "url": "https://github.com/SorriSystems/vouchd/issues/610",
       "reward_usd": 0,
-      "status": "unsafe task"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.357500+00:00"
     },
     {
-      "issue": "https://github.com/me-fake-you/clearsheet-offers/issues/3",
-      "title": "Revenue reset: prioritize verified cashflow over infrastructure",
+      "id": "SorriSystems/vouchd#609",
+      "repository": "SorriSystems/vouchd",
+      "number": 609,
+      "title": "[P2][plugin] export license gate not enforced",
+      "url": "https://github.com/SorriSystems/vouchd/issues/609",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.464692+00:00"
     },
     {
-      "issue": "https://github.com/SkriptLang/Skript/issues/8383",
-      "title": "When using multiline examples the docs generator breaks",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "id": "its-not-rocket-science/ananke#197",
+      "repository": "its-not-rocket-science/ananke",
+      "number": 197,
+      "title": "Resuming a periodic checkpoint at tick 3 reports 1 total step instead of 3 after two runEvolution calls",
+      "url": "https://github.com/its-not-rocket-science/ananke/issues/197",
+      "reward_usd": 100.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:16.561337+00:00"
     },
     {
-      "issue": "https://github.com/paraspell/xcm-tools/issues/2847",
-      "title": "[Bug bounty] SDK: dryRun / getXcmFee / getTransferInfo throw a raw \"Incompatible runtime entry RuntimeCall(DryRunApi_dry_run_xcm)\" when the reserve hop is an XCM v4 chain (NEURO via NeuroWeb, RING via Darwinia)",
+      "id": "SorriSystems/vouchd#606",
+      "repository": "SorriSystems/vouchd",
+      "number": 606,
+      "title": "[P1][plugin] NaN minTestsPassed bypasses minimum-test requirement",
+      "url": "https://github.com/SorriSystems/vouchd/issues/606",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.654639+00:00"
     },
     {
-      "issue": "https://github.com/vitalets/github-trending-repos/issues/109",
-      "title": "New daily trending repos in Jupyter Notebook",
+      "id": "SorriSystems/vouchd#600",
+      "repository": "SorriSystems/vouchd",
+      "number": 600,
+      "title": "[P1][plugin] tool-output secrets are never scanned",
+      "url": "https://github.com/SorriSystems/vouchd/issues/600",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.751137+00:00"
     },
     {
-      "issue": "https://github.com/Dragonsys/bnt-enhanced/issues/284",
-      "title": "Cargo raids: rob a ship instead of destroying it",
+      "id": "SorriSystems/vouchd#598",
+      "repository": "SorriSystems/vouchd",
+      "number": 598,
+      "title": "[P1][temporal] Duplicate PostToolUse delivery proves requireFreshTests",
+      "url": "https://github.com/SorriSystems/vouchd/issues/598",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.845929+00:00"
     },
     {
-      "issue": "https://github.com/paraspell/xcm-tools/issues/2846",
-      "title": "[Bug bounty] SDK: Penpal is still listed as a supported chain, but it stopped producing blocks on 2026-10-27 and its only RPC has no DNS record, so every transfer to or from Penpal hangs forever",
+      "id": "SorriSystems/vouchd#585",
+      "repository": "SorriSystems/vouchd",
+      "number": 585,
+      "title": "[P2][plugin] policy loader strips pipe, forbidden curl|sh not matched",
+      "url": "https://github.com/SorriSystems/vouchd/issues/585",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.943870+00:00"
     },
     {
-      "issue": "https://github.com/Trac-Systems/tap-protocol-specs/issues/16",
-      "title": "[Low conditional] Sale auth-cfg never binds ctl to the signer and fund-sale never requires the executor to be the controller: an attacker names a victim controller, debits its 100000 sale-token balance into inventory, and claims it back payment-neutral via public resolve-sale",
+      "id": "SorriSystems/vouchd#580",
+      "repository": "SorriSystems/vouchd",
+      "number": 580,
+      "title": "ASCII-only command canonicalization misses PowerShell and APFS spellings of network and forbidden commands",
+      "url": "https://github.com/SorriSystems/vouchd/issues/580",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.039769+00:00"
     },
     {
-      "issue": "https://github.com/Trac-Systems/tap-protocol-specs/issues/15",
-      "title": "[Low conditional] Sale claim-sale/refund-sale never bind cid to the named sale: a 1-unit contribution in an attacker-created extreme-rate sale claims the full inventory of an honest finalized sale, and cross-sale refunds drain cancelled-sale pools",
+      "id": "haoruilee/DeepInfer-Mac#13",
+      "repository": "haoruilee/DeepInfer-Mac",
+      "number": 13,
+      "title": "Heterogeneous Multi-Mac Cluster Scheduling & Auto-Stage Planner / 异构多机 Mac 集群实测与自适应切分调度",
+      "url": "https://github.com/haoruilee/DeepInfer-Mac/issues/13",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.129807+00:00"
     },
     {
-      "issue": "https://github.com/chester-hill-solutions/cf-opencode/issues/807",
-      "title": "Standalone operational assurance: signed releases, provenance, upgrades and security maintenance",
+      "id": "haoruilee/DeepInfer-Mac#12",
+      "repository": "haoruilee/DeepInfer-Mac",
+      "number": 12,
+      "title": "M-Series Chip Matrix & Per-Chip Kernel/I/O Optimization (M1–M4, Pro / Max / Ultra, 16–192+ GiB) / 更多 M 系列芯片实测与针对性优化",
+      "url": "https://github.com/haoruilee/DeepInfer-Mac/issues/12",
       "reward_usd": 0,
-      "status": "unsafe task"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.230165+00:00"
     },
     {
-      "issue": "https://github.com/tmsteph/3dvr-portal/issues/3176",
-      "title": "Cloud health failing: stale blocked processes across all three nodes",
+      "id": "its-not-rocket-science/ananke#196",
+      "repository": "its-not-rocket-science/ananke",
+      "number": 196,
+      "title": "Two restores of one quest checkpoint share progress, so the second branch finishes after one pickup",
+      "url": "https://github.com/its-not-rocket-science/ananke/issues/196",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.321269+00:00"
     },
     {
-      "issue": "https://github.com/vllm-project/vllm-omni/issues/12521",
-      "title": "[RFC]: Track B tiny-model GPU lifecycle and determinism tests for AR-Diffusion (ABot-World Iris)",
+      "id": "itoe558/daily-ai-news#192",
+      "repository": "itoe558/daily-ai-news",
+      "number": 192,
+      "title": "🤖 AI 资讯日报 - 2026-12-19",
+      "url": "https://github.com/itoe558/daily-ai-news/issues/192",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.417590+00:00"
     },
     {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1497",
-      "title": "acceptance: q0-analyzer-offline-cpu-20261216 — P2/Q0 offline CPU paired-Profile Analyzer comparison & single-use held-out gate",
+      "id": "hyeonseo2/daily-huggingface#330",
+      "repository": "hyeonseo2/daily-huggingface",
+      "number": 330,
+      "title": "Daily HuggingFace: daily-huggingface-2026-12-19.md",
+      "url": "https://github.com/hyeonseo2/daily-huggingface/issues/330",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.512756+00:00"
     },
     {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1491",
-      "title": "[RFC] Agent 驱动的多级筛选、两级低成本精度门禁",
+      "id": "freedom-winds/BountyScout#1509",
+      "repository": "freedom-winds/BountyScout",
+      "number": 1509,
+      "title": "🎯 Bounty Alert: 21 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1509",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.609460+00:00"
     },
     {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1487",
-      "title": "[RFC] RSI-native inference: what should move upstream from Box to vLLM, vLLM-Ascend and vLLM-Omni?",
+      "id": "Trac-Systems/tap-protocol-specs#66",
+      "repository": "Trac-Systems/tap-protocol-specs",
+      "number": 66,
+      "title": "[Low conditional] Perp ready.ratio_min/ratio_max never define which ratio they bound: a 10/1 leverage book with equal 100000 collateral is ready and settles long 102631 / short 92369 under the collateral-ratio reading (ratio 1 inside the 1/2..2/1 band), but never ready and refunds 100000 each under the notional-ratio reading (ratio 10 outside the band), while lev 1/1 and ratio_max 20/1 controls agree",
+      "url": "https://github.com/Trac-Systems/tap-protocol-specs/issues/66",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.703707+00:00"
     },
     {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1475",
-      "title": "rfc(profiler): report missing ranks against an explicit capture set",
+      "id": "Trac-Systems/tap-protocol-specs#65",
+      "repository": "Trac-Systems/tap-protocol-specs",
+      "number": 65,
+      "title": "[Low conditional] Perp rational fields {n,d} never require a positive denominator: a group with liq.mmr 5/0 passes the signed policy min_mmr 5/1000 gate by cross-multiplication, forms with 200000 joined, and its undefined/unbounded maintenance threshold makes the long liquidatable at the entry price for the 500 bounty reserve, while the denominator-positive reading rejects the group before any join and the mmr 5/1000 control is not liquidatable under both",
+      "url": "https://github.com/Trac-Systems/tap-protocol-specs/issues/65",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.795063+00:00"
     },
     {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1472",
-      "title": "rfc: Harness² v3 — from #1456 #3 Analyzer closeout to text-artifact slots, in-task adaptation and cross-task experience",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "id": "its-not-rocket-science/ananke#195",
+      "repository": "its-not-rocket-science/ananke",
+      "number": 195,
+      "title": "Resuming the same tick-1 checkpoint changes viableTradeRoutes from 0 to 1",
+      "url": "https://github.com/its-not-rocket-science/ananke/issues/195",
+      "reward_usd": 100.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:17.890788+00:00"
     },
     {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1471",
-      "title": "[RFC] 开放 InferRSI 优化组件，支持 Agent 自主编排与评测期间的并行探索",
+      "id": "Dione-b/caatinga#479",
+      "repository": "Dione-b/caatinga",
+      "number": 479,
+      "title": "docs(zk): maturity statements disagree, \"Latest release\" is hardcoded, and circom is not a listed requirement",
+      "url": "https://github.com/Dione-b/caatinga/issues/479",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.983438+00:00"
     },
     {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1250",
-      "title": "RFC: 优化 Ready CI 执行效率，保持全量覆盖与现有门禁",
+      "id": "Dione-b/caatinga#478",
+      "repository": "Dione-b/caatinga",
+      "number": 478,
+      "title": "doctor: reports `ready` without checking circom when `zk.circuits` is configured",
+      "url": "https://github.com/Dione-b/caatinga/issues/478",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.081250+00:00"
     },
     {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1014",
-      "title": "[RFC] 为宿主 Agent 提供普通 Find 与受管正文搜索两个入口",
+      "id": "Dione-b/caatinga#477",
+      "repository": "Dione-b/caatinga",
+      "number": 477,
+      "title": "zk: no in-browser prover, no way to compute public outputs, and no BLS12-381 gadgets",
+      "url": "https://github.com/Dione-b/caatinga/issues/477",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.177916+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#476",
+      "repository": "Dione-b/caatinga",
+      "number": 476,
+      "title": "templates(zk-starter): hardcoded `main` circuit, artifacts served as JSON text, ESM breaks circom scripts, wrong `input.json` wording",
+      "url": "https://github.com/Dione-b/caatinga/issues/476",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.269129+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#475",
+      "repository": "Dione-b/caatinga",
+      "number": 475,
+      "title": "zk: `ctg zk build` passes no include paths to circom, so circuits cannot include libraries",
+      "url": "https://github.com/Dione-b/caatinga/issues/475",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.366735+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#474",
+      "repository": "Dione-b/caatinga",
+      "number": 474,
+      "title": "zk: `ctg zk init` fails with a generic code in the current directory, the published template has no `.gitignore`, and a second circuit cannot be added",
+      "url": "https://github.com/Dione-b/caatinga/issues/474",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.481331+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#473",
+      "repository": "Dione-b/caatinga",
+      "number": 473,
+      "title": "zk: `ctg zk invoke` only simulates; add `--send` and say \"simulated\" in the output",
+      "url": "https://github.com/Dione-b/caatinga/issues/473",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.592232+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#472",
+      "repository": "Dione-b/caatinga",
+      "number": 472,
+      "title": "zk: `ctg zk prove` reports an unsatisfied constraint as `CAATINGA_COMMAND_FAILED`, and the input path is fixed",
+      "url": "https://github.com/Dione-b/caatinga/issues/472",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.690384+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#471",
+      "repository": "Dione-b/caatinga",
+      "number": 471,
+      "title": "zk: an interrupted `ctg zk build` leaves keys of the previous circuit next to the new R1CS",
+      "url": "https://github.com/Dione-b/caatinga/issues/471",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.781286+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#470",
+      "repository": "Dione-b/caatinga",
+      "number": 470,
+      "title": "zk: dev `ctg zk build` uses an oversized ptau, prints no progress, and reruns the trusted setup when nothing changed",
+      "url": "https://github.com/Dione-b/caatinga/issues/470",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.877666+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#469",
+      "repository": "Dione-b/caatinga",
+      "number": 469,
+      "title": "zk: BN254 curve support",
+      "url": "https://github.com/Dione-b/caatinga/issues/469",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.973999+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#468",
+      "repository": "Dione-b/caatinga",
+      "number": 468,
+      "title": "client: `contract(name)` is untyped with registered bindings, and the wallet cannot be set per call",
+      "url": "https://github.com/Dione-b/caatinga/issues/468",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.067141+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#467",
+      "repository": "Dione-b/caatinga",
+      "number": 467,
+      "title": "client: contract errors carry no code or name, the binding's error map is unused, and two codes mean the same rejection",
+      "url": "https://github.com/Dione-b/caatinga/issues/467",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.162728+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#466",
+      "repository": "Dione-b/caatinga",
+      "number": 466,
+      "title": "client: no `allowHttp`, so `http://` RPC endpoints (local network) cannot be used",
+      "url": "https://github.com/Dione-b/caatinga/issues/466",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.259337+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#465",
+      "repository": "Dione-b/caatinga",
+      "number": 465,
+      "title": "templates: no multi-contract Cargo workspace template or complete multi-contract example",
+      "url": "https://github.com/Dione-b/caatinga/issues/465",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.356844+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#464",
+      "repository": "Dione-b/caatinga",
+      "number": 464,
+      "title": "smoke: named profiles for contracts with a life cycle",
+      "url": "https://github.com/Dione-b/caatinga/issues/464",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.451157+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#463",
+      "repository": "Dione-b/caatinga",
+      "number": 463,
+      "title": "config: `frontend.framework` only accepts `vite-react`",
+      "url": "https://github.com/Dione-b/caatinga/issues/463",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.542557+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#462",
+      "repository": "Dione-b/caatinga",
+      "number": 462,
+      "title": "docs: troubleshooting entry for proxied environments (`dns error`, bare `fetch failed`)",
+      "url": "https://github.com/Dione-b/caatinga/issues/462",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.639395+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#461",
+      "repository": "Dione-b/caatinga",
+      "number": 461,
+      "title": "docs: the `--` separator and argument escaping for `ctg invoke` / `ctg read` are not documented",
+      "url": "https://github.com/Dione-b/caatinga/issues/461",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.733535+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#460",
+      "repository": "Dione-b/caatinga",
+      "number": 460,
+      "title": "cli: doctor and `estimate verify` point to files that do not exist in user projects",
+      "url": "https://github.com/Dione-b/caatinga/issues/460",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.831969+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#459",
+      "repository": "Dione-b/caatinga",
+      "number": 459,
+      "title": "doctor: does not check that the `--source` account exists and is funded on the target network",
+      "url": "https://github.com/Dione-b/caatinga/issues/459",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.930263+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#458",
+      "repository": "Dione-b/caatinga",
+      "number": 458,
+      "title": "estimate: no `ctg estimate invoke`, and no rent line in `ctg estimate deploy`",
+      "url": "https://github.com/Dione-b/caatinga/issues/458",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.023059+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#457",
+      "repository": "Dione-b/caatinga",
+      "number": 457,
+      "title": "upgrade: no `--all`, bindings not regenerated by default, and no separate upload source",
+      "url": "https://github.com/Dione-b/caatinga/issues/457",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.121658+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#456",
+      "repository": "Dione-b/caatinga",
+      "number": 456,
+      "title": "upgrade: the fixed `upgrade(new_wasm_hash)` signature is not checked before deploy, and core's `upgradeMethod` / `wasmArg` are not exposed",
+      "url": "https://github.com/Dione-b/caatinga/issues/456",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.220204+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#455",
+      "repository": "Dione-b/caatinga",
+      "number": 455,
+      "title": "rollback: reports success when `--to` is the current contract ID, and cannot restore the on-chain WASM after an in-place upgrade",
+      "url": "https://github.com/Dione-b/caatinga/issues/455",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.311512+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#452",
+      "repository": "Dione-b/caatinga",
+      "number": 452,
+      "title": "cli: `--json` output for `invoke`, `read`, `deploy`, `wire` and `upgrade`",
+      "url": "https://github.com/Dione-b/caatinga/issues/452",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.408388+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#451",
+      "repository": "Dione-b/caatinga",
+      "number": 451,
+      "title": "cli: `--source` is required with no `defaultSource`; `CAATINGA_SOURCE` works only in `read` / `smoke`; `read` names a non-existent `alice`",
+      "url": "https://github.com/Dione-b/caatinga/issues/451",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.499902+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#449",
+      "repository": "Dione-b/caatinga",
+      "number": 449,
+      "title": "deploy: shared WASM is uploaded once per instance, entries deploy sequentially, and there is no changed-plus-dependents mode",
+      "url": "https://github.com/Dione-b/caatinga/issues/449",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.598937+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#448",
+      "repository": "Dione-b/caatinga",
+      "number": 448,
+      "title": "build: one build per config entry, `buildFeatures` ignored with `buildRoot`, and per-contract deploy suggestions",
+      "url": "https://github.com/Dione-b/caatinga/issues/448",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.699023+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#445",
+      "repository": "Dione-b/caatinga",
+      "number": 445,
+      "title": "config: `deployArgs` rejects arrays and objects (`Vec`, `Option`, structs), and the hint does not list the accepted types",
+      "url": "https://github.com/Dione-b/caatinga/issues/445",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.794505+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#444",
+      "repository": "Dione-b/caatinga",
+      "number": 444,
+      "title": "config: add a `${contracts.<name>.wasmHash}` placeholder",
+      "url": "https://github.com/Dione-b/caatinga/issues/444",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.892536+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#443",
+      "repository": "Dione-b/caatinga",
+      "number": 443,
+      "title": "deploy: validate every `deployArgs` and hook arg before the first transaction",
+      "url": "https://github.com/Dione-b/caatinga/issues/443",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.988564+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#442",
+      "repository": "Dione-b/caatinga",
+      "number": 442,
+      "title": "status: add `--check` to run `postDeployRead` on-chain (status reports fresh while the deployment is broken)",
+      "url": "https://github.com/Dione-b/caatinga/issues/442",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.089405+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#440",
+      "repository": "Dione-b/caatinga",
+      "number": 440,
+      "title": "config: `postDeploy` hooks have no `once` / `skipIf`, so `ctg wire` and every deploy repeat side effects",
+      "url": "https://github.com/Dione-b/caatinga/issues/440",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.185539+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#437",
+      "repository": "Dione-b/caatinga",
+      "number": 437,
+      "title": "core: bare-word method args (Symbols, booleans, enum names) are still looked up as identity aliases; `ctg wire` has no `--no-resolve-aliases`",
+      "url": "https://github.com/Dione-b/caatinga/issues/437",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.284090+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#572",
+      "repository": "SorriSystems/vouchd",
+      "number": 572,
+      "title": "[P2][mcp] MCP get_receipt and open_proof_inspector emit unsanitized verdict.chainHead and sessionId in content[0].text while sanitizing structuredContent",
+      "url": "https://github.com/SorriSystems/vouchd/issues/572",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.380795+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#571",
+      "repository": "SorriSystems/vouchd",
+      "number": 571,
+      "title": "[P2][cli] incomplete fix for #145: export-receipt.mjs CLI --verify never parses --require-disk-check, silently passing unbaselined bundles",
+      "url": "https://github.com/SorriSystems/vouchd/issues/571",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.474242+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#570",
+      "repository": "SorriSystems/vouchd",
+      "number": 570,
+      "title": "[P2][hooks] incomplete fix for #58: afterShellExecution overwrites interrupted/error exitCode with 0 when status is completed or success",
+      "url": "https://github.com/SorriSystems/vouchd/issues/570",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.570767+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#569",
+      "repository": "SorriSystems/vouchd",
+      "number": 569,
+      "title": "[P2][plugin] incomplete fix for #87: negation in .vouchdignore cannot re-include a literal path ignored in .gitignore because parseIgnoreFileLines runs per file",
+      "url": "https://github.com/SorriSystems/vouchd/issues/569",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.664586+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#568",
+      "repository": "SorriSystems/vouchd",
+      "number": 568,
+      "title": "[P2][engine] incomplete fix for #118: splitSubcommands splits on semicolons inside shell comments and quoted strings, causing false-positive rejections",
+      "url": "https://github.com/SorriSystems/vouchd/issues/568",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.757297+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#567",
+      "repository": "SorriSystems/vouchd",
+      "number": 567,
+      "title": "[P2][plugin] parsePromptToContract truncates taskTitle with slice(0, 100) before redactSecrets, leaking partial credential prefixes or triggering exit-1 Lean parse errors",
+      "url": "https://github.com/SorriSystems/vouchd/issues/567",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.853379+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#566",
+      "repository": "SorriSystems/vouchd",
+      "number": 566,
+      "title": "[P2][mcp] incomplete fix for #56/#113: MCP verify_reply omits stripProtectedFromIgnored, so unattested edits to forbiddenPaths under ignored prefixes reconcile clean",
+      "url": "https://github.com/SorriSystems/vouchd/issues/566",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.951987+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#565",
+      "repository": "SorriSystems/vouchd",
+      "number": 565,
+      "title": "[P1][mcp] incomplete fix for #248: stale record_test_run returns before emitting secretDetected events, leaving zeroSecretsExposed proved",
+      "url": "https://github.com/SorriSystems/vouchd/issues/565",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.050907+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#563",
+      "repository": "SorriSystems/vouchd",
+      "number": 563,
+      "title": "[P1][plugin] U+2019 smart apostrophes drop or invert prompt-contract negations: don't delete compiles forbidDeletes:false, don't run compiles requiredCommands",
+      "url": "https://github.com/SorriSystems/vouchd/issues/563",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.140140+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#562",
+      "repository": "SorriSystems/vouchd",
+      "number": 562,
+      "title": "[P1][engine] v0.4.4 regression: `minTestsPassed: 0` proves on a test run that executed zero tests (`allSuitesLatestGreen` dropped `passed > 0`)",
+      "url": "https://github.com/SorriSystems/vouchd/issues/562",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.238798+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#222",
+      "repository": "nick-transition/fitapp",
+      "number": 222,
+      "title": "[Bounty Proposal] Keep the athlete calendar subscribed while browsing days and months",
+      "url": "https://github.com/nick-transition/fitapp/issues/222",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.330685+00:00"
+    },
+    {
+      "id": "VlcekM/MeitouClient#2988",
+      "repository": "VlcekM/MeitouClient",
+      "number": 2988,
+      "title": "Feedback: Find & Put in Bed",
+      "url": "https://github.com/VlcekM/MeitouClient/issues/2988",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.429421+00:00"
+    },
+    {
+      "id": "Sour-Dev-Home/metaphor-accessibility#2194",
+      "repository": "Sour-Dev-Home/metaphor-accessibility",
+      "number": 2194,
+      "title": "Oracle: quests and bounties (giver, target place, conditions, rewards)",
+      "url": "https://github.com/Sour-Dev-Home/metaphor-accessibility/issues/2194",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.582202+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#558",
+      "repository": "SorriSystems/vouchd",
+      "number": 558,
+      "title": "[P2][engine] claims-mode JSON output emits unredacted secret markers in chainHead when genesis contains a credential, unlike contract mode",
+      "url": "https://github.com/SorriSystems/vouchd/issues/558",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.681141+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#557",
+      "repository": "SorriSystems/vouchd",
+      "number": 557,
+      "title": "[P2][mcp] incomplete fix for #248: stale record_test_run appends commandRun without resetting turnCompleted, so the unverified event is archived as verified on the next turn",
+      "url": "https://github.com/SorriSystems/vouchd/issues/557",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.778437+00:00"
+    },
+    {
+      "id": "VlcekM/MeitouClient#2987",
+      "repository": "VlcekM/MeitouClient",
+      "number": 2987,
+      "title": "Feedback: Bar in squin can get in but not out",
+      "url": "https://github.com/VlcekM/MeitouClient/issues/2987",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.872396+00:00"
     }
   ],
-  "notice": "A PR is not proof of acceptance or payment.",
-  "generated_at": "2026-12-18T22:13:14.120999+00:00"
+  "history": [
+    {
+      "id": "GX-EXCHANGE/gx-contracts#3",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.703073+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#651",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.801759+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#650",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.895655+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1686",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:13.987546+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#649",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.083205+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1685",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.172498+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1684",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.261727+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#642",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.353185+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#636",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.444213+00:00"
+    },
+    {
+      "id": "jiacai2050/mofish#1674",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.536981+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2414",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:14.624713+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#635",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.719283+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#633",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.804626+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#629",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.896153+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1682",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:14.991889+00:00"
+    },
+    {
+      "id": "its-not-rocket-science/ananke#199",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:15.082063+00:00"
+    },
+    {
+      "id": "VlcekM/MeitouClient#2996",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.154893+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1681",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.274125+00:00"
+    },
+    {
+      "id": "Trac-Systems/tap-protocol-specs#72",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.364271+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#627",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.455354+00:00"
+    },
+    {
+      "id": "Aurorastation/Aurora.3#23858",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.552698+00:00"
+    },
+    {
+      "id": "blixtrade/pumpfun-api#17",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.645712+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#623",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.741925+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#621",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.850136+00:00"
+    },
+    {
+      "id": "InferMatrixLab/InferRSI#1680",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:15.947246+00:00"
+    },
+    {
+      "id": "ZcashCommunityGrants/zcashcommunitygrants#674",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:16.041848+00:00"
+    },
+    {
+      "id": "Fallen-Medic955/UESanJuan#2",
+      "status": "unsafe",
+      "updated_at": "2026-12-19T05:14:16.133289+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#616",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.225855+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#614",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.318286+00:00"
+    },
+    {
+      "id": "Gabriel-Barney/Empire-at-war-Vulkan#2044",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.396190+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#613",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.522357+00:00"
+    },
+    {
+      "id": "its-not-rocket-science/ananke#198",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:16.615065+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#610",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.713210+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#609",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.806816+00:00"
+    },
+    {
+      "id": "its-not-rocket-science/ananke#197",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:16.903563+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#606",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:16.993157+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#600",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.090559+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#598",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.188225+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#585",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.283542+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#580",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.375129+00:00"
+    },
+    {
+      "id": "haoruilee/DeepInfer-Mac#13",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.473847+00:00"
+    },
+    {
+      "id": "haoruilee/DeepInfer-Mac#12",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.566760+00:00"
+    },
+    {
+      "id": "its-not-rocket-science/ananke#196",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.666042+00:00"
+    },
+    {
+      "id": "itoe558/daily-ai-news#192",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.752708+00:00"
+    },
+    {
+      "id": "hyeonseo2/daily-huggingface#330",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.850842+00:00"
+    },
+    {
+      "id": "freedom-winds/BountyScout#1509",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:17.940952+00:00"
+    },
+    {
+      "id": "Trac-Systems/tap-protocol-specs#66",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.039647+00:00"
+    },
+    {
+      "id": "Trac-Systems/tap-protocol-specs#65",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.137894+00:00"
+    },
+    {
+      "id": "its-not-rocket-science/ananke#195",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-19T05:14:18.228957+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#479",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.326290+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#478",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.422755+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#477",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.553847+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#476",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.648114+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#475",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.743951+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#474",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.837936+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#473",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:18.933868+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#472",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.026158+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#471",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.125029+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#470",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.221657+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#469",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.313866+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#468",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.407393+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#467",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.502857+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#466",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.598719+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#465",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.694912+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#464",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.778886+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#463",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.889144+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#462",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:19.984520+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#461",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.080913+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#460",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.178661+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#459",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.271803+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#458",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.368144+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#457",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.460582+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#456",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.554832+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#455",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.653213+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#452",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.754983+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#451",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.851991+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#449",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:20.948168+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#448",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.046558+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#445",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.145523+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#444",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.240084+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#443",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.341600+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#442",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.433721+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#440",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.530732+00:00"
+    },
+    {
+      "id": "Dione-b/caatinga#437",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.623199+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#572",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.717020+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#571",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.813329+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#570",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:21.911491+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#569",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.010229+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#568",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.099304+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#567",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.197078+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#566",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.292609+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#565",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.387962+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#563",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.486554+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#562",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.640811+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#222",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.737719+00:00"
+    },
+    {
+      "id": "VlcekM/MeitouClient#2988",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.832928+00:00"
+    },
+    {
+      "id": "Sour-Dev-Home/metaphor-accessibility#2194",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:22.929610+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#558",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:23.038100+00:00"
+    },
+    {
+      "id": "SorriSystems/vouchd#557",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:23.138995+00:00"
+    },
+    {
+      "id": "VlcekM/MeitouClient#2987",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-19T05:14:23.259286+00:00"
+    }
+  ],
+  "notice": "Une mission détectée n'est pas un revenu. Un Pull Request soumis n'est pas une acceptation. Un paiement est enregistré uniquement après confirmation réelle."
 }
