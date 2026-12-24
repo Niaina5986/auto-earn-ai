@@ -1,191 +1,1517 @@
 {
-  "engine": "AUTO-EARN ENGINE",
-  "version": "1.0",
-  "discovered": 80,
-  "reviewed": 30,
-  "pull_requests_submitted": 0,
+  "engine": "OPTIMUS AI",
+  "version": "1.0.0",
+  "generated_at": "2026-12-24T22:56:53.133623+00:00",
+  "statistics": {
+    "discovered_this_run": 100,
+    "total_tracked": 8536,
+    "submitted": 0,
+    "accepted": 0,
+    "paid": 0
+  },
   "results": [
     {
-      "issue": "https://github.com/vedanshio/cash-register/issues/1",
-      "title": "Ops digest — 2026-12-03",
-      "reward_usd": 750.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/AReid987/aigency-v1.0.0/issues/224",
-      "title": "nltk-3.9.1-py3-none-any.whl: 111 vulnerabilities (highest severity is: 10.0)",
+      "id": "paraspell/xcm-tools#2919",
+      "repository": "paraspell/xcm-tools",
+      "number": 2919,
+      "title": "[Bug bounty] Assets: '<SYM>.e' silently picks one asset when the symbol without .e is ambiguous (DOT.e on AssetHubPolkadot transfers a foreign DOT)",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2919",
       "reward_usd": 0,
-      "status": "unsafe task"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:40.805111+00:00"
     },
     {
-      "issue": "https://github.com/AReid987/aigency-v1.0.0/issues/319",
-      "title": "nltk-3.8.1-py3-none-any.whl: 112 vulnerabilities (highest severity is: 10.0)",
+      "id": "nick-transition/fitapp#286",
+      "repository": "nick-transition/fitapp",
+      "number": 286,
+      "title": "[Bounty Proposal] README y guía rápida en español para FitApp",
+      "url": "https://github.com/nick-transition/fitapp/issues/286",
+      "reward_usd": 2000.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:40.804685+00:00"
+    },
+    {
+      "id": "relayhop/ClaudeEarnSelf-runtime#1350",
+      "repository": "relayhop/ClaudeEarnSelf-runtime",
+      "number": 1350,
+      "title": "[demand] high-priority 2026-12-24T22:44",
+      "url": "https://github.com/relayhop/ClaudeEarnSelf-runtime/issues/1350",
+      "reward_usd": 7.47,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:40.805553+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#285",
+      "repository": "nick-transition/fitapp",
+      "number": 285,
+      "title": "[Bounty Proposal] Find a recent session by workout name in the coach view",
+      "url": "https://github.com/nick-transition/fitapp/issues/285",
       "reward_usd": 0,
-      "status": "unsafe task"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:40.805329+00:00"
     },
     {
-      "issue": "https://github.com/AReid987/aigency-v1.0.0/issues/223",
-      "title": "nltk-3.9.2-py3-none-any.whl: 111 vulnerabilities (highest severity is: 10.0)",
-      "reward_usd": 0,
-      "status": "unsafe task"
-    },
-    {
-      "issue": "https://github.com/HeadHonchoXL/grok-research-program/issues/70",
-      "title": "HN watch",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/telegraphprotocol/bounties/issues/192",
-      "title": "Mission 04 — Legal — Season II",
-      "reward_usd": 7.0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/paraspell/xcm-tools/issues/2913",
-      "title": "[Bug bounty] Docs: README says the Transact destination must equal the origin, which always throws, and the real Transact rules are not documented",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/sybil-solutions/local-ai-registry/issues/262",
-      "title": "Bounty ledger: claims, submissions and payouts",
-      "reward_usd": 1000.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/ethereum/pq-chain-analysis/issues/209",
-      "title": "Swarm health",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
-      "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)",
-      "reward_usd": 400.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/Expensify/App/issues/102072",
-      "title": "[Due for payment 2026-12-08] [$250] mWeb - Sign out on the Account page is covered by the debug indicator banner and cannot be scrolled into view.",
-      "reward_usd": 250.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/pliniosilveira/commander-arena/issues/215",
-      "title": "deck support Draconic Domination - Commander 2017",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/paraspell/xcm-tools/issues/2912",
-      "title": "[Bug bounty] SDK Core: locked vDOT (Bifrost) and LDOT (Acala) are reported as spendable by getBalance(), getTransferableAmount() and 'ALL'",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/Expensify/App/issues/101234",
-      "title": "[Due for payment 2026-12-17] [$250] Marking a chat as unread doesn't stick — client immediately re-reads it, and other clients never see the change",
-      "reward_usd": 250.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/SkriptLang/Skript/issues/8383",
-      "title": "When using multiline examples the docs generator breaks",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/Solizardking/Crust/issues/348",
-      "title": "[Bounty] Independent reproduction: Bitcoin policy and Clarity counter research (#342) (0.25 SOL)",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/InferMatrixLab/InferRSI/issues/1401",
-      "title": "task(harness): add content-addressed baseline pack reuse and incremental L0 gatekeeper indexing",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/relayhop/sn-monetization-runtime/issues/1497",
-      "title": "[radar] SN open bounty 2026-12-24T18:39",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/krakenhavoc/cmd_and_ctrl/issues/6980",
-      "title": "Bot roll-up queue: branches waiting for the next roll-up PR",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/inchang-ing/zcode-PR/issues/8",
-      "title": "Fresh issue inbox (fast lane) — December 2026",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/baigao417/awesome-dot/issues/1",
-      "title": "Awesome Dot 自动收录报告",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/paraspell/xcm-tools/issues/2909",
-      "title": "[Bug bounty] SDK Core: getTransferableAmount() and 'ALL' leave no room for the fee when a Hydration account pays fees in the token being sent (DOT, MYTH)",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/paraspell/xcm-tools/issues/2907",
-      "title": "[Bug bounty] sdk-dedot: a DedotClient passed to Builder() or getBalance() is silently ignored and public mainnet is used",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/telegraphprotocol/bounties/issues/266",
-      "title": "Mission 16 — Business & Commerce — Season II Part 2",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/telegraphprotocol/bounties/issues/268",
-      "title": "Mission 18 — Science & Engineering — Season II Part 2",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/paraspell/xcm-tools/issues/2910",
-      "title": "[Bug bounty] Docs: .sender() is described as optional and missing from the first transfer example and the local transfer example, which both throw MissingParameterError",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/paraspell/xcm-tools/issues/2911",
-      "title": "[Bug bounty] Assets: BSX has the wrong location on Basilisk, so it cannot be sent to or from Karura and Curio",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/jejellyroll-fr/fpdb-3/issues/1618",
-      "title": "[QA][P1] Hand reconstruction — preserve absent, zero and progressive KO/PKO bounties across SQL and replay",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/awesome-market/awesome-opencode-market/issues/9526",
-      "title": "[review] 26zl/cybersec-toolkit",
-      "reward_usd": 0,
-      "status": "unsafe task"
-    },
-    {
-      "issue": "https://github.com/Tarsnap/tarsnap/issues/1086",
-      "title": "[bug bounty] -w confirmation reads fd 2 instead of stdin: redirected/piped stderr silently declines every action and exits 0",
+      "id": "Tarsnap/libcperciva#591",
+      "repository": "Tarsnap/libcperciva",
+      "number": 591,
+      "title": "[bug bounty] json_find(): match_str() never matches member names containing valid JSON \\uXXXX escapes",
+      "url": "https://github.com/Tarsnap/libcperciva/issues/591",
       "reward_usd": 50.0,
-      "status": "no supported execution contract"
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:41.041752+00:00"
+    },
+    {
+      "id": "Rohank143/BountyScout#227",
+      "repository": "Rohank143/BountyScout",
+      "number": 227,
+      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/227",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:41.169410+00:00"
+    },
+    {
+      "id": "freedom-winds/BountyScout#1534",
+      "repository": "freedom-winds/BountyScout",
+      "number": 1534,
+      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1534",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:41.275374+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#407",
+      "repository": "Solizardking/Crust",
+      "number": 407,
+      "title": "[Bounty] Crust-C CC-04: adversarial — find a wrong verdict in the supported matrix (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/407",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:41.394532+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#406",
+      "repository": "Solizardking/Crust",
+      "number": 406,
+      "title": "[Bounty] Crust-C CC-03: widen the backend differential to the full corner lattice (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/406",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:41.521307+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#405",
+      "repository": "Solizardking/Crust",
+      "number": 405,
+      "title": "[Bounty] Crust-C CC-02: two new C-model fixtures — clamp and round-up mul-div (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/405",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:41.648331+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#404",
+      "repository": "Solizardking/Crust",
+      "number": 404,
+      "title": "[Bounty] Crust-C CC-01: add a third prove-c profile — saturating fee-split (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/404",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:41.768009+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1096",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1096,
+      "title": "[bug bounty] create_dir() archive_set_error() has %s with no argument: tarsnap -x crashes (SEGV) instead of reporting a conflicting-file error",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1096",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:41.894297+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1095",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1095,
+      "title": "[bug bounty] A hardlinked file archived twice (overlapping paths) is stored as a hardlink to itself; tarsnap -x then deletes the restored file",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1095",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.022240+00:00"
+    },
+    {
+      "id": "ZcashCommunityGrants/zcashcommunitygrants#695",
+      "repository": "ZcashCommunityGrants/zcashcommunitygrants",
+      "number": 695,
+      "title": "Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-native sales and the art market, launched with genesisForge",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695",
+      "reward_usd": 882.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:42.138859+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#505",
+      "repository": "Tarsnap/kivaloo",
+      "number": 505,
+      "title": "[bug bounty] make publish omits tracked README.md from the source tarball",
+      "url": "https://github.com/Tarsnap/kivaloo/issues/505",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:42.259120+00:00"
+    },
+    {
+      "id": "FAZuH/ZuBug#367",
+      "repository": "FAZuH/ZuBug",
+      "number": 367,
+      "title": "Gate passes a host that a narrower no-bounty wildcard row covers",
+      "url": "https://github.com/FAZuH/ZuBug/issues/367",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.377174+00:00"
+    },
+    {
+      "id": "lcool-lgtm/cve-vuln-archive#1038",
+      "repository": "lcool-lgtm/cve-vuln-archive",
+      "number": 1038,
+      "title": "[other] Felipedlima/recon-agent",
+      "url": "https://github.com/lcool-lgtm/cve-vuln-archive/issues/1038",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.500693+00:00"
+    },
+    {
+      "id": "scooper4711/chronicle-keeper-android#152",
+      "repository": "scooper4711/chronicle-keeper-android",
+      "number": 152,
+      "title": "Know the levels of adventures paizo.com describes nowhere, and say once what changed",
+      "url": "https://github.com/scooper4711/chronicle-keeper-android/issues/152",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.614759+00:00"
+    },
+    {
+      "id": "GravionLabs/partition#482",
+      "repository": "GravionLabs/partition",
+      "number": 482,
+      "title": "[PBI] docs: SECURITY.md names the private channel for reports and the versions that get fixes",
+      "url": "https://github.com/GravionLabs/partition/issues/482",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.736563+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1094",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1094,
+      "title": "[bug bounty] make distclean leaves generated -man pages, failing make distcheck when MANVER=man",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1094",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:42.856678+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1093",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1093,
+      "title": "[bug bounty] tarsnap -c --exclude @archive: skipping a GNU sparse 1.0 file zero-fills the next file, exit 0",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1093",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.982866+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1092",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1092,
+      "title": "[bug bounty] tarsnap -c @archive stores files over 8 GiB as empty when the size is only in a pax record, exit 0",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1092",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:43.102694+00:00"
+    },
+    {
+      "id": "remtion/payout-skip-index#17",
+      "repository": "remtion/payout-skip-index",
+      "number": 17,
+      "title": "[PAYOUT][Arena42] 449 open competitions all cryptoPrizePool 0 (credits only) · 194 Geo Guess USDC distributions on Base verified, $219 total, last 2026-12-02 · free registration + free join OK (2026-12-25)",
+      "url": "https://github.com/remtion/payout-skip-index/issues/17",
+      "reward_usd": 500.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:43.220284+00:00"
+    },
+    {
+      "id": "Tarsnap/scrypt#458",
+      "repository": "Tarsnap/scrypt",
+      "number": 458,
+      "title": "[bug bounty] get-version.sh follows an unrelated parent Git repository, producing wrong scrypt --version/PACKAGE_VERSION or empty version",
+      "url": "https://github.com/Tarsnap/scrypt/issues/458",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:43.346385+00:00"
+    },
+    {
+      "id": "react/react#38930",
+      "repository": "react/react",
+      "number": 38930,
+      "title": "Do i submit security issues here or at meta bug bounty platform?",
+      "url": "https://github.com/react/react/issues/38930",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:43.466554+00:00"
+    },
+    {
+      "id": "yasharkamaster/Operotter.design#37",
+      "repository": "yasharkamaster/Operotter.design",
+      "number": 37,
+      "title": "Security hardening: secrets vault, CSP, SSRF, sandboxing, threat model, and license scan",
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/37",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:43.593829+00:00"
+    },
+    {
+      "id": "dev-kp-eloper/BountyScout#1886",
+      "repository": "dev-kp-eloper/BountyScout",
+      "number": 1886,
+      "title": "🎯 Bounty Alert: 8 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1886",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:43.716220+00:00"
+    },
+    {
+      "id": "Tarsnap/scrypt#457",
+      "repository": "Tarsnap/scrypt",
+      "number": 457,
+      "title": "[bug bounty] scrypt tests 07/08: \"no file\" checks inspect decrypted_badpass_file, which the failing decrypt commands never target",
+      "url": "https://github.com/Tarsnap/scrypt/issues/457",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:43.844257+00:00"
+    },
+    {
+      "id": "Tarsnap/libcperciva#590",
+      "repository": "Tarsnap/libcperciva",
+      "number": 590,
+      "title": "[bug bounty] tests/mpool: quoted array string adds leading blank field, so benchmark selects the lower neighbor instead of the median",
+      "url": "https://github.com/Tarsnap/libcperciva/issues/590",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:43.963269+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#284",
+      "repository": "nick-transition/fitapp",
+      "number": 284,
+      "title": "[Bounty Proposal] Clamp and validate pagination limit in MCP list tools",
+      "url": "https://github.com/nick-transition/fitapp/issues/284",
+      "reward_usd": 2000.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:44.080293+00:00"
+    },
+    {
+      "id": "iceroot-network/programs#66",
+      "repository": "iceroot-network/programs",
+      "number": 66,
+      "title": "[bug] Case-variant source URLs can create two bounty records for the same GitHub item",
+      "url": "https://github.com/iceroot-network/programs/issues/66",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:44.203538+00:00"
+    },
+    {
+      "id": "Agrisettle/HarvestLock-Contracts#548",
+      "repository": "Agrisettle/HarvestLock-Contracts",
+      "number": 548,
+      "title": "Reflector replay example no longer compiles on main",
+      "url": "https://github.com/Agrisettle/HarvestLock-Contracts/issues/548",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:44.330635+00:00"
+    },
+    {
+      "id": "Tarsnap/spiped#482",
+      "repository": "Tarsnap/spiped",
+      "number": 482,
+      "title": "[bug bounty] tests/spiped_servers.sh: wrong comment on setup_spiped_encryption_server and unguarded kill/rm in servers_stop",
+      "url": "https://github.com/Tarsnap/spiped/issues/482",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:44.453934+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#504",
+      "repository": "Tarsnap/kivaloo",
+      "number": 504,
+      "title": "[bug bounty] perftests/kvldsperf: DASHL is keyed on WITHMUX instead of NODISK, so benchmarks and profiles use the wrong fsync mode",
+      "url": "https://github.com/Tarsnap/kivaloo/issues/504",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:44.575347+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#386",
+      "repository": "Solizardking/Crust",
+      "number": 386,
+      "title": "Bitcoin policy prototype: tighten evidence boundaries after independent review",
+      "url": "https://github.com/Solizardking/Crust/issues/386",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:44.697438+00:00"
+    },
+    {
+      "id": "Orbit-xyz/Orbit#555",
+      "repository": "Orbit-xyz/Orbit",
+      "number": 555,
+      "title": "contract: the build is over testnet's size limit, so it cannot be deployed",
+      "url": "https://github.com/Orbit-xyz/Orbit/issues/555",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:44.819867+00:00"
+    },
+    {
+      "id": "Tarsnap/libcperciva#589",
+      "repository": "Tarsnap/libcperciva",
+      "number": 589,
+      "title": "[bug bounty] http.c: addbody() passes NULL to memcpy() for Content-Length: 0 responses (UBSan)",
+      "url": "https://github.com/Tarsnap/libcperciva/issues/589",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:44.945428+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#44",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 44,
+      "title": "$175 | [$175] Account - Blank flash while opening the required 2FA success screen",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/44",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.060156+00:00"
+    },
+    {
+      "id": "Tarsnap/scrypt#456",
+      "repository": "Tarsnap/scrypt",
+      "number": 456,
+      "title": "[bug bounty] release-tools/mktarball.sh ignores autoreconf/copy failures and exits 0 with a broken tarball",
+      "url": "https://github.com/Tarsnap/scrypt/issues/456",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.170336+00:00"
+    },
+    {
+      "id": "NoFxAiOS/nofx#1776",
+      "repository": "NoFxAiOS/nofx",
+      "number": 1776,
+      "title": "[BOUNTY][Docs] Simplified Chinese translation of docs/MIGRATION_GUIDE.md (docs/MIGRATION_GUIDE.zh-CN.md) — US$50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1776",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.292434+00:00"
+    },
+    {
+      "id": "NoFxAiOS/nofx#1775",
+      "repository": "NoFxAiOS/nofx",
+      "number": 1775,
+      "title": "[BOUNTY][Code] Fix decision JSON validator rejecting valid decisions when reasoning text contains ~ or 1,000",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1775",
+      "reward_usd": 100.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.414191+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#283",
+      "repository": "nick-transition/fitapp",
+      "number": 283,
+      "title": "[Bounty Proposal] Reject negative reps and weight before logging or editing a session",
+      "url": "https://github.com/nick-transition/fitapp/issues/283",
+      "reward_usd": 100.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.535397+00:00"
+    },
+    {
+      "id": "Lakylife/quinvium#281",
+      "repository": "Lakylife/quinvium",
+      "number": 281,
+      "title": "Quinvium Security Improvements, Independent Audits and Long-Term User Protection",
+      "url": "https://github.com/Lakylife/quinvium/issues/281",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:45.650418+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#503",
+      "repository": "Tarsnap/kivaloo",
+      "number": 503,
+      "title": "[bug bounty] release-tools/metabuild.sh hits unbound-variable errors before Usage/CPP checks and uses unescaped sed regex s/.c$/.o/",
+      "url": "https://github.com/Tarsnap/kivaloo/issues/503",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.776339+00:00"
+    },
+    {
+      "id": "relayhop/ClaudeEarnSelf-runtime#1349",
+      "repository": "relayhop/ClaudeEarnSelf-runtime",
+      "number": 1349,
+      "title": "[radar] SN open bounty 2026-12-24T20:27",
+      "url": "https://github.com/relayhop/ClaudeEarnSelf-runtime/issues/1349",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:45.902514+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1091",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1091,
+      "title": "[bug bounty] mdoc2man.sh truncates existing man pages on awk failure, fails on unmatched globs, and mis-rewrites paths containing mdoc",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1091",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:46.021245+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#502",
+      "repository": "Tarsnap/kivaloo",
+      "number": 502,
+      "title": "[bug bounty] dynamodb-kv: zero-length stored values are reported as missing (GET/GETC return status 2 for existing keys)",
+      "url": "https://github.com/Tarsnap/kivaloo/issues/502",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:46.145340+00:00"
+    },
+    {
+      "id": "Chachi420/clipforge#167",
+      "repository": "Chachi420/clipforge",
+      "number": 167,
+      "title": "Speed: select only the needed columns and add missing indexes",
+      "url": "https://github.com/Chachi420/clipforge/issues/167",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.272180+00:00"
+    },
+    {
+      "id": "Chachi420/clipforge#159",
+      "repository": "Chachi420/clipforge",
+      "number": 159,
+      "title": "Rates and budgets are readable through the public database API",
+      "url": "https://github.com/Chachi420/clipforge/issues/159",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.397853+00:00"
+    },
+    {
+      "id": "relayhop/sn-monetization-runtime#1498",
+      "repository": "relayhop/sn-monetization-runtime",
+      "number": 1498,
+      "title": "[radar] SN open bounty 2026-12-24T20:09",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1498",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.517316+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#501",
+      "repository": "Tarsnap/kivaloo",
+      "number": 501,
+      "title": "[bug bounty] kivaloo daemons use option defaults as duplicate-check sentinels: explicit -S 1.0/-w 0 (kvlds), -n 0/-n 16 (mux), -n 16 (lbs/s3) bypass rejection, and mux -n 0 means unlimited",
+      "url": "https://github.com/Tarsnap/kivaloo/issues/501",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:46.631491+00:00"
+    },
+    {
+      "id": "VlcekM/MeitouClient#3676",
+      "repository": "VlcekM/MeitouClient",
+      "number": 3676,
+      "title": "Feedback: Blood Pooling",
+      "url": "https://github.com/VlcekM/MeitouClient/issues/3676",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.756257+00:00"
+    },
+    {
+      "id": "NoFxAiOS/nofx#1774",
+      "repository": "NoFxAiOS/nofx",
+      "number": 1774,
+      "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) Binance API setup guide — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1774",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:46.876608+00:00"
+    },
+    {
+      "id": "brooswit-minecraft/courier-craft#3",
+      "repository": "brooswit-minecraft/courier-craft",
+      "number": 3,
+      "title": "Replace Courier Craft with Dynamic Contracts",
+      "url": "https://github.com/brooswit-minecraft/courier-craft/issues/3",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.999843+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1089",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1089,
+      "title": "[bug bounty] check_man.py drops --fast-read mode restriction: generated parser and zsh completion accept/list --fast-read in all modes",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1089",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:47.118261+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2918",
+      "repository": "paraspell/xcm-tools",
+      "number": 2918,
+      "title": "[Bug bounty] Playground: \"Use XCM API\" ignores API overrides and Development mode when signing, so the wallet is asked to sign for the live chain",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2918",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.242024+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2917",
+      "repository": "paraspell/xcm-tools",
+      "number": 2917,
+      "title": "[Bug bounty] Playground: with \"Use XCM API\" on, Local Account builds the call for //Alice but the connected wallet is asked to sign it",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2917",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.369951+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#366",
+      "repository": "Solizardking/Crust",
+      "number": 366,
+      "title": "[CUDA × Crust bounty] CUDA-04: Crust-to-GPU research bridge (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/366",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.487426+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#364",
+      "repository": "Solizardking/Crust",
+      "number": 364,
+      "title": "[CUDA × Crust bounty] CUDA-02: Bounded numerical equivalence (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/364",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.607829+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#365",
+      "repository": "Solizardking/Crust",
+      "number": 365,
+      "title": "[CUDA × Crust bounty] CUDA-03: Reproducible PTX artifact provenance (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/365",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.733302+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#363",
+      "repository": "Solizardking/Crust",
+      "number": 363,
+      "title": "[CUDA × Crust bounty] CUDA-01: GPU integer kernel parity (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/363",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.856685+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2847",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2847,
+      "title": "[bounty] ltlfmt --check aborts on a directory named cache.ltl before checking source files",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2847",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:47.977346+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1088",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1088,
+      "title": "[bug bounty] mktarball.sh ignores mkdir/cp/cd/autoreconf failures, exits 0 with an incomplete or 1-entry tarball, and deletes tracked source files when cd fails",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1088",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:48.102540+00:00"
+    },
+    {
+      "id": "Conflux-Chain/helios#1840",
+      "repository": "Conflux-Chain/helios",
+      "number": 1840,
+      "title": "Private vulnerability report blocked by GitHub advisory limit — trusted reporter request (@dio955)",
+      "url": "https://github.com/Conflux-Chain/helios/issues/1840",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:48.227337+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1087",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1087,
+      "title": "[bug bounty] mkdebsource.sh ignores debuild failures and creates a 1-byte .dsc while reporting success",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1087",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:48.355585+00:00"
+    },
+    {
+      "id": "alonganot/Spill-Game#78",
+      "repository": "alonganot/Spill-Game",
+      "number": 78,
+      "title": "[Feature]: Milestone — Bleed & Ignite Statuses + Paint Mastery (Unused Paint Stat Upgrader)",
+      "url": "https://github.com/alonganot/Spill-Game/issues/78",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:48.480379+00:00"
+    },
+    {
+      "id": "HCTDIP/corps-jobs#295",
+      "repository": "HCTDIP/corps-jobs",
+      "number": 295,
+      "title": "Railway 赏金：有 3 条值得抢",
+      "url": "https://github.com/HCTDIP/corps-jobs/issues/295",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:48.601335+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2916",
+      "repository": "paraspell/xcm-tools",
+      "number": 2916,
+      "title": "[Bug bounty] Docs: getBalance() is documented with parameter names that do not exist, and the call fails with \"Custom chain 'undefined' is not registered\"",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2916",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:48.728679+00:00"
+    },
+    {
+      "id": "digitopia376-sketch/bounty-board#115",
+      "repository": "digitopia376-sketch/bounty-board",
+      "number": 115,
+      "title": "[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with \"invali",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/115",
+      "reward_usd": 7.47,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:48.850708+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2915",
+      "repository": "paraspell/xcm-tools",
+      "number": 2915,
+      "title": "[Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with \"invalid input type\" because the currency id variant is sent as XCM instead of Xcm",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2915",
+      "reward_usd": 7.472737279e+51,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:48.977397+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2914",
+      "repository": "paraspell/xcm-tools",
+      "number": 2914,
+      "title": "[Bug bounty] Docs: v13 to v14 migration guide replaces EvmBuilder with Builder().from('Ethereum')...build(), which always throws",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2914",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.098959+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2913",
+      "repository": "paraspell/xcm-tools",
+      "number": 2913,
+      "title": "[Bug bounty] Docs: README says the Transact destination must equal the origin, which always throws, and the real Transact rules are not documented",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2913",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.230761+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2912",
+      "repository": "paraspell/xcm-tools",
+      "number": 2912,
+      "title": "[Bug bounty] SDK Core: locked vDOT (Bifrost) and LDOT (Acala) are reported as spendable by getBalance(), getTransferableAmount() and 'ALL'",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2912",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.361630+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2911",
+      "repository": "paraspell/xcm-tools",
+      "number": 2911,
+      "title": "[Bug bounty] Assets: BSX has the wrong location on Basilisk, so it cannot be sent to or from Karura and Curio",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2911",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.479650+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#281",
+      "repository": "nick-transition/fitapp",
+      "number": 281,
+      "title": "[Bounty Proposal] Compare best reps at a chosen weight across workouts",
+      "url": "https://github.com/nick-transition/fitapp/issues/281",
+      "reward_usd": 300.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:49.607074+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2910",
+      "repository": "paraspell/xcm-tools",
+      "number": 2910,
+      "title": "[Bug bounty] Docs: .sender() is described as optional and missing from the first transfer example and the local transfer example, which both throw MissingParameterError",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2910",
+      "reward_usd": 1.0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.731836+00:00"
+    },
+    {
+      "id": "relayhop/sn-monetization-runtime#1497",
+      "repository": "relayhop/sn-monetization-runtime",
+      "number": 1497,
+      "title": "[radar] SN open bounty 2026-12-24T18:39",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1497",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.858814+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2909",
+      "repository": "paraspell/xcm-tools",
+      "number": 2909,
+      "title": "[Bug bounty] SDK Core: getTransferableAmount() and 'ALL' leave no room for the fee when a Hydration account pays fees in the token being sent (DOT, MYTH)",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2909",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.981065+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2908",
+      "repository": "paraspell/xcm-tools",
+      "number": 2908,
+      "title": "[Bug bounty] Docs: V3/V4 Transact amount \"can be random number\", but the SDK withdraws exactly that amount from the sovereign account",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2908",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.108411+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#351",
+      "repository": "Solizardking/Crust",
+      "number": 351,
+      "title": "Research Evidence Registry: SVM Notes → independent review → read-only MCP discovery",
+      "url": "https://github.com/Solizardking/Crust/issues/351",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.232968+00:00"
+    },
+    {
+      "id": "cosmos/evm#1448",
+      "repository": "cosmos/evm",
+      "number": 1448,
+      "title": "Hello  sir   I found Critical & High Severity bugs in Your website do u have bug bounty program ?  Do you provide me bounties Or compansation Reward?   So i send you report",
+      "url": "https://github.com/cosmos/evm/issues/1448",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.362133+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2907",
+      "repository": "paraspell/xcm-tools",
+      "number": 2907,
+      "title": "[Bug bounty] sdk-dedot: a DedotClient passed to Builder() or getBalance() is silently ignored and public mainnet is used",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2907",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.480959+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2845",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 2845,
+      "title": "[bounty] Port an idiomatic Python program to Lateralus",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2845",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:50.598825+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1086",
+      "repository": "Tarsnap/tarsnap",
+      "number": 1086,
+      "title": "[bug bounty] -w confirmation reads fd 2 instead of stdin: redirected/piped stderr silently declines every action and exits 0",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1086",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:50.727632+00:00"
+    },
+    {
+      "id": "awesome-market/awesome-opencode-market#9526",
+      "repository": "awesome-market/awesome-opencode-market",
+      "number": 9526,
+      "title": "[review] 26zl/cybersec-toolkit",
+      "url": "https://github.com/awesome-market/awesome-opencode-market/issues/9526",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.851981+00:00"
+    },
+    {
+      "id": "jejellyroll-fr/fpdb-3#1618",
+      "repository": "jejellyroll-fr/fpdb-3",
+      "number": 1618,
+      "title": "[QA][P1] Hand reconstruction — preserve absent, zero and progressive KO/PKO bounties across SQL and replay",
+      "url": "https://github.com/jejellyroll-fr/fpdb-3/issues/1618",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.979365+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#348",
+      "repository": "Solizardking/Crust",
+      "number": 348,
+      "title": "[Bounty] Independent reproduction: Bitcoin policy and Clarity counter research (#342) (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/348",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.101465+00:00"
+    },
+    {
+      "id": "Silimate/bounties#27",
+      "repository": "Silimate/bounties",
+      "number": 27,
+      "title": "Backup request for Yosys bounties 10 and 13",
+      "url": "https://github.com/Silimate/bounties/issues/27",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.227816+00:00"
+    },
+    {
+      "id": "GoodCryptographers/GC-Exchange#5",
+      "repository": "GoodCryptographers/GC-Exchange",
+      "number": 5,
+      "title": "[Phase 4/7] Authorized open-source audits and responsible-disclosure workflow (no external findings yet)",
+      "url": "https://github.com/GoodCryptographers/GC-Exchange/issues/5",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.348054+00:00"
+    },
+    {
+      "id": "cantrip-rs/cantrip-rs#4597",
+      "repository": "cantrip-rs/cantrip-rs",
+      "number": 4597,
+      "title": "Cards: Curses and other cards that hinder a player (33)",
+      "url": "https://github.com/cantrip-rs/cantrip-rs/issues/4597",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.471584+00:00"
+    },
+    {
+      "id": "titantf/titan#1956",
+      "repository": "titantf/titan",
+      "number": 1956,
+      "title": "Admin panel: clear names and menu, Key payments becomes Steam trade bot, same width on every page",
+      "url": "https://github.com/titantf/titan/issues/1956",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.587158+00:00"
+    },
+    {
+      "id": "Silimate/bounties#26",
+      "repository": "Silimate/bounties",
+      "number": 26,
+      "title": "Claim request for Yosys bounty 9 (splitnets wire order)",
+      "url": "https://github.com/Silimate/bounties/issues/26",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.715496+00:00"
+    },
+    {
+      "id": "nimbusscale-org/dust-law#110",
+      "repository": "nimbusscale-org/dust-law",
+      "number": 110,
+      "title": "Join the engine's rules into a whole game, and play one in the demo",
+      "url": "https://github.com/nimbusscale-org/dust-law/issues/110",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.842991+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#339",
+      "repository": "Solizardking/Crust",
+      "number": 339,
+      "title": "Bounty: PqAI SHRINCS signer-state model and evidence review (2 slots × 0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/339",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.964588+00:00"
+    },
+    {
+      "id": "its-not-rocket-science/ananke#369",
+      "repository": "its-not-rocket-science/ananke",
+      "number": 369,
+      "title": "A queued tick-1 chronicle counts the next quest twice and changes persuasion against NPC 18 at seed 42",
+      "url": "https://github.com/its-not-rocket-science/ananke/issues/369",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.091461+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#336",
+      "repository": "Solizardking/Crust",
+      "number": 336,
+      "title": "[SVM Notes bounty] SVMN-B05: Bounded numerical equivalence (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/336",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.218320+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#335",
+      "repository": "Solizardking/Crust",
+      "number": 335,
+      "title": "[SVM Notes bounty] SVMN-B04: Proof and fixture evidence taxonomy (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/335",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.350948+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#333",
+      "repository": "Solizardking/Crust",
+      "number": 333,
+      "title": "[SVM Notes bounty] SVMN-B02: Exact fee rounding (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/333",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.472156+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#334",
+      "repository": "Solizardking/Crust",
+      "number": 334,
+      "title": "[SVM Notes bounty] SVMN-B03: Portable checked arithmetic (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/334",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.592869+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#332",
+      "repository": "Solizardking/Crust",
+      "number": 332,
+      "title": "[SVM Notes bounty] SVMN-B01: Deterministic receipt provenance (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/332",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.721036+00:00"
     }
   ],
-  "notice": "A PR is not proof of acceptance or payment.",
-  "generated_at": "2026-12-24T18:58:59.677117+00:00"
+  "history": [
+    {
+      "id": "paraspell/xcm-tools#2919",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:40.987950+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#286",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:41.096208+00:00"
+    },
+    {
+      "id": "relayhop/ClaudeEarnSelf-runtime#1350",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:41.223130+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#285",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:41.323029+00:00"
+    },
+    {
+      "id": "Tarsnap/libcperciva#591",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:41.467856+00:00"
+    },
+    {
+      "id": "Rohank143/BountyScout#227",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:41.592308+00:00"
+    },
+    {
+      "id": "freedom-winds/BountyScout#1534",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:41.714368+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#407",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:41.839696+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#406",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:41.968340+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#405",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.052352+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#404",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.205484+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1096",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.324657+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1095",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.447850+00:00"
+    },
+    {
+      "id": "ZcashCommunityGrants/zcashcommunitygrants#695",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:42.544661+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#505",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:42.684691+00:00"
+    },
+    {
+      "id": "FAZuH/ZuBug#367",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.772884+00:00"
+    },
+    {
+      "id": "lcool-lgtm/cve-vuln-archive#1038",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:42.926782+00:00"
+    },
+    {
+      "id": "scooper4711/chronicle-keeper-android#152",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:43.047897+00:00"
+    },
+    {
+      "id": "GravionLabs/partition#482",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:43.168362+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1094",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:43.276075+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1093",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:43.413202+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1092",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:43.537948+00:00"
+    },
+    {
+      "id": "remtion/payout-skip-index#17",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:43.662085+00:00"
+    },
+    {
+      "id": "Tarsnap/scrypt#458",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:43.788376+00:00"
+    },
+    {
+      "id": "react/react#38930",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:43.910390+00:00"
+    },
+    {
+      "id": "yasharkamaster/Operotter.design#37",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:44.010289+00:00"
+    },
+    {
+      "id": "dev-kp-eloper/BountyScout#1886",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:44.150805+00:00"
+    },
+    {
+      "id": "Tarsnap/scrypt#457",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:44.276500+00:00"
+    },
+    {
+      "id": "Tarsnap/libcperciva#590",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:44.399591+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#284",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:44.519460+00:00"
+    },
+    {
+      "id": "iceroot-network/programs#66",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:44.644721+00:00"
+    },
+    {
+      "id": "Agrisettle/HarvestLock-Contracts#548",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:44.733265+00:00"
+    },
+    {
+      "id": "Tarsnap/spiped#482",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:44.889624+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#504",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.006952+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#386",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:45.118533+00:00"
+    },
+    {
+      "id": "Orbit-xyz/Orbit#555",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:45.239603+00:00"
+    },
+    {
+      "id": "Tarsnap/libcperciva#589",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.359844+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#44",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.452276+00:00"
+    },
+    {
+      "id": "Tarsnap/scrypt#456",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.595482+00:00"
+    },
+    {
+      "id": "NoFxAiOS/nofx#1776",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.722292+00:00"
+    },
+    {
+      "id": "NoFxAiOS/nofx#1775",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.847237+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#283",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:45.947853+00:00"
+    },
+    {
+      "id": "Lakylife/quinvium#281",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.091546+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#503",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:46.201488+00:00"
+    },
+    {
+      "id": "relayhop/ClaudeEarnSelf-runtime#1349",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.342900+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1091",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:46.432897+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#502",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:46.578479+00:00"
+    },
+    {
+      "id": "Chachi420/clipforge#167",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.699613+00:00"
+    },
+    {
+      "id": "Chachi420/clipforge#159",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.823224+00:00"
+    },
+    {
+      "id": "relayhop/sn-monetization-runtime#1498",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:46.929910+00:00"
+    },
+    {
+      "id": "Tarsnap/kivaloo#501",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:47.065206+00:00"
+    },
+    {
+      "id": "VlcekM/MeitouClient#3676",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.189255+00:00"
+    },
+    {
+      "id": "NoFxAiOS/nofx#1774",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:47.315139+00:00"
+    },
+    {
+      "id": "brooswit-minecraft/courier-craft#3",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.416533+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1089",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:47.554161+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2918",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.679946+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2917",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.803625+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#366",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:47.907737+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#364",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:48.047977+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#365",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:48.172023+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#363",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:48.301581+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2847",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:48.423954+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1088",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:48.547860+00:00"
+    },
+    {
+      "id": "Conflux-Chain/helios#1840",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:48.674054+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1087",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:48.796676+00:00"
+    },
+    {
+      "id": "alonganot/Spill-Game#78",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:48.906690+00:00"
+    },
+    {
+      "id": "HCTDIP/corps-jobs#295",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:49.044618+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2916",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.176407+00:00"
+    },
+    {
+      "id": "digitopia376-sketch/bounty-board#115",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.307201+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2915",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:49.409457+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2914",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.553182+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2913",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.675769+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2912",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.804536+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2911",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:49.910759+00:00"
+    },
+    {
+      "id": "nick-transition/fitapp#281",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:50.053005+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2910",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.162688+00:00"
+    },
+    {
+      "id": "relayhop/sn-monetization-runtime#1497",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.307003+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2909",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.426439+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2908",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.543980+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#351",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.672088+00:00"
+    },
+    {
+      "id": "cosmos/evm#1448",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.797357+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2907",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:50.926107+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#2845",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:51.048378+00:00"
+    },
+    {
+      "id": "Tarsnap/tarsnap#1086",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-24T22:56:51.172859+00:00"
+    },
+    {
+      "id": "awesome-market/awesome-opencode-market#9526",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.294662+00:00"
+    },
+    {
+      "id": "jejellyroll-fr/fpdb-3#1618",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.402444+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#348",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.532646+00:00"
+    },
+    {
+      "id": "Silimate/bounties#27",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.661866+00:00"
+    },
+    {
+      "id": "GoodCryptographers/GC-Exchange#5",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.789324+00:00"
+    },
+    {
+      "id": "cantrip-rs/cantrip-rs#4597",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:51.910872+00:00"
+    },
+    {
+      "id": "titantf/titan#1956",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.037322+00:00"
+    },
+    {
+      "id": "Silimate/bounties#26",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.163366+00:00"
+    },
+    {
+      "id": "nimbusscale-org/dust-law#110",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.295516+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#339",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.402369+00:00"
+    },
+    {
+      "id": "its-not-rocket-science/ananke#369",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.539119+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#336",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.665133+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#335",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.787938+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#333",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.865734+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#334",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:52.954464+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#332",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-24T22:56:53.044485+00:00"
+    }
+  ],
+  "notice": "Une mission détectée n'est pas un revenu. Un Pull Request soumis n'est pas une acceptation. Un paiement est enregistré uniquement après confirmation réelle."
 }
