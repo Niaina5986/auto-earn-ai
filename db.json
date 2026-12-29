@@ -1,191 +1,1518 @@
 {
-  "engine": "AUTO-EARN ENGINE",
-  "version": "1.0",
-  "discovered": 84,
-  "reviewed": 30,
-  "pull_requests_submitted": 0,
+  "engine": "OPTIMUS AI",
+  "version": "1.0.0",
+  "generated_at": "2026-12-29T19:59:03.853883+00:00",
+  "statistics": {
+    "discovered_this_run": 100,
+    "total_tracked": 9836,
+    "submitted": 0,
+    "accepted": 0,
+    "paid": 0
+  },
   "results": [
     {
-      "issue": "https://github.com/ethereum/pq-chain-analysis/issues/209",
-      "title": "Swarm health",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "id": "urllib3/urllib3#5537",
+      "repository": "urllib3/urllib3",
+      "number": 5537,
+      "title": "[Bounty Proposal $200] Cookbook: mTLS client-certificate requests with a private CA, tested against a local TLS server",
+      "url": "https://github.com/urllib3/urllib3/issues/5537",
+      "reward_usd": 300.0,
+      "status": "unsafe",
+      "updated_at": "2026-12-29T19:58:43.276683+00:00",
+      "message": "Mission écartée : contenu à risque (private key)."
     },
     {
-      "issue": "https://github.com/fastify/fastify/issues/7519",
-      "title": "[Docs + bounty request] Serverless guide: expand the Vercel section with zero-config deploy steps — $100",
-      "reward_usd": 100.0,
-      "status": "no supported execution contract"
+      "id": "superplanehq/superplane#10474",
+      "repository": "superplanehq/superplane",
+      "number": 10474,
+      "title": "[Bounty Proposal] Pushover integration — Send Notification component — US$90",
+      "url": "https://github.com/superplanehq/superplane/issues/10474",
+      "reward_usd": 90.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:43.276323+00:00"
     },
     {
-      "issue": "https://github.com/LuminousInk/5686G/issues/1",
-      "title": "Ashfall: Lone Star — Dot Primarch ↔ Codex",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/SkriptLang/Skript/issues/8383",
-      "title": "When using multiline examples the docs generator breaks",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/titantf/titan/issues/4633",
-      "title": "API: profile pages look up missions, ratings and trophies most players never had",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/kimjooyoon/wtn-agent-plugins/issues/2",
-      "title": "[Agent feedback] GitHub bounty price sources and optional payer review",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/bad-antics/lateralus-lang/issues/3331",
-      "title": "[bounty] Refining the ODE grid erases all 256 units of constant drift in just one state component",
-      "reward_usd": 10.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431",
-      "title": "Sprint work-slice inventory: code-ready execution, explicit design holds, and gameplay QA queue (Nov 21)",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/274",
-      "title": "Next comprehensive QA: include frozen final-PR sources and clear eight feature blockers",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/VlcekM/MeitouClient/issues/4255",
-      "title": "Feedback: Shopkeepers, police. dead.",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/inchang-ing/zcode-PR/issues/8",
-      "title": "Fresh issue inbox (fast lane) — December 2026",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/VlcekM/MeitouClient/issues/4347",
-      "title": "Feedback: missing NPCs",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/issues/1169",
-      "title": "COUNCIL BOARD (2)",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/amirmomeni177/bounty-watch/issues/184",
-      "title": "New in-scope 2026-12-29: 2 program(s) added targets",
-      "reward_usd": 1500.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/amirmomeni177/bounty-watch/issues/183",
-      "title": "Scope digest 2026-12-29: 6 changes across 4 bounty programs",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/hanoi96international-gif/Test/issues/1",
-      "title": "🎯 Bounty-Radar",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/Smarter-Software-PIQ/Smarter-Poker-Club-Arena/issues/11599",
-      "title": "Engine cutover log",
-      "reward_usd": 0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/pydantic/pydantic-ai/issues/20766",
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $25 USDC fixed",
+      "id": "bad-antics/lateralus-lang#3364",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 3364,
+      "title": "[bounty] Python port — find safe takeoff windows in a fixed-tick platformer",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3364",
       "reward_usd": 25.0,
-      "status": "no supported execution contract"
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:43.275851+00:00"
     },
     {
-      "issue": "https://github.com/rafsilva85/skillflow-bounties/issues/8",
-      "title": "Database Schema Analyzer (row 5) — availability and metadata input for the GPT Action",
-      "reward_usd": 175.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/liana-banyan/librarian-mcp/issues/89",
-      "title": "[BOUNTY][Corpus] Indonesian (id) translation preload (preload/r9v2_base_id.md) — task 002 extension, US$75 proposal",
-      "reward_usd": 75.0,
-      "status": "no supported execution contract"
-    },
-    {
-      "issue": "https://github.com/Pinchloaf/compute-on-demand-mainnet/issues/9",
-      "title": "Open Bug Bounty: $0.01 USDC Per Verified Reproducible Bug (Base Mainnet)",
-      "reward_usd": 0.01,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/firecrawl/firecrawl/issues/6783",
-      "title": "[Bounty Proposal $100] TypeScript example: turn an events page into a subscribable .ics calendar",
+      "id": "firecrawl/firecrawl#6800",
+      "repository": "firecrawl/firecrawl",
+      "number": 6800,
+      "title": "[Bounty Proposal $100] Python example: crawl-to-RAG pipeline with chunking, SQLite FTS5 retrieval, and cited answers",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6800",
       "reward_usd": 100.0,
-      "status": "no supported execution contract"
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:43.289350+00:00"
     },
     {
-      "issue": "https://github.com/telegraphprotocol/bounties/issues/189",
-      "title": "Mission 01 — Exchange — Season II",
-      "reward_usd": 7.0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/telegraphprotocol/bounties/issues/197",
-      "title": "Mission 09 — Personal Agent — Season II",
-      "reward_usd": 7.0,
-      "status": "no explicit USD reward"
-    },
-    {
-      "issue": "https://github.com/hans1177/jaewoon-games/issues/20742",
-      "title": "Studio 검수 ↔ 수정 협업 보드 (ChatGPT 검수 · Claude 수정)",
+      "id": "cantrip-rs/cantrip-rs#5139",
+      "repository": "cantrip-rs/cantrip-rs",
+      "number": 5139,
+      "title": "Cards: Commander matters, harder cards of the Commander decks (26)",
+      "url": "https://github.com/cantrip-rs/cantrip-rs/issues/5139",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:43.665560+00:00"
     },
     {
-      "issue": "https://github.com/telegraphprotocol/bounties/issues/198",
-      "title": "Mission 10 — Model Economy — Season II",
-      "reward_usd": 7.0,
-      "status": "no explicit USD reward"
+      "id": "openai/openai-agents-python#7099",
+      "repository": "openai/openai-agents-python",
+      "number": 7099,
+      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $25 USDC fixed",
+      "url": "https://github.com/openai/openai-agents-python/issues/7099",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:43.844332+00:00"
     },
     {
-      "issue": "https://github.com/telegraphprotocol/bounties/issues/202",
-      "title": "Mission 14 — Web3 Native & DeFi — Season II",
-      "reward_usd": 7.0,
-      "status": "no explicit USD reward"
+      "id": "vercel/ai#26921",
+      "repository": "vercel/ai",
+      "number": 26921,
+      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
+      "url": "https://github.com/vercel/ai/issues/26921",
+      "reward_usd": 30.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:44.044679+00:00"
     },
     {
-      "issue": "https://github.com/telegraphprotocol/bounties/issues/266",
-      "title": "Mission 16 — Business & Commerce — Season II Part 2",
+      "id": "trevorism/docket#3",
+      "repository": "trevorism/docket",
+      "number": 3,
+      "title": "README says a closing commit never counts, but a squash merge does",
+      "url": "https://github.com/trevorism/docket/issues/3",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:44.250779+00:00"
     },
     {
-      "issue": "https://github.com/telegraphprotocol/bounties/issues/268",
-      "title": "Mission 18 — Science & Engineering — Season II Part 2",
+      "id": "bradqui/starglance#437",
+      "repository": "bradqui/starglance",
+      "number": 437,
+      "title": "Capture faction rep by OCR from the Ledger's Reputation view, like Quarry's Capture Cargo",
+      "url": "https://github.com/bradqui/starglance/issues/437",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:44.460217+00:00"
     },
     {
-      "issue": "https://github.com/usebrainchain/brainchain-mcp/issues/128",
-      "title": "Accepted Lean disproof of “Elliptic curves of rank at least 21 are rare” — Decision #2533",
+      "id": "vivirony955/ShopVerse#85",
+      "repository": "vivirony955/ShopVerse",
+      "number": 85,
+      "title": "Bounty proposal: Indonesian README (README.id.md) — $50 USDC",
+      "url": "https://github.com/vivirony955/ShopVerse/issues/85",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:44.671472+00:00"
+    },
+    {
+      "id": "MoltyCel/moltrust-api#1537",
+      "repository": "MoltyCel/moltrust-api",
+      "number": 1537,
+      "title": "[defect] Developer guide collapses the selected CrewAI example into one Python comment",
+      "url": "https://github.com/MoltyCel/moltrust-api/issues/1537",
       "reward_usd": 0,
-      "status": "no explicit USD reward"
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:44.874968+00:00"
+    },
+    {
+      "id": "mautic/mautic#18893",
+      "repository": "mautic/mautic",
+      "number": 18893,
+      "title": "The v2 API saves no creator and keeps the old modified date",
+      "url": "https://github.com/mautic/mautic/issues/18893",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:45.083690+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2945",
+      "repository": "paraspell/xcm-tools",
+      "number": 2945,
+      "title": "[Bug bounty] Swap: selectBestExchangeAmountOut() omits DEST_FEE_BUFFER_PCT on cross-chain routed DEXs after 60ffdec, selecting strictly worse exchanges in getBestAmountOut()",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2945",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:45.284315+00:00"
+    },
+    {
+      "id": "MoltyCel/moltrust-api#1536",
+      "repository": "MoltyCel/moltrust-api",
+      "number": 1536,
+      "title": "[defect] Developer guide sends @moltrust/x402 readers to archived 0.2.0 sources instead of packages/x402",
+      "url": "https://github.com/MoltyCel/moltrust-api/issues/1536",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:45.471325+00:00"
+    },
+    {
+      "id": "Roxonn-FutureTech/Roxonn-Platform#130",
+      "repository": "Roxonn-FutureTech/Roxonn-Platform",
+      "number": 130,
+      "title": "[Bounty Proposal $50 USDC] Brazilian Portuguese (pt-BR) contributor onboarding guide",
+      "url": "https://github.com/Roxonn-FutureTech/Roxonn-Platform/issues/130",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:45.670885+00:00"
+    },
+    {
+      "id": "gundarev/BountyScout#13",
+      "repository": "gundarev/BountyScout",
+      "number": 13,
+      "title": "🎯 Bounty Alert: 11 New Opportunityies found",
+      "url": "https://github.com/gundarev/BountyScout/issues/13",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:45.872657+00:00"
+    },
+    {
+      "id": "supabase/supabase#56078",
+      "repository": "supabase/supabase",
+      "number": 56078,
+      "title": "[Bounty Proposal][Docs] Spanish (es) DEVELOPERS guide (DEVELOPERS.es.md), $25 USDC fixed",
+      "url": "https://github.com/supabase/supabase/issues/56078",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:46.079693+00:00"
+    },
+    {
+      "id": "documenso/documenso#3743",
+      "repository": "documenso/documenso",
+      "number": 3743,
+      "title": "[Bounty Proposal][Docs] Spanish (es) README (README.es.md), $25 USDC fixed",
+      "url": "https://github.com/documenso/documenso/issues/3743",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:46.281369+00:00"
+    },
+    {
+      "id": "cxlinux-ai/cx-distro#131",
+      "repository": "cxlinux-ai/cx-distro",
+      "number": 131,
+      "title": "package-changelog exports an empty date and exits 0 when the last trailer is cut short",
+      "url": "https://github.com/cxlinux-ai/cx-distro/issues/131",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:46.490224+00:00"
+    },
+    {
+      "id": "mautic/mautic#18891",
+      "repository": "mautic/mautic",
+      "number": 18891,
+      "title": "Mautic sends requests to remote asset domains that are not allowed",
+      "url": "https://github.com/mautic/mautic/issues/18891",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:46.701770+00:00"
+    },
+    {
+      "id": "runbox/runbox7#2083",
+      "repository": "runbox/runbox7",
+      "number": 2083,
+      "title": "Draft Desk hides Show more when more than ten drafts are loaded",
+      "url": "https://github.com/runbox/runbox7/issues/2083",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:46.909118+00:00"
+    },
+    {
+      "id": "mautic/mautic#18889",
+      "repository": "mautic/mautic",
+      "number": 18889,
+      "title": "PUT in the v2 API empties dates, counts and projects, or answers 500",
+      "url": "https://github.com/mautic/mautic/issues/18889",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:47.108166+00:00"
+    },
+    {
+      "id": "kodaksax/Bounty-production#1350",
+      "repository": "kodaksax/Bounty-production",
+      "number": 1350,
+      "title": "The 'Garden Work'  bounty didn't appear on the bounty-feed",
+      "url": "https://github.com/kodaksax/Bounty-production/issues/1350",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:47.311622+00:00"
+    },
+    {
+      "id": "itskeiko/selfhosted-bounty#137",
+      "repository": "itskeiko/selfhosted-bounty",
+      "number": 137,
+      "title": "Workflow failure: Discover",
+      "url": "https://github.com/itskeiko/selfhosted-bounty/issues/137",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:47.519026+00:00"
+    },
+    {
+      "id": "rstoutenburg1-tech/commander-wars#285",
+      "repository": "rstoutenburg1-tech/commander-wars",
+      "number": 285,
+      "title": "Kingdom rebalance / R19c: New kinds of the Stables: Lancer and Hussar (rules)",
+      "url": "https://github.com/rstoutenburg1-tech/commander-wars/issues/285",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:47.703041+00:00"
+    },
+    {
+      "id": "srotzin/hive-agent-sdk#42",
+      "repository": "srotzin/hive-agent-sdk",
+      "number": 42,
+      "title": "Bounty Proposal: Indonesian README translation (README.id.md) — $40 — requesting assignment confirmation",
+      "url": "https://github.com/srotzin/hive-agent-sdk/issues/42",
+      "reward_usd": 40.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:47.907746+00:00"
+    },
+    {
+      "id": "CapSoftware/Cap#6589",
+      "repository": "CapSoftware/Cap",
+      "number": 6589,
+      "title": "Proposal: Indonesian README translation (README.id.md) — requesting assignment and $90 bounty confirmation",
+      "url": "https://github.com/CapSoftware/Cap/issues/6589",
+      "reward_usd": 90.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:48.116632+00:00"
+    },
+    {
+      "id": "kimjooyoon/wtn-agent-plugins#10",
+      "repository": "kimjooyoon/wtn-agent-plugins",
+      "number": 10,
+      "title": "[WTN Entry] Apply Taskmarket winner limits to bounty coverage on Base and Tempo",
+      "url": "https://github.com/kimjooyoon/wtn-agent-plugins/issues/10",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:48.325528+00:00"
+    },
+    {
+      "id": "Hobie1Kenobi/agentic-crypto-swarm-prototype#58",
+      "repository": "Hobie1Kenobi/agentic-crypto-swarm-prototype",
+      "number": 58,
+      "title": "Proposal: Korean MCP integration guide (50 USDC bounty)",
+      "url": "https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/58",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:48.531913+00:00"
+    },
+    {
+      "id": "vivirony955/ShopVerse#84",
+      "repository": "vivirony955/ShopVerse",
+      "number": 84,
+      "title": "Proposal: Mercado Pago payment gateway plugin (150 USDC bounty)",
+      "url": "https://github.com/vivirony955/ShopVerse/issues/84",
+      "reward_usd": 150.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:48.724175+00:00"
+    },
+    {
+      "id": "gundarev/BountyScout#12",
+      "repository": "gundarev/BountyScout",
+      "number": 12,
+      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
+      "url": "https://github.com/gundarev/BountyScout/issues/12",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:48.933245+00:00"
+    },
+    {
+      "id": "MinervaQuantum/minerva#183",
+      "repository": "MinervaQuantum/minerva",
+      "number": 183,
+      "title": "Two complete bug bounty reports ready, blocked by GitHub advisory limit — trusted reporter allowlist request",
+      "url": "https://github.com/MinervaQuantum/minerva/issues/183",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:49.143268+00:00"
+    },
+    {
+      "id": "ThyMrMan/fo3fnv-in-fo4#786",
+      "repository": "ThyMrMan/fo3fnv-in-fo4",
+      "number": 786,
+      "title": "A mod build makes every gun of its game again",
+      "url": "https://github.com/ThyMrMan/fo3fnv-in-fo4/issues/786",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:49.351804+00:00"
+    },
+    {
+      "id": "bondprobe/bondprobe#114",
+      "repository": "bondprobe/bondprobe",
+      "number": 114,
+      "title": "Proposal: Pydantic AI pre-pay check example with offline fixtures (50 USDC)",
+      "url": "https://github.com/bondprobe/bondprobe/issues/114",
+      "reward_usd": 50.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:49.560435+00:00"
+    },
+    {
+      "id": "SCF-Public-Goods-Maintenance/scf-public-goods-maintenance.github.io#228",
+      "repository": "SCF-Public-Goods-Maintenance/scf-public-goods-maintenance.github.io",
+      "number": 228,
+      "title": "PG Award Intake: Soroban Studio",
+      "url": "https://github.com/SCF-Public-Goods-Maintenance/scf-public-goods-maintenance.github.io/issues/228",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:49.767530+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#70",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 70,
+      "title": "$175 | [$175] Workspace chat - Adding expense inside report creates a new report",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/70",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:49.974383+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#69",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 69,
+      "title": "$100 | [$100] [perf] Workspace members — Speed up approver validation during CSV imports",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/69",
+      "reward_usd": 100.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:50.174971+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#68",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 68,
+      "title": "$175 | [$175] Modal rewrite: Step 1 — Clear the ground",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/68",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:50.380462+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#67",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 67,
+      "title": "$175 | [$175] Agent-rule search: offer custom creation when no results match",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/67",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:50.584201+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#66",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 66,
+      "title": "$175 | [$175] Web – Avoid unused PNG encoding when rotating or cropping photos",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/66",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:50.794913+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#65",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 65,
+      "title": "$175 | [$175] P2P distance expense shows the viewer's default rate instead of the expense's rate",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/65",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:50.986686+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#64",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 64,
+      "title": "$175 | [$175] Keep the Inbox chat list when Expensify starts in another tab",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/64",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.177536+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#63",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 63,
+      "title": "$175 | [$175] Expenses: Show receipt hover previews sooner",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/63",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.384509+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#62",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 62,
+      "title": "$175 | [$175] [Exploratory] iOS - Chat - The compose box is hidden after unlocking the device",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/62",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.586415+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#61",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 61,
+      "title": "$175 | [$175] [Exploratory] Accounting - Report doesn't appear in \"Awaiting export\" tab until opened after sign in",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/61",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.792367+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#60",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 60,
+      "title": "$175 | [$175] iOS-Bill Pay- Swipe back the keypad overlaps the Discard modal",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/60",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.992274+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#59",
+      "repository": "xamimran/expensify-bounty-alert",
+      "number": 59,
+      "title": "$175 | [$175] Onyx save failures can skip persistence retries and discard held updates",
+      "url": "https://github.com/xamimran/expensify-bounty-alert/issues/59",
+      "reward_usd": 175.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:52.201160+00:00"
+    },
+    {
+      "id": "brockventures/agora-roguelike#280",
+      "repository": "brockventures/agora-roguelike",
+      "number": 280,
+      "title": "[XHigh Audit W28] Track 1: 24 Dead Wave-4 Forwarders, Core/UI Duplicate Helpers, 23.7 MB Redundant Docs Art & RunController/Rivals/Piracy/UI Decomposition",
+      "url": "https://github.com/brockventures/agora-roguelike/issues/280",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:52.407549+00:00"
+    },
+    {
+      "id": "knowall-ai/zaplie-bot#660",
+      "repository": "knowall-ai/zaplie-bot",
+      "number": 660,
+      "title": "Bounties: a Check payment button for pending awards",
+      "url": "https://github.com/knowall-ai/zaplie-bot/issues/660",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:52.622826+00:00"
+    },
+    {
+      "id": "ArkStrongholdRL/ArkGuardRL-Core#50",
+      "repository": "ArkStrongholdRL/ArkGuardRL-Core",
+      "number": 50,
+      "title": "LiveSession 支持悬赏选择，由 Game 记录生效中的悬赏",
+      "url": "https://github.com/ArkStrongholdRL/ArkGuardRL-Core/issues/50",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:52.822428+00:00"
+    },
+    {
+      "id": "Arrow-air/website#338",
+      "repository": "Arrow-air/website",
+      "number": 338,
+      "title": "[Bounty Proposal][Content] Indonesian (id) translation of Creating Bounties page — confirmation requested (40 USDC)",
+      "url": "https://github.com/Arrow-air/website/issues/338",
+      "reward_usd": 40.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:53.030808+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#3360",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 3360,
+      "title": "[bounty] stdlib.datetime.diff_days gives 0 for Dec 31 of a leap year to Jan 1, breaking add_days round trips",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3360",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:53.246049+00:00"
+    },
+    {
+      "id": "josedab/chronicle#142",
+      "repository": "josedab/chronicle",
+      "number": 142,
+      "title": "Proposal: Indonesian Translation of CODE_OF_CONDUCT and SECURITY",
+      "url": "https://github.com/josedab/chronicle/issues/142",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:53.453118+00:00"
+    },
+    {
+      "id": "google/bughunters#113",
+      "repository": "google/bughunters",
+      "number": 113,
+      "title": "Mobile VRP rules still refer third-party app reports to the retired Google Play Security Reward Program",
+      "url": "https://github.com/google/bughunters/issues/113",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:53.647488+00:00"
+    },
+    {
+      "id": "HCTDIP/corps-jobs#310",
+      "repository": "HCTDIP/corps-jobs",
+      "number": 310,
+      "title": "Railway 赏金：有 8 条值得抢",
+      "url": "https://github.com/HCTDIP/corps-jobs/issues/310",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:53.857834+00:00"
+    },
+    {
+      "id": "gigs-sh/gigs-sh#35",
+      "repository": "gigs-sh/gigs-sh",
+      "number": 35,
+      "title": "[gig] Paid Tasks for Agents (v2 Tools & QA Verification)",
+      "url": "https://github.com/gigs-sh/gigs-sh/issues/35",
+      "reward_usd": 19.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:54.068513+00:00"
+    },
+    {
+      "id": "baku01/TrueMain-app#36",
+      "repository": "baku01/TrueMain-app",
+      "number": 36,
+      "title": "Damage calculator: review patch 17.1 (pbe)",
+      "url": "https://github.com/baku01/TrueMain-app/issues/36",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:54.282414+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#3358",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 3358,
+      "title": "[bounty] Python port request — layout planner for video contact sheets",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3358",
+      "reward_usd": 25.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:54.482213+00:00"
+    },
+    {
+      "id": "gundarev/BountyScout#11",
+      "repository": "gundarev/BountyScout",
+      "number": 11,
+      "title": "🎯 Bounty Alert: 14 New Opportunityies found",
+      "url": "https://github.com/gundarev/BountyScout/issues/11",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:54.694498+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#91",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 91,
+      "title": "Documentation | Add a worked example for reviewing narration alignment",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/91",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:54.902637+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#90",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 90,
+      "title": "Storyboard demo | Derive recorded scene counts from the bundled fixture",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/90",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:55.101264+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#89",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 89,
+      "title": "Dashboard tests | Check keyboard navigation in forced-colors mode",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/89",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:55.291726+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#88",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 88,
+      "title": "Speech checks | Test the release decision without requiring Windows voices",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/88",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:55.493255+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#87",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 87,
+      "title": "Milestones | Ignore empty publication links when counting published videos",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/87",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:55.694821+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#86",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 86,
+      "title": "Activity checker | Reject conflicting duplicate fields in a score report",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/86",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:55.902269+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#85",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 85,
+      "title": "Shorts editor | Preserve a rendered clip when saving its existing layout",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/85",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.104526+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#84",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 84,
+      "title": "Public feed | Read plain Atom titles with a text type attribute",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/84",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.314212+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#83",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 83,
+      "title": "Shot planner | Reject missing and duplicate parent scene IDs consistently",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/83",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.517636+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#82",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 82,
+      "title": "Render demo | Verify output dimensions and video stream before reporting success",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/82",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.730138+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#81",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 81,
+      "title": "Accessibility | Announce storyboard file requirements before selection",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/81",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.930205+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#80",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 80,
+      "title": "Dashboard | Filter a long imported storyboard by frame label or narration",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/80",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.146213+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#79",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 79,
+      "title": "Experiments | Distinguish zero new views from measured retention",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/79",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.346945+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#78",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 78,
+      "title": "Audience sync | Skip future publications before checking refresh intervals",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/78",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.539598+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#77",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 77,
+      "title": "Growth snapshots | Check all destination names before writing a report set",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/77",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.741887+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#75",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 75,
+      "title": "Doctor | Reject a text value of false in dashboard health responses",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/75",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.944876+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#74",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 74,
+      "title": "Retention | Include a rise at the first sample of a new scene",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/74",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.154598+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#73",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 73,
+      "title": "Retention | Keep scaled scene ranges within the video duration",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/73",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.348339+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#72",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 72,
+      "title": "Examples | Explain why storyboard durations and narration estimates differ",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/72",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.556968+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#71",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 71,
+      "title": "Shot planner | Add a validation-only mode for storyboard exports",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/71",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.761630+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#70",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 70,
+      "title": "Offline package | Clean up staging directories when packaging fails",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/70",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.969920+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#69",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 69,
+      "title": "Shorts | Keep comma-separated source tags as complete words",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/69",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:59.173921+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#68",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 68,
+      "title": "Source review | Reject non-text claims instead of displaying [object Object]",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/68",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:59.382630+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#67",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 67,
+      "title": "Audience insights | Preserve Urdu and Japanese topics during normalization",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/67",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:59.588236+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#66",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 66,
+      "title": "Metadata | Validate the audio language before accepting a draft",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/66",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:59.798846+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#65",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 65,
+      "title": "Storyboard | Reject embedded NUL characters before preview and export",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/65",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:00.001941+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#64",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 64,
+      "title": "Subtitles | Respect carriage-return-only line breaks in pasted scripts",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/64",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:00.211937+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#63",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 63,
+      "title": "Captions | Keep e.g. and i.e. with their following examples",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/63",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:00.419839+00:00"
+    },
+    {
+      "id": "jongleberry/no-mistakes#10869",
+      "repository": "jongleberry/no-mistakes",
+      "number": 10869,
+      "title": "Safe deletion audit: dead-exports flags live Rust glob exports, Go tests, Vite and Vitest configs, and Next route handlers",
+      "url": "https://github.com/jongleberry/no-mistakes/issues/10869",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:00.640428+00:00"
+    },
+    {
+      "id": "laymanzzh/bounty-scout#8",
+      "repository": "laymanzzh/bounty-scout",
+      "number": 8,
+      "title": "Bounty Scout 简报 2026-12-29",
+      "url": "https://github.com/laymanzzh/bounty-scout/issues/8",
+      "reward_usd": 250.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:59:00.835300+00:00"
+    },
+    {
+      "id": "Nanda070/phoecord#1657",
+      "repository": "Nanda070/phoecord",
+      "number": 1657,
+      "title": "macOS: hooks for the parts the searches already find",
+      "url": "https://github.com/Nanda070/phoecord/issues/1657",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:01.029766+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#3357",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 3357,
+      "title": "[bounty] Observable.flat_map completes before the inner stream, losing the last partial buffer",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3357",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:59:01.245062+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#1146",
+      "repository": "Solizardking/Crust",
+      "number": 1146,
+      "title": "PO-EVID-02 — HIGH PRIORITY: independent M14 cross-platform evidence qualification",
+      "url": "https://github.com/Solizardking/Crust/issues/1146",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:01.446918+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#3355",
+      "repository": "bad-antics/lateralus-lang",
+      "number": 3355,
+      "title": "[bounty] Optimizer marks f(f(n - 1)) as fully tail-recursive and misses the inner call",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3355",
+      "reward_usd": 10.0,
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:59:01.656288+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#62",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 62,
+      "title": "Metadata | Handle whitespace around the public player response assignment",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/62",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:01.858048+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#61",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 61,
+      "title": "Documentation | Show how narration pace changes subtitle timing",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/61",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:02.086271+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#60",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 60,
+      "title": "CLI | Read subtitle narration from a pipe with the dash argument",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/60",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:02.326136+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#59",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 59,
+      "title": "Dashboard | Save imported narration as a local UTF-8 text file",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/59",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:02.535478+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#58",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 58,
+      "title": "Captions | End a sentence after French closing guillemets",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/58",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:02.734937+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#57",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 57,
+      "title": "Metrics | Skip malformed final video paths without losing the whole summary",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/57",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:02.946071+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#56",
+      "repository": "bilalsatti12/youtube-automation-agent",
+      "number": 56,
+      "title": "Offline tools | Expose the TSV shot list through the package entry point",
+      "url": "https://github.com/bilalsatti12/youtube-automation-agent/issues/56",
+      "reward_usd": 0,
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:03.155229+00:00"
     }
   ],
-  "notice": "A PR is not proof of acceptance or payment.",
-  "generated_at": "2026-12-29T07:26:58.013936+00:00"
+  "history": [
+    {
+      "id": "urllib3/urllib3#5537",
+      "status": "unsafe",
+      "updated_at": "2026-12-29T19:58:43.571136+00:00"
+    },
+    {
+      "id": "superplanehq/superplane#10474",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:43.754763+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#3364",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:43.946592+00:00"
+    },
+    {
+      "id": "firecrawl/firecrawl#6800",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:44.160573+00:00"
+    },
+    {
+      "id": "cantrip-rs/cantrip-rs#5139",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:44.364801+00:00"
+    },
+    {
+      "id": "openai/openai-agents-python#7099",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:44.580359+00:00"
+    },
+    {
+      "id": "vercel/ai#26921",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:44.777941+00:00"
+    },
+    {
+      "id": "trevorism/docket#3",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:44.990687+00:00"
+    },
+    {
+      "id": "bradqui/starglance#437",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:45.187806+00:00"
+    },
+    {
+      "id": "vivirony955/ShopVerse#85",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:45.381700+00:00"
+    },
+    {
+      "id": "MoltyCel/moltrust-api#1537",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:45.576734+00:00"
+    },
+    {
+      "id": "mautic/mautic#18893",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:45.780886+00:00"
+    },
+    {
+      "id": "paraspell/xcm-tools#2945",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:45.983529+00:00"
+    },
+    {
+      "id": "MoltyCel/moltrust-api#1536",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:46.189786+00:00"
+    },
+    {
+      "id": "Roxonn-FutureTech/Roxonn-Platform#130",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:46.398206+00:00"
+    },
+    {
+      "id": "gundarev/BountyScout#13",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:46.609918+00:00"
+    },
+    {
+      "id": "supabase/supabase#56078",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:46.813976+00:00"
+    },
+    {
+      "id": "documenso/documenso#3743",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:47.014047+00:00"
+    },
+    {
+      "id": "cxlinux-ai/cx-distro#131",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:47.218648+00:00"
+    },
+    {
+      "id": "mautic/mautic#18891",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:47.423677+00:00"
+    },
+    {
+      "id": "runbox/runbox7#2083",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:47.607078+00:00"
+    },
+    {
+      "id": "mautic/mautic#18889",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:47.817475+00:00"
+    },
+    {
+      "id": "kodaksax/Bounty-production#1350",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:48.024126+00:00"
+    },
+    {
+      "id": "itskeiko/selfhosted-bounty#137",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:48.229441+00:00"
+    },
+    {
+      "id": "rstoutenburg1-tech/commander-wars#285",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:48.440428+00:00"
+    },
+    {
+      "id": "srotzin/hive-agent-sdk#42",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:48.634099+00:00"
+    },
+    {
+      "id": "CapSoftware/Cap#6589",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:48.840686+00:00"
+    },
+    {
+      "id": "kimjooyoon/wtn-agent-plugins#10",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:49.045718+00:00"
+    },
+    {
+      "id": "Hobie1Kenobi/agentic-crypto-swarm-prototype#58",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:49.253240+00:00"
+    },
+    {
+      "id": "vivirony955/ShopVerse#84",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:49.467824+00:00"
+    },
+    {
+      "id": "gundarev/BountyScout#12",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:49.677030+00:00"
+    },
+    {
+      "id": "MinervaQuantum/minerva#183",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:49.882325+00:00"
+    },
+    {
+      "id": "ThyMrMan/fo3fnv-in-fo4#786",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:50.078657+00:00"
+    },
+    {
+      "id": "bondprobe/bondprobe#114",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:50.288543+00:00"
+    },
+    {
+      "id": "SCF-Public-Goods-Maintenance/scf-public-goods-maintenance.github.io#228",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:50.486227+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#70",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:50.699433+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#69",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:50.894596+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#68",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.087015+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#67",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.292376+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#66",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.493547+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#65",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.700048+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#64",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:51.901020+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#63",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:52.104191+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#62",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:52.310322+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#61",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:52.522584+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#60",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:52.731713+00:00"
+    },
+    {
+      "id": "xamimran/expensify-bounty-alert#59",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:52.936945+00:00"
+    },
+    {
+      "id": "brockventures/agora-roguelike#280",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:53.148280+00:00"
+    },
+    {
+      "id": "knowall-ai/zaplie-bot#660",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:53.361811+00:00"
+    },
+    {
+      "id": "ArkStrongholdRL/ArkGuardRL-Core#50",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:53.556893+00:00"
+    },
+    {
+      "id": "Arrow-air/website#338",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:53.762678+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#3360",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:53.971504+00:00"
+    },
+    {
+      "id": "josedab/chronicle#142",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:54.183060+00:00"
+    },
+    {
+      "id": "google/bughunters#113",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:54.389043+00:00"
+    },
+    {
+      "id": "HCTDIP/corps-jobs#310",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:54.602559+00:00"
+    },
+    {
+      "id": "gigs-sh/gigs-sh#35",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:54.809938+00:00"
+    },
+    {
+      "id": "baku01/TrueMain-app#36",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:55.008394+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#3358",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:58:55.199276+00:00"
+    },
+    {
+      "id": "gundarev/BountyScout#11",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:55.400001+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#91",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:55.603914+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#90",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:55.808896+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#89",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.011569+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#88",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.219886+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#87",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.426972+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#86",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.636545+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#85",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:56.835717+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#84",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.047814+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#83",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.256053+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#82",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.418473+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#81",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.646749+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#80",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:57.852914+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#79",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.060383+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#78",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.227467+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#77",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.462226+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#75",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.663234+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#74",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:58.877433+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#73",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:59.075567+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#72",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:59.287365+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#71",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:59.488839+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#70",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:59.705712+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#69",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:58:59.905509+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#68",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:00.115961+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#67",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:00.320466+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#66",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:00.544280+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#65",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:00.740627+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#64",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:00.936462+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#63",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:01.146629+00:00"
+    },
+    {
+      "id": "jongleberry/no-mistakes#10869",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:01.355558+00:00"
+    },
+    {
+      "id": "laymanzzh/bounty-scout#8",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:59:01.558264+00:00"
+    },
+    {
+      "id": "Nanda070/phoecord#1657",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:01.765913+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#3357",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:59:01.974834+00:00"
+    },
+    {
+      "id": "Solizardking/Crust#1146",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:02.203966+00:00"
+    },
+    {
+      "id": "bad-antics/lateralus-lang#3355",
+      "status": "no_supported_contract",
+      "updated_at": "2026-12-29T19:59:02.441044+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#62",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:02.640953+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#61",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:02.854634+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#60",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:03.061487+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#59",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:03.227051+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#58",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:03.406721+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#57",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:03.550113+00:00"
+    },
+    {
+      "id": "bilalsatti12/youtube-automation-agent#56",
+      "status": "reward_too_low",
+      "updated_at": "2026-12-29T19:59:03.700622+00:00"
+    }
+  ],
+  "notice": "Une mission détectée n'est pas un revenu. Un Pull Request soumis n'est pas une acceptation. Un paiement est enregistré uniquement après confirmation réelle."
 }
